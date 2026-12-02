@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; ^cyan;免疫^reset;硫酸"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;無効化^reset;: 硫酸"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "モフィトグリーブ"
+      "value": "モーファイトのすね当て"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; ^cyan;Immune^reset;: Sulphuric Acid"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;無効化^reset;: 硫酸"
     }
   ]
 ]

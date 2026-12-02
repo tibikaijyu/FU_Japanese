@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "壮大なプロポーションの氷兵器。\n^yellow;最高凍上力。^reset;\n^cyan; 大きな反動。 最小限に抑える。^reset;"
+      "value": "桁外れの氷兵器。\n^yellow;至高の氷の力。^reset;\n^cyan;反動が大きい。しゃがむと抑えられる。^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^#bb39ce;イエティ^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An ice weapon of epic proportions.\r\n^yellow;Supreme frost power.^reset;\r\n^cyan;Large recoil. Crouch to minimize.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "桁外れの氷兵器。\n^yellow;至高の氷の力。^reset;\n^cyan;反動が大きい。しゃがむと抑えられる。^reset;"
     }
   ]
 ]

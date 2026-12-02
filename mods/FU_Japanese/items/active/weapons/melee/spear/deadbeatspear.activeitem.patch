@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "これは...危険に見える。 何かで試してみよう!\n^cyan;出血を引き起こす^reset;\n^cyan;ハンティング武器^reset;"
+      "value": "これは...危険に見える。 何かで試してみよう!\n^cyan;出血を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ジャンク・スピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "This looks... unsafe. Let's try it on something!\r\n^cyan;Inflicts bleeding^reset;\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "これは...危険に見える。 何かで試してみよう!\n^cyan;出血を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "美味しいアイボールがたっぷり詰まっています。\n^cyan;出血を引き起こす^reset;\n^red;ディールズ・フィジカル・ダメージ^reset;"
+      "value": "おいしい目玉がぎっしり\n^cyan;出血を付与^reset;\n^red;物理ダメージを与える^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "カルティスト・クォータースタッフ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Loaded full of delicious eyeballs\r\n^cyan;Inflicts bleeding^reset;\r\n^red;Deals Physical Damage^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "おいしい目玉がぎっしり\n^cyan;出血を付与^reset;\n^red;物理ダメージを与える^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "敵から生き地獄を突き止めなさい。\n^yellow; ^cyan;フローラン^reset;^reset;"
+      "value": "敵を徹底的に刺しまくれ。\n^yellow;刺す楽しみが盛りだくさん、^cyan;フローラン^reset;^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "刺すバーストライフル"
+      "value": "スティンガー・バーストライフル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Sting the living hell out of your foes.\r\n^yellow;Lots of stingy fun, ^cyan;Floran^reset;^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "敵を徹底的に刺しまくれ。\n^yellow;刺す楽しみが盛りだくさん、^cyan;フローラン^reset;^reset;"
     }
   ]
 ]

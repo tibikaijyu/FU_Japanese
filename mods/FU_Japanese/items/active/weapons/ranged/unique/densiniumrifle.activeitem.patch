@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "卓越した実用性を提供する優れた武器。\n^yellow;4 - ラウンドバースト^reset;\n^green; ピアシングオールトファイア ^reset;"
+      "value": "比類ない汎用性を備えた、優れた武器。\n^yellow;4点バースト^reset;\n^green;貫通する副射撃^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "デンシニウムライフル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Superior weaponry offering unsurpassed utility.\r\n^yellow;4-round bursts^reset;\r\n^green;Piercing alt-fire^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "比類ない汎用性を備えた、優れた武器。\n^yellow;4点バースト^reset;\n^green;貫通する副射撃^reset;"
     }
   ]
 ]

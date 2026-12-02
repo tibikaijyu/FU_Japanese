@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "絶対に残酷だが、ゆっくりと発射する。\n^cyan;高焼却ラウンド^reset;"
+      "value": "すさまじい威力だが、連射は遅い。\n^cyan;強力な焼夷弾^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ベンジェンス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Absolutely brutal, but slow firing.\r\n^cyan;High-incendiary rounds^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "すさまじい威力だが、連射は遅い。\n^cyan;強力な焼夷弾^reset;"
     }
   ]
 ]

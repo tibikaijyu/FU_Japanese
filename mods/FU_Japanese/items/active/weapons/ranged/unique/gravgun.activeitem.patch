@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/altAbility/name",
-      "value": "重力波"
+      "value": "重力ワープ"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "重力を集束爆風に凝縮する。\n^cyan; 敵を移動します。 たくさん。^reset;\n^yellow;Extreme Knockback(Alt) ^reset;"
+      "value": "重力を凝縮し、集束した弾として放つ。\n^cyan;敵を動かす。大きく。^reset;\n^yellow;副射撃は極大ノックバック^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "重力ガン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Condenses gravity into focused blasts.\r\n^cyan;Moves enemies. A lot.^reset;\r\n^yellow;Extreme Knockback (Alt)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "重力を凝縮し、集束した弾として放つ。\n^cyan;敵を動かす。大きく。^reset;\n^yellow;副射撃は極大ノックバック^reset;"
     }
   ]
 ]

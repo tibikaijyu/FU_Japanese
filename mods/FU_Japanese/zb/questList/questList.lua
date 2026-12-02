@@ -198,7 +198,7 @@ function questlineSelected()
 				widget.setText("textScrollArea.questText", tostring(QD.strings.questlines[id].description))
 			else
 				widget.setText("questTitle", "^red;エラー")
-				widget.setText("textScrollArea.questText", "表示文データがありません：クエスト系統『"..id.."』の表示文")
+				widget.setText("textScrollArea.questText", "クエスト系統『"..id.."』の表示文データがありません。")
 			end
 			widget.setButtonEnabled("questButton", true)
 
@@ -335,7 +335,7 @@ function updateQuestList()
 				end
 			end
 		else
-			widget.setText(path..".questName", "エラー：設定データがありません：『"..questID.."'")
+			widget.setText(path..".questName", "エラー：設定データがありません：'"..questID.."'")
 			widget.setFontColor(path..".questName", "red")
 		end
 	end
@@ -506,7 +506,7 @@ function questSelected()
 				end
 			else
 				widget.setText("questTitle", "^red;エラー")
-				widget.setText("textScrollArea.questText", "表示文データがありません：クエスト系統『"..id.."』の表示文")
+				widget.setText("textScrollArea.questText", "クエスト系統『"..id.."』の表示文データがありません。")
 			end
 
 			if self.lastSelected and self.lastSelected ~= listItem then

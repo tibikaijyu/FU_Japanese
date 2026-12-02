@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ほとんど破壊不可能な合金製の強靭なハンマー。\n^cyan;出血を引き起こす^reset;"
+      "value": "ほとんど破壊不可能な合金製の強靭なハンマー。\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "マスターズ・ハマー"
+      "value": "マスターズ・ハンマー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A formidable hammer made of a nearly indestructible alloy.\r\n^cyan;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ほとんど破壊不可能な合金製の強靭なハンマー。\n^cyan;出血を付与^reset;"
     }
   ]
 ]

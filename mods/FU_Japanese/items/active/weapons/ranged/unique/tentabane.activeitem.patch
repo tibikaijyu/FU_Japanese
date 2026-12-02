@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "超冷却されたエネルギーブラストを備えた、ユニークで致命的な狙撃ライフル。\n^yellow;凍結に影響を及ぼす^reset;"
+      "value": "超冷却されたエネルギーブラストを備えた、ユニークで致命的な狙撃ライフル。\n^yellow;凍結を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "^cyan; フロストボーダー^reset;"
+      "value": "^cyan;フロストブリンガー^reset;"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "死を凍らせる。\n^yellow;Brutal冷凍ショット^reset;"
+      "value": "凍てつく死。\n^yellow;強烈な凍結弾^reset;"
     }
   ],
   [
@@ -44,7 +44,31 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "^cyan;黒こぼれ^reset; ^yellow;^reset;"
+      "value": "^cyan;ブラックフロスト^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A uniquely deadly sniper rifle with super-cooled energy blasts.\r\n^yellow;Inflicts freezing^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "超冷却されたエネルギーブラストを備えた、ユニークで致命的な狙撃ライフル。\n^yellow;凍結を付与^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "Freezing death.\r\n^yellow;Brutal freezing shots^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "凍てつく死。\n^yellow;強烈な凍結弾^reset;"
     }
   ]
 ]

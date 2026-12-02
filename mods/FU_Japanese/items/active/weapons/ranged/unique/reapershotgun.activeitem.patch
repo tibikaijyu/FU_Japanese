@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "フリーズダークマターフレシェットを発射します。\n^cyan;敵を凍らせる^reset;"
+      "value": "凍てつく暗黒物質のフレシェット弾を撃つ。\n^cyan;敵を凍結^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Tk-2 ショーストッパー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fires freezing dark matter flechettes.\r\n^cyan;Freezes enemies^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "凍てつく暗黒物質のフレシェット弾を撃つ。\n^cyan;敵を凍結^reset;"
     }
   ]
 ]

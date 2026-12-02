@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "シャドーフォージドダガー。\n^cyan;影のダメージ^reset;"
+      "value": "影で鍛えた短剣。\n^cyan;影属性ダメージ^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "シェーデック法"
+      "value": "シェードクロウ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Shadow-forged dagger.\r\n^cyan;Shadow Damage^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "影で鍛えた短剣。\n^cyan;影属性ダメージ^reset;"
     }
   ]
 ]

@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "より致命的で美しいものはありません。\n^cyan;副射撃を消滅させる^reset;"
+      "value": "これほど美しく、命を奪うものはない。\n^cyan;殲滅する副攻撃^reset;"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "エーテルクリーバー"
+      "value": "エーテリウムクリーバー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Nothing is more deadly and beautiful.\r\n^cyan;Annihilating Alt-Fire^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "これほど美しく、命を奪うものはない。\n^cyan;殲滅する副攻撃^reset;"
     }
   ]
 ]

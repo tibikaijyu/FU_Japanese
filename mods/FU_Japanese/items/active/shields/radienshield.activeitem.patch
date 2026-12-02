@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^green;免疫: 毒 ^reset;\n^green;8%^reset;シールドバッシュプッシュ\n^green;2%^reset;シールドバッシュチャンス"
+      "value": "^green;毒無効^reset;\nシールドバッシュの押し出し^green;8%^reset;\nシールドバッシュの発生率^green;2%^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "シアンの盾"
+      "value": "シーの盾"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^green;Immune: Poisoned^reset;\r\n^green;8%^reset; Shield Bash Push\r\n^green;2%^reset; Shield Bash Chance"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^green;毒無効^reset;\nシールドバッシュの押し出し^green;8%^reset;\nシールドバッシュの発生率^green;2%^reset;"
     }
   ]
 ]

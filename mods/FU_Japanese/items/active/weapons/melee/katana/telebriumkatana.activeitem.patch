@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "超軽量でアジャイル。\n^yellow;4 ヒットコンボ^reset;"
+      "value": "とても軽く、素早く振るえる。\n^yellow;4ヒットコンボ^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "テレブリアムカタナ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Super light and agile.\r\n^yellow;4 hit combo^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "とても軽く、素早く振るえる。\n^yellow;4ヒットコンボ^reset;"
     }
   ]
 ]

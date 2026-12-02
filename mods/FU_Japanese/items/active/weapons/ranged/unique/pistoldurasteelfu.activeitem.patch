@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "高口径弾を発射する。\n^yellow; 高いダメージラウンド。^reset;"
+      "value": "大口径弾を発射する。\n^yellow;高ダメージ弾。^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "デュラ鋼マグナム"
+      "value": "デュラスチールのマグナム"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fires high-caliber rounds.\r\n^yellow;High damage rounds.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "大口径弾を発射する。\n^yellow;高ダメージ弾。^reset;"
     }
   ]
 ]

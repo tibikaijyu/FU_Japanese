@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "磨かれた輝きの完璧さ。\n^cyan; 中毒エッジ^reset;"
+      "value": "完璧な輝きが出るまで磨き上げられた。\n^cyan;毒の刃^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ゴールデン・サイス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Polished to shiny perfection.\r\n^cyan;Poisoned Edge^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "完璧な輝きが出るまで磨き上げられた。\n^cyan;毒の刃^reset;"
     }
   ]
 ]

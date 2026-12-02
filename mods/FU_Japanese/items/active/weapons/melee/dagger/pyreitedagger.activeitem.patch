@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "友達を作ろう!\n^cyan;ナパーム^reset;"
+      "value": "友達を作ろう!\n^cyan;ナパームを付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "パイライトダーク"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Let's make some friends!\r\n^cyan;Inflicts Napalm^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "友達を作ろう!\n^cyan;ナパームを付与^reset;"
     }
   ]
 ]

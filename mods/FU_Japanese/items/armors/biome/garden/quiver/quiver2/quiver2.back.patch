@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "+^green;15^reset;% ダメージ(弓)\n+^green;15^reset;% ドロースピード(弓)\n+^green;4^reset;%空襲被害(弓)\n-^green;3^reset;ショットあたりのエネルギー(弓)"
+      "value": "ダメージ+^green;15^reset;%（弓）\n弓を引く速度+^green;15^reset;%（弓）\n空中ダメージ+^green;4^reset;%（弓）\n1射あたりの消費エネルギー-^green;3^reset;（弓）"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "質の震え"
+      "value": "上質な矢筒"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "+^green;15^reset;% Damage (Bows)\r\n+^green;15^reset;% Draw Speed (Bows)\r\n+^green;4^reset;% Airborne Damage (Bows)\r\n-^green;3^reset; Energy Per Shot (Bows)"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ダメージ+^green;15^reset;%（弓）\n弓を引く速度+^green;15^reset;%（弓）\n空中ダメージ+^green;4^reset;%（弓）\n1射あたりの消費エネルギー-^green;3^reset;（弓）"
     }
   ]
 ]

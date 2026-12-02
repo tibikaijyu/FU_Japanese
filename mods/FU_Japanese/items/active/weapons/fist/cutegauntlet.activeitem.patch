@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ハードラブのレッスン。\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;"
+      "value": "厳しい愛の教え。\n^yellow;セットボーナスでは「エネルギー」として扱う^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "プリズムガントレット"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A lesson in hard love.\r\n^yellow;Counts as 'energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "厳しい愛の教え。\n^yellow;セットボーナスでは「エネルギー」として扱う^reset;"
     }
   ]
 ]

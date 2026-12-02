@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "致命的な約束で叫ぶ。\n^yellow;6 ヒットコンボ^reset;\n^green;コンボは出血を引き起こす^reset;"
+      "value": "死を予感させる輝き。\n^yellow;6ヒットコンボ^reset;\n^green;コンボで出血を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "プラスチック結晶カタナ"
+      "value": "プラズミック結晶の刀"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Gleaming with lethal promise.\r\n^yellow;6 hit combo^reset;\r\n^green;Combos cause bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "死を予感させる輝き。\n^yellow;6ヒットコンボ^reset;\n^green;コンボで出血を付与^reset;"
     }
   ]
 ]

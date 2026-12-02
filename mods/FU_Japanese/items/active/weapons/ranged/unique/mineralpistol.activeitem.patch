@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "大型の従兄弟の小さなバージョン。 いつも便利。\n^yellow;瓦の破壊^reset;"
+      "value": "大型の同系武器を小さくしたもの。いつでも便利だ。\n^yellow;地形ブロックを破壊^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "粒子ピストル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A tiny version of its larger cousins. Always handy.\r\n^yellow;Destroys tiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "大型の同系武器を小さくしたもの。いつでも便利だ。\n^yellow;地形ブロックを破壊^reset;"
     }
   ]
 ]

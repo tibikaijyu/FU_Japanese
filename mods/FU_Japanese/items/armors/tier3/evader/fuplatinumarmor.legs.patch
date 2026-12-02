@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;25^reset;% シールドレーゲン、スタミナ、ブロック\n^yellow;^reset; 盾と剣+^green;8^reset;% フィス。 レジスト"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; シールド再生・スタミナ・ブロック+^green;25^reset;%\n^yellow;^reset; シールドと剣: 物理耐性+^green;8^reset;%"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "エヴェーダーグリーブ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;25^reset;% Shield Regen, Stamina, Block\r\n^yellow;^reset; Shield and Sword: +^green;8^reset;% Phys. Resist"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; シールド再生・スタミナ・ブロック+^green;25^reset;%\n^yellow;^reset; シールドと剣: 物理耐性+^green;8^reset;%"
     }
   ]
 ]

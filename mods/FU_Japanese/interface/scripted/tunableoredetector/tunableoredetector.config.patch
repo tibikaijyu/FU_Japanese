@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/gui/currentOreLabel/text",
-      "value": "^yellow;電流スコア:"
+      "value": "^yellow;現在の鉱石："
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/stringData/EquippedEssential",
-      "value": "^red;装備:必須!"
+      "value": "^red;基本装備スロットに装備中！"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/stringData/MissingScanner",
-      "value": "^red; 探知器を欠く!"
+      "value": "^red;探知器がありません！"
     }
   ],
   [
@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/stringData/Scanning",
-      "value": "^yellow;スキャンします。"
+      "value": "^yellow;スキャン中……"
     }
   ],
   [

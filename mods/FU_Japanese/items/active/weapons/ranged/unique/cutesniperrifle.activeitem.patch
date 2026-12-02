@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ランシング、危険な発射物。\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;"
+      "value": "鋭く貫く、危険な弾。\n^yellow;セットボーナスでは「エネルギー」として扱われる^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "プリズマティックライフル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Lancing, dangerous projectiles.\r\n^yellow;Counts as 'energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "鋭く貫く、危険な弾。\n^yellow;セットボーナスでは「エネルギー」として扱われる^reset;"
     }
   ]
 ]

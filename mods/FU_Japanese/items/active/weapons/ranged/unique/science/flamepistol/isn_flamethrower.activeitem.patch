@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "肉を調理するよりも大きな喜びは何ですか?\n^yellow;焼失する影響^reset;"
+      "value": "肉を調理するよりも大きな喜びは何ですか?\n^yellow;炎上を付与^reset;"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "肉を調理するよりも大きな喜びは何ですか?\n^yellow;焼失する影響^reset;\n^cyan;二重炎と増加範囲^reset;"
+      "value": "肉を焼く以上の喜びがあるだろうか？\n^yellow;炎上を付与^reset;\n^cyan;二重の炎と射程の延長^reset;"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "^cyan;焼却炉^reset; ^yellow;^reset;"
+      "value": "^cyan;バーニネーター^reset; ^yellow;^reset;"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters2/description",
-      "value": "肉を調理するよりも大きな喜びは何ですか?\n^yellow;焼失する影響^reset;\n^cyan;二重炎と増加範囲^reset;"
+      "value": "肉を焼く以上の喜びがあるだろうか？\n^yellow;炎上を付与^reset;\n^cyan;二重の炎と射程の延長^reset;"
     }
   ],
   [
@@ -69,6 +69,42 @@
       "op": "replace",
       "path": "/upgradeParameters2/shortdescription",
       "value": "^cyan;ローストマスター^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "What greater joy than cooking flesh?\r\n^yellow;Inflicts burning^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "肉を調理するよりも大きな喜びは何ですか?\n^yellow;炎上を付与^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "What greater joy than cooking flesh?\r\n^yellow;Inflicts burning^reset;\r\n^cyan;Dual-flames and increased range^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "肉を焼く以上の喜びがあるだろうか？\n^yellow;炎上を付与^reset;\n^cyan;二重の炎と射程の延長^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters2/description",
+      "value": "What greater joy than cooking flesh?\r\n^yellow;Inflicts burning^reset;\r\n^cyan;Dual-flames and increased range^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters2/description",
+      "value": "肉を焼く以上の喜びがあるだろうか？\n^yellow;炎上を付与^reset;\n^cyan;二重の炎と射程の延長^reset;"
     }
   ]
 ]

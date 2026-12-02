@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "強力で奇妙な生物兵器。\n^yellow;タイルを形作り^reset;\n^green;マルチ爆発、奇妙な物理^reset;"
+      "value": "強力で奇妙な生体兵器。\n^yellow;膿の効果を付与し、地形ブロックを変質させる^reset;\n^green;多重爆発と奇妙な物理挙動^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "オク大砲"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A powerful and bizarre biological weapon.\r\n^yellow;Inflicts pus effect, morphs tiles^reset;\r\n^green;Multi-explosion, weird physics^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "強力で奇妙な生体兵器。\n^yellow;膿の効果を付与し、地形ブロックを変質させる^reset;\n^green;多重爆発と奇妙な物理挙動^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "形而上学 月間のこの号を受け取った! おめでとう! 科学研究のこのエキサイティングな領域を最大限に活用するためには、いくつかのことを行う必要があります。"
+      "value": "月刊形而上学の今号を受け取ったあなた、おめでとう！ この刺激的な科学分野を最大限に活用するには、いくつかやることがあります。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/contentPages/1",
-      "value": "まず、あなたの^orange;トライコーダー^reset;を見つけるまで、あなたのポケットとさまざまな体の空洞を検索します! それが完了したら、それをオンにし、^green;ビーカー アイコン ^reset; を選択して、^orange;研究インターフェイス ^reset; を開きます。 簡単ですよね?"
+      "value": "まず、^orange;トライコーダー^reset;が見つかるまで、ポケットも、体のあちこちの穴も探しましょう！ 見つけたら起動し、^green;ビーカーのアイコン^reset;を選ぶと、^orange;研究画面^reset;が開きます。簡単でしょう？"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/contentPages/2",
-      "value": "最後に ^orange;形而上学 ^reset; を選択します。 そこから、トピックを選択するだけで、そのトピックの研究を開始することができます。"
+      "value": "最後に、^orange;形而上学^reset;を選びます。あとはテーマを選ぶだけ。必要な物品がそろっていれば、その研究を始められます！"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/contentPages/3",
-      "value": "形而上学を掘り下げる前にスキャンすることを学ぶ必要があります。 アークでグランドプロテクターエスターとチャットして方法を学びましょう。"
+      "value": "形而上学を探究する前に、スキャンの方法を覚える必要があります。アークにいるグランド・プロテクターのエスターに話しかけ、教わりましょう。"
     }
   ],
   [
@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/longContentPages/0",
-      "value": "形而上学 月間のこの号を受け取った! おめでとう!\n\n科学研究のこのエキサイティングな領域を最大限に活用するためには、いくつかのことを行う必要があります。\n\nまず、あなたの^orange;トライコーダー^reset;を見つけるまで、あなたのポケットとさまざまな体の空洞を検索します! それが完了したら、それをオンにし、^green;ビーカー アイコン ^reset; を選択して、^orange;研究インターフェイス ^reset; を開きます。 簡単ですよね?\n\n最後に ^orange;形而上学 ^reset; を選択します。 そこから、トピックを選択するだけで、そのトピックの研究を開始することができます。\n\n形而上学を掘り下げる前にスキャンすることを学ぶ必要があります。 アークでグランドプロテクターエスターとチャットして方法を学びましょう。"
+      "value": "月刊形而上学の今号を受け取ったあなた、おめでとう！\n\nこの刺激的な科学分野を最大限に活用するには、いくつかやることがあります。\n\nまず、^orange;トライコーダー^reset;が見つかるまで、ポケットも、体のあちこちの穴も探しましょう！ 見つけたら起動し、^green;ビーカーのアイコン^reset;を選ぶと、^orange;研究画面^reset;が開きます。簡単でしょう？\n\n最後に、^orange;形而上学^reset;を選びます。あとはテーマを選ぶだけ。必要な物品がそろっていれば、その研究を始められます！\n\n形而上学を探究する前に、スキャンの方法を覚える必要があります。アークにいるグランド・プロテクターのエスターに話しかけ、教わりましょう。"
     }
   ],
   [
@@ -80,7 +80,19 @@
     {
       "op": "replace",
       "path": "/title",
-      "value": "研究 - 形質物理学"
+      "value": "研究 ― 形而上学"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/longContentPages/0",
+      "value": "You've received this issue of Metaphysics Monthly! Congratulations!\n\r\nTo make the absolute most out of this exciting area of scientific research you'll need to do a few things.\n\r\nFirst, search through all your pockets and miscellaneous body cavities until you find your ^orange;Tricorder^reset;! Once you've done that, turn it on and select the ^green;Beaker icon^reset; to open the ^orange;Research interface^reset;. Easy, right?\n\r\nFinally, select ^orange;Metaphysics^reset;. From there, you need only select a topic, and you will be able to begin research into that topic if you have the required goods to accomplish the task at hand!\n\r\nNote that you'll need to have learned to scan before you can start delving into Metaphysics. Chat to Grand Protector Esther at the Ark to learn how."
+    },
+    {
+      "op": "replace",
+      "path": "/longContentPages/0",
+      "value": "月刊形而上学の今号を受け取ったあなた、おめでとう！\n\nこの刺激的な科学分野を最大限に活用するには、いくつかやることがあります。\n\nまず、^orange;トライコーダー^reset;が見つかるまで、ポケットも、体のあちこちの穴も探しましょう！ 見つけたら起動し、^green;ビーカーのアイコン^reset;を選ぶと、^orange;研究画面^reset;が開きます。簡単でしょう？\n\n最後に、^orange;形而上学^reset;を選びます。あとはテーマを選ぶだけ。必要な物品がそろっていれば、その研究を始められます！\n\n形而上学を探究する前に、スキャンの方法を覚える必要があります。アークにいるグランド・プロテクターのエスターに話しかけ、教わりましょう。"
     }
   ]
 ]

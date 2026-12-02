@@ -46,5 +46,29 @@
       "path": "/upgradeParameters/shortdescription",
       "value": "^cyan;キルホシライフルII^reset; ^yellow;^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A powerful energy rifle.\r\n^cyan;Hunting and Energy weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "強力なエネルギーライフル。\n^cyan;ハンティングとエネルギー武器^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "Perfection.\r\n^cyan;Hunting and Energy Weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "完璧。\n^cyan; 狩猟とエネルギー武器^reset;"
+    }
   ]
 ]

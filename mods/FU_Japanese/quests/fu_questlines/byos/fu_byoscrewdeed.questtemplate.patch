@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/completionText",
-      "value": "クルーメイトは、新しいクルー証書が必要です。 ^green;船員 契約書 ^reset; と対話すると、それが何であるかが表示されます。"
+      "value": "船員を一人増やすたびに、新しい船員契約書が必要です。^green;船員契約書^reset;に問題があるときは、操作すると問題の内容が表示されます。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/text",
-      "value": "^green;乗組員の行動^reset; 許して ^orange;クルーメイトを雇う^reset; 少なくとも 閉じられた部屋に入れれば 1 ^orange;ドア^reset;, 1 ^orange;光^reset; そして 1 ^orange;ベッド^reset;. ^orange;船 部品 組立機 ^reset; でビルドして、船上に置きます!"
+      "value": "^green;船員契約書^reset;を、少なくとも1つの^orange;ドア^reset;、1つの^orange;照明^reset;、1つの^orange;ベッド^reset;がある囲まれた部屋に設置すると、^orange;船員を雇えます^reset;。^orange;船用部品組立機^reset;で作り、船に設置しましょう！"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/title",
-      "value": "乗組員クォーター"
+      "value": "乗組員区画"
     }
   ]
 ]

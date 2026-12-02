@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "太陽の力で閉めなさい。 両手。\n^yellow;10 ヒットコンボ^reset;"
+      "value": "太陽の力で切り裂け。両手用。\n^yellow;10ヒットコンボ^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ソラリウムカタナ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Cleave with sun power. Two-handed.\r\n^yellow;10 hit combo^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "太陽の力で切り裂け。両手用。\n^yellow;10ヒットコンボ^reset;"
     }
   ]
 ]

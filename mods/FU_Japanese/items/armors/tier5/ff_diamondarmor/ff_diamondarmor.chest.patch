@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset;刀 習熟度:+^cyan;32^reset;%\n^yellow;^reset;ダッジ技術:+^green;20^reset;%\n^yellow;^reset;防御技術:+^green;20^reset;%\n^yellow;^reset; ^cyan;免疫^reset;酸、バイオオーズ"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 刀 習熟度:  +^cyan;32^reset;%\n^yellow;^reset;回避テック:+^green;20^reset;%\n^yellow;^reset;防御テック:+^green;20^reset;%\n^yellow;^reset; ^cyan;無効化^reset;: 酸, バイオウーズ"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "岸南記"
+      "value": "ギシナンキの胸当て"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Katana Mastery:  +^cyan;32^reset;%\r\n^yellow;^reset; Dodge Techs:  +^green;20^reset;%\r\n^yellow;^reset; Defense Techs:  +^green;20^reset;%\r\n^yellow;^reset; ^cyan;Immune^reset;: Acid, Bio-ooze"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 刀 習熟度:  +^cyan;32^reset;%\n^yellow;^reset;回避テック:+^green;20^reset;%\n^yellow;^reset;防御テック:+^green;20^reset;%\n^yellow;^reset; ^cyan;無効化^reset;: 酸, バイオウーズ"
     }
   ]
 ]

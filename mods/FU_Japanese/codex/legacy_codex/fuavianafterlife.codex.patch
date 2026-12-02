@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "エイヴィア人の学者カーン・ホロベックが\nこの生活の中で情熱と献身でクルエクに仕える人々は、次の彼らの翼を取り戻すと言われています。 飛行の力を取り戻し、死後の私たちの神々に加わります。"
+      "value": "アヴィアンの学者カーン・ホロウビーク著\n現世で情熱と献身をもってクルーエクスに仕える者は、来世で翼を取り戻すという。飛ぶ力を再び得て、死後の世界で神々のもとへ加わること。それがアヴィアンの究極の目標だ。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "クルーエクス: クルエクス「死の後」シリーズ"
+      "value": "クルーエクス：死後の世界シリーズ"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/title",
-      "value": "余生"
+      "value": "死後の世界"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "by K'arn Hollowbeak, Avian scholar\r\nThose who serve Kluex with passion and dedication in this life are said to regain their wings in the next. It is the Avians' ultimate goal; to regain the power of flight, and join our gods in the afterlife."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "アヴィアンの学者カーン・ホロウビーク著\n現世で情熱と献身をもってクルーエクスに仕える者は、来世で翼を取り戻すという。飛ぶ力を再び得て、死後の世界で神々のもとへ加わること。それがアヴィアンの究極の目標だ。"
     }
   ]
 ]

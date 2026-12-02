@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "レンダリングし、宇宙力で刺します。\n^cyan;ハンティング武器^reset;"
+      "value": "宇宙の力で引き裂き、突き刺せ。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "シトリシテショートスピア"
+      "value": "ジスリサイトの短槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Rend and stab with cosmic potence.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "宇宙の力で引き裂き、突き刺せ。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

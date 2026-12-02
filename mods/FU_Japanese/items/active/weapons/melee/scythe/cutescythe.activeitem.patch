@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/altAbility/name",
-      "value": "河合ブラスト"
+      "value": "カワイイブラスト"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "弱者をつかまえなさい。\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;"
+      "value": "弱者を刈り取れ。\n^yellow;セットボーナスでは「エネルギー」として扱われる^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "プリズム・サイス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Reap the weak.\r\n^yellow;Counts as 'energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "弱者を刈り取れ。\n^yellow;セットボーナスでは「エネルギー」として扱われる^reset;"
     }
   ]
 ]

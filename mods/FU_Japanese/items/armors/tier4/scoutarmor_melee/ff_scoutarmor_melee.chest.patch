@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset;ヘルス&スピードx^green;1.1^reset;\n^yellow;^reset;近接:損傷x ^green;1.1^reset;"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; HP & 移動速度 x^green;1.1^reset;\n^yellow;^reset;近接: ダメージ x^green;1.1^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "戦士の胸像"
+      "value": "戦士の胸当て"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Health & Speed x^green;1.1^reset;\r\n^yellow;^reset; Melee: Damage x^green;1.1^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; HP & 移動速度 x^green;1.1^reset;\n^yellow;^reset;近接: ダメージ x^green;1.1^reset;"
     }
   ]
 ]

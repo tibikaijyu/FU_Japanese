@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "前腕に取り付けられます。 発射運動ブラスト。\n^cyan;ハンティング武器^reset;"
+      "value": "前腕に装着する。運動エネルギー弾を発射。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ベラルーシ・プロウラー"
+      "value": "ヴェルーイシュ・プロウラー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Attaches to the forearm. Fires kinetic blasts.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "前腕に装着する。運動エネルギー弾を発射。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/gui/settings/children/rangeLabel/value",
-      "value": "音楽プレーヤーの範囲を選択します。 30)"
+      "value": "音楽プレーヤーの範囲を選択（既定値は30）"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/gui/settings/children/rangeSublabel/value",
-      "value": "^red; この設定は、この特定の音楽プレーヤーにのみ適用されます。"
+      "value": "^red;この設定は、この音楽プレーヤーだけに適用されます。配線でつながっている他のプレーヤーには適用されません。"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/gui/titleSubtext/value",
-      "value": "音楽プレーヤーのFrackin"
+      "value": "Frackin' ミュージックプレーヤー"
     }
   ],
   [

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "エネルギービームを放出する。\n^yellow;エネルギービームを^reset;"
+      "value": "エネルギービームを放出する。\n^yellow;エネルギービームを投射^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "前身ビームガン"
+      "value": "プリカーサー・ビームガン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ejects energy beams.\r\n^yellow;Projects energy beams^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "エネルギービームを放出する。\n^yellow;エネルギービームを投射^reset;"
     }
   ]
 ]

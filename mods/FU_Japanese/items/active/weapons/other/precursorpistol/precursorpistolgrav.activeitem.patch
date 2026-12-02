@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ユーザーが重力との関係を遅くすることができます。\n^yellow;重力力は時々怪我を引き起こす可能性があります。^reset;"
+      "value": "使用者が重力の影響を緩められる。\n^yellow;重力の力で、ときに負傷することもある。^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "前駆重力探査"
+      "value": "プリカーサー重力偏向装置"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Allows the user to slow their relation to gravity.\r\n^yellow;Gravitic force can occasionally cause injury.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "使用者が重力の影響を緩められる。\n^yellow;重力の力で、ときに負傷することもある。^reset;"
     }
   ]
 ]

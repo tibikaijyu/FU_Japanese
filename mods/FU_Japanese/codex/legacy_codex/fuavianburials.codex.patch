@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "エイヴィア人の学者カーン・ホロベックが\nアビアン埋葬には多くの形態があり、この方法はしばしば故人の遺言と遺言から来る。 一部の鳥は大きな風船に取り付けられて浮くことを選び、他の鳥は火葬を好む。 多くは単に埋葬を選ぶが、それは墓に埋葬されることになるアビアンにとって最も重要なものに過ぎない。"
+      "value": "アヴィアンの学者カーン・ホロウビーク著\nアヴィアンの埋葬には、さまざまな形がある。方法は、多くの場合、故人の遺言に従う。大きな風船につながれて空へ流れていく者も、火葬を望む者もいる。単に土葬を選ぶ者が多いが、墓所へ葬られるのは、特に重要なアヴィアンだけだ。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/contentPages/1",
-      "value": "私たちの墓は広大で、多くのものであり、時代を経て生まれた太陽は、それらの多くに安置されていると言われています。 もちろん、サンボーンの遺体の場所は、略奪者の可能性のために開示されたことはありませんが、一つの墓には神の体を保持することができます。 "
+      "value": "我らの墓所は広大で、数も多い。多くには、歴代のサンボーンが眠るという。盗掘の恐れから、その遺体の場所が公表されたことはない。だが、足を踏み入れた墓所に、神の体があるかもしれないのだ。 "
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/contentPages/2",
-      "value": "私たちの神が人の間に埋もれていると考えるのは奇妙です。 私たちの神々が死にかけているのを思い浮かべても、残されているのはクルエクスだけです。 彼は永遠に生きている。"
+      "value": "神々が、定命の者の間に葬られているとは、奇妙なことだ。神が死ぬというのも奇妙だが、残るのは、もはやクルーエクスだけ。永遠に生きられんことを。"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "クルーエクス: クルエクス「死の後」シリーズ"
+      "value": "クルーエクス：死後の世界シリーズ"
     }
   ],
   [
@@ -57,6 +57,18 @@
       "op": "replace",
       "path": "/title",
       "value": "アヴィアン埋葬"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "by K'arn Hollowbeak, Avian scholar\r\nThere are many forms of Avian burial, and the method often comes from the last will and testament of the deceased. Some Avians choose to float off attached to large balloons, while others favour cremation. Many simply opt for burial, but it is only the most important Avians who end up interred in tombs."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "アヴィアンの学者カーン・ホロウビーク著\nアヴィアンの埋葬には、さまざまな形がある。方法は、多くの場合、故人の遺言に従う。大きな風船につながれて空へ流れていく者も、火葬を望む者もいる。単に土葬を選ぶ者が多いが、墓所へ葬られるのは、特に重要なアヴィアンだけだ。"
     }
   ]
 ]

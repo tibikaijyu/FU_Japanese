@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "火は発射体の破裂を照射した。\n^yellow;放射線燃焼に影響を及ぼす^reset;"
+      "value": "放射線を帯びた弾をバースト射撃する。\n^yellow;放射線熱傷を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "イラジウムバーストガン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fires irradiated bursts of projectiles.\r\n^yellow;Inflicts radiation burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "放射線を帯びた弾をバースト射撃する。\n^yellow;放射線熱傷を付与^reset;"
     }
   ]
 ]

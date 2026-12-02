@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "放浪者にとって非常に有用な武器。\n^yellow;狩りの武器としてのカウント^reset;\n^green;放射線燃焼の原因^reset;"
+      "value": "放浪者にとって非常に有用な武器。\n^yellow;狩猟武器として扱われる^reset;\n^green;放射線熱傷を付与^reset;"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "放浪者にとって非常に有用な武器。\n^yellow;狩りの武器としてのカウント^reset;\n^green;放射線燃焼の原因^reset;"
+      "value": "放浪者にとって非常に有用な武器。\n^yellow;狩猟武器として扱われる^reset;\n^green;放射線熱傷を付与^reset;"
     }
   ],
   [
@@ -56,7 +56,31 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "^cyan;スナイパーライフル^reset; ^yellow;^reset;"
+      "value": "^cyan;エクスパー狙撃ライフル^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Highly useful weapon for wanderers.\r\n^yellow;Counts as Hunting weapon^reset;\r\n^green;Causes Radiation Burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "放浪者にとって非常に有用な武器。\n^yellow;狩猟武器として扱われる^reset;\n^green;放射線熱傷を付与^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "Highly useful weapon for wanderers.\r\n^yellow;Counts as Hunting weapon^reset;\r\n^green;Causes Radiation Burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "放浪者にとって非常に有用な武器。\n^yellow;狩猟武器として扱われる^reset;\n^green;放射線熱傷を付与^reset;"
     }
   ]
 ]

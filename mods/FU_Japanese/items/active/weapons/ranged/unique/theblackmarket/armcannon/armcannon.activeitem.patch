@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "前腕に取り付けられます。 エネルギー発火。\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;"
+      "value": "前腕に装着する。エネルギー弾を発射。\n^yellow;セットボーナスでは「エネルギー」として扱われる^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "アームキャノン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Attaches to the forearm. Fires energy blasts.\r\n^yellow;Counts as 'energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "前腕に装着する。エネルギー弾を発射。\n^yellow;セットボーナスでは「エネルギー」として扱われる^reset;"
     }
   ]
 ]

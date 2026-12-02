@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "深海から作られた。 そして憎しみ。 たくさんの憎しみ。\n^cyan; 毒を与える ^reset;"
+      "value": "深海から作られた。 そして憎しみ。 たくさんの憎しみ。\n^cyan;毒を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "サンゴの長い剣"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Made from the depths. And hate. Lots and lots of hate.\r\n^cyan;Inflicts Poisoned^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "深海から作られた。 そして憎しみ。 たくさんの憎しみ。\n^cyan;毒を付与^reset;"
     }
   ]
 ]

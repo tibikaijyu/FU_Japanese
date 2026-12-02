@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "血にまみれた戦士のために。\n+^green;25^reset;% 氷抵抗"
+      "value": "本当に血に狂った戦士のために。\n氷耐性+^green;25^reset;%"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "テルシアンXIXヘルム"
+      "value": "テルシアンXixの兜"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "For the truly blood-crazed warrior.\r\n+^green;25^reset;% Ice Resist"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "本当に血に狂った戦士のために。\n氷耐性+^green;25^reset;%"
     }
   ]
 ]

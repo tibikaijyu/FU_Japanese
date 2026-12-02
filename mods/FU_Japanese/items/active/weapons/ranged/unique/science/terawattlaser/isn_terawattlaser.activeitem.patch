@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "発射速度は? やったぞ!\n^yellow;弾頭発射体^reset;"
+      "value": "連射速度が欲しかった？ これで決まりだ！\n^yellow;跳ね返る弾^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "XTレーザーリピータ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "You wanted firing speed? You've got it!\r\n^yellow;Bouncing projectiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "連射速度が欲しかった？ これで決まりだ！\n^yellow;跳ね返る弾^reset;"
     }
   ]
 ]

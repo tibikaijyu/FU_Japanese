@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "内部に含まれていた古代人の熟達。\n^cyan;副射撃 を消火する ^reset;"
+      "value": "古代人の熟練の技が込められている。\n^cyan;殲滅的な副射撃^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "古代の学術"
+      "value": "古代の大鎌"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Mastery of the ancients contained within.\r\n^cyan;Eradicating Alt-Fire^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "古代人の熟練の技が込められている。\n^cyan;殲滅的な副射撃^reset;"
     }
   ]
 ]

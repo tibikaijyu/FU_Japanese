@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "氷のように寒い。\n^yellow;8 ヒットコンボ^reset;"
+      "value": "氷のように冷たい。\n^yellow;8ヒットコンボ^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "アイソゲンカタナ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Cold as ice.\r\n^yellow;8 hit combo^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "氷のように冷たい。\n^yellow;8ヒットコンボ^reset;"
     }
   ]
 ]

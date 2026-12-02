@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "未知で未知な物質の魂の切り裂き。\n^red;出血の原因^reset;"
+      "value": "時を経ても朽ちない未知の素材でできた、魂を切り裂く刃。\n^red;出血を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "シャドーリーパー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A soul-cleaver of ageless, unknown materials.\r\n^red;Inflicts Bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "時を経ても朽ちない未知の素材でできた、魂を切り裂く刃。\n^red;出血を付与^reset;"
     }
   ]
 ]

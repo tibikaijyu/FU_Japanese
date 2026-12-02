@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "クリスタルを基調としたクールなホイップ。 敵を氷の上に置け!\n^cyan;影響の遅い^reset;"
+      "value": "結晶で作られたクールなムチ。敵を冷やしてやれ！\n^cyan;減速を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ルナリホイップ"
+      "value": "ルナリの鞭"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A cool whip fashioned from crystal. Put your enemies on ice!\r\n^cyan;Inflicts Slow^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "結晶で作られたクールなムチ。敵を冷やしてやれ！\n^cyan;減速を付与^reset;"
     }
   ]
 ]

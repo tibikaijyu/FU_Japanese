@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "氷の冷たいスタンバイサイド。 ほとんどどんな手にも致命的です。\n^cyan;フロストバーン^reset;"
+      "value": "突き刺す側は氷のように冷たい。ほぼ誰が使っても命取り。\n^cyan;フロストバーンを付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "いそげんラピア"
+      "value": "アイソゲンレイピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Icey-cold stabby side. Deadly in almost any hand.\r\n^cyan;Inflicts Frost Burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "突き刺す側は氷のように冷たい。ほぼ誰が使っても命取り。\n^cyan;フロストバーンを付与^reset;"
     }
   ]
 ]

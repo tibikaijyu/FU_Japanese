@@ -2,7 +2,6 @@
 from pathlib import Path
 import json
 import re
-import pyjson5
 
 
 def sanitize(text):
@@ -65,6 +64,7 @@ def read_asset(path):
     try:
         return json.loads(text)
     except json.JSONDecodeError:
+        import pyjson5
         return pyjson5.loads(sanitize(text))
 
 

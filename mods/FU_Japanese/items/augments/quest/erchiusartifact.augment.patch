@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "エネルギー再生×^green;1.15^reset;\n^green;発光効果を付与^reset;"
+      "value": "エネルギー再生×^green;1.15^reset;\n^green;+発光^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "エルキウス・シャード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "E. Regen x^green;1.15^reset;\r\n^green;+Glow^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "エネルギー再生×^green;1.15^reset;\n^green;+発光^reset;"
     }
   ]
 ]

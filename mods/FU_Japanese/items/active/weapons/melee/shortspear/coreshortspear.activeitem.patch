@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "みんなにとってとても楽しい!\n^cyan;ハンティング武器^reset;"
+      "value": "誰もが焼けつくほど楽しめる！\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "コアショートスピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Searingly fun for everyone!\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "誰もが焼けつくほど楽しめる！\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

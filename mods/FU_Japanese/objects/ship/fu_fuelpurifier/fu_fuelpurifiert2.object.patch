@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "燃料を精製してから、船のFTLドライブに到達します。 ^green;10^reset;% で燃料コストを削減します。"
+      "value": "船のFTLドライブへ届く前に、燃料を精製する。燃料コストを^green;10^reset;%削減する。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "^cyan; 燃料精製機^reset;"
+      "value": "^cyan;高性能燃料精製装置^reset;"
     }
   ]
 ]

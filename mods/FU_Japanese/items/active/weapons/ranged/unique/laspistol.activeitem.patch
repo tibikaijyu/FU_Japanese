@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "銀河系の共通の横腕。\n^yellow;高信頼^reset;\n^yellow;セットボーナスの「エナジー」としてカウントします。^reset;"
+      "value": "銀河で広く使われる携帯拳銃。\n^yellow;高い信頼性^reset;\n^yellow;セットボーナスでは「エネルギー」として扱われる^reset;"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "優れた火力。 セクシーな女性。 ^yellow;高信頼^reset;"
+      "value": "優れた火力。色気のある光沢。^yellow;高い信頼性^reset;"
     }
   ],
   [
@@ -45,6 +45,18 @@
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
       "value": "散乱レーザーピストル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A common sidearm in the galaxy.\r\n^yellow;Reliable^reset;\r\n^yellow;Counts as 'Energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "銀河で広く使われる携帯拳銃。\n^yellow;高い信頼性^reset;\n^yellow;セットボーナスでは「エネルギー」として扱われる^reset;"
     }
   ]
 ]

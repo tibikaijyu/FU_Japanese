@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "力強い力で敵を切り刻む。\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;"
+      "value": "プリズムの力で、敵を切り刻む。\n^yellow;セットボーナスでは「エネルギー」として扱う^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "プリズム軸"
+      "value": "プリズムアックス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Chops up enemies with prismatic power.\r\n^yellow;Counts as 'energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "プリズムの力で、敵を切り刻む。\n^yellow;セットボーナスでは「エネルギー」として扱う^reset;"
     }
   ]
 ]

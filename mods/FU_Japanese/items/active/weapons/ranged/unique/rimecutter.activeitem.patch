@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "凍結ラウンドは、敵を良いミンチします。\n^yellow;凍結に影響を及ぼす^reset;"
+      "value": "凍結弾で敵をしっかりミンチにする。\n^yellow;凍結を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "タイムカッター"
+      "value": "ライムカッター"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "より速く、より危険です。\n^yellow;凍結に影響を及ぼす^reset;"
+      "value": "より速く、より危険です。\n^yellow;凍結を付与^reset;"
     }
   ],
   [
@@ -45,6 +45,30 @@
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
       "value": "^cyan;アイススライサー^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Freezing rounds mince enemies good.\r\n^yellow;Inflicts freezing^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "凍結弾で敵をしっかりミンチにする。\n^yellow;凍結を付与^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "Faster and more dangerous.\r\n^yellow;Inflicts freezing^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "より速く、より危険です。\n^yellow;凍結を付与^reset;"
     }
   ]
 ]

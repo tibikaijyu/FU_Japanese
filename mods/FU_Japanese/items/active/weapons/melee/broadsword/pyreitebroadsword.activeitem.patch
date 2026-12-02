@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ホットでメルティな刃。\n^cyan;ナパーム^reset;"
+      "value": "熱くて、とろける刃。\n^cyan;ナパームを付与^reset;"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ピライト広刃"
+      "value": "パイライト・ブロードソード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hot and melty blade.\r\n^cyan;Inflicts Napalm^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "熱くて、とろける刃。\n^cyan;ナパームを付与^reset;"
     }
   ]
 ]

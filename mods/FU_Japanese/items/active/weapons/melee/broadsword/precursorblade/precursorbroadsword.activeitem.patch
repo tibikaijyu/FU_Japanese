@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "信じられないほど鋭い集束光が刃を形成します。\n^cyan;放射線照射による熱傷^reset;"
+      "value": "信じられないほど鋭い集束光が刃を形成します。\n^cyan;放射線熱傷を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "前身のレンダーブレード"
+      "value": "先駆者のレンドブレード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Impossibly sharp focused light forms the blade.\r\n^cyan;Inflicts Radiation Burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "信じられないほど鋭い集束光が刃を形成します。\n^cyan;放射線熱傷を付与^reset;"
     }
   ]
 ]

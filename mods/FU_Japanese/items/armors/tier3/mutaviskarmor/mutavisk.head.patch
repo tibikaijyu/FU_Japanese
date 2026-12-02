@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; 損傷x ^green;0.75^reset;\n^yellow;^reset; ^cyan;免疫^reset;全ての放射線"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 落下ダメージ x^green;0.75^reset;\n^yellow;^reset; ^cyan;無効化^reset;: あらゆる放射線"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ムタヴィスクの兜"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Fall Damage x^green;0.75^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: All Radiation"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 落下ダメージ x^green;0.75^reset;\n^yellow;^reset; ^cyan;無効化^reset;: あらゆる放射線"
     }
   ]
 ]

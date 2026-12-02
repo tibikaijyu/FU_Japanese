@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ブルターニュのバイオリン由来の爆風が相手を斬る。\n^yellow;電化状態に影響を及ぼす^reset;\n^cyan; スローステータス ^reset;"
+      "value": "ヴィオリウム由来の凄まじい衝撃が敵を引き裂く。\n^yellow;帯電状態を付与^reset;\n^cyan;減速状態を付与^reset;"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "剣士"
+      "value": "スレッシャー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Brutal violium-derived blasts shred opponents.\r\n^yellow;Inflicts electrified status^reset;\r\n^cyan;Inflicts Slow status^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ヴィオリウム由来の凄まじい衝撃が敵を引き裂く。\n^yellow;帯電状態を付与^reset;\n^cyan;減速状態を付与^reset;"
     }
   ]
 ]

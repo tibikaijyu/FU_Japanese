@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "参加者: ビッグエイプ、グリーンフィンガー、ソーンウィングなど。\n\nビッグ・エイプ:では始めましょう 話し合うべき重要なことがある。\n\nグリーンフィンガー:[編集済み]\n\nソーンウィング: [編集済み]\n\n【編集部】本気ですか?"
+      "value": "参加者：ビッグ・エイプ、グリーンフィンガー、ソーンウィング、[Redacted]\n\nビッグ・エイプ：さて、始めよう。重要な話がある。\n\nグリーンフィンガー：[Redacted]\n\nソーンウィング：[Redacted]\n\n[Redacted]：本気なのか？"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/contentPages/1",
-      "value": "ビッグ・エイプ: [編集済み]\n\nビッグ・エイプ: [編集済み]\n\nビッグ・エイプ: [編集済み]\n\nビッグエイプ: だからこそ、ハイロトル と付き合うべきではないのです。\n\nソーンウィング: クルーエクスが助けてくれます。\n\nグリーンフィンガー:[編集済み]"
+      "value": "ビッグ・エイプ：[Redacted]\n\nビッグ・エイプ：[Redacted]\n\nビッグ・エイプ：[Redacted]\n\nビッグ・エイプ：そういうわけで、ハイロトルとは絶対に付き合うな。\n\nソーンウィング：クルーエクスよ、我らを救いたまえ。\n\nグリーンフィンガー：[Redacted]"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "特別会議の要旨"
+      "value": "奇妙な会議の議事録"
     }
   ],
   [
@@ -44,7 +44,31 @@
     {
       "op": "replace",
       "path": "/title",
-      "value": "会議時間"
+      "value": "会議の議事録"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "Participants: Big Ape, Greenfinger, Thornwing, [Redacted]\r\n\r\nBig Ape: So, let's get started then. We have important things to discuss.\r\n\r\nGreenfinger: [Redacted]\r\n\r\nThornwing: [Redacted]\r\n\r\n[Redacted]: Are you serious?"
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "参加者：ビッグ・エイプ、グリーンフィンガー、ソーンウィング、[Redacted]\n\nビッグ・エイプ：さて、始めよう。重要な話がある。\n\nグリーンフィンガー：[Redacted]\n\nソーンウィング：[Redacted]\n\n[Redacted]：本気なのか？"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/1",
+      "value": "Big Ape: [Redacted]\r\n\r\nBig Ape: [Redacted]\r\n\r\nBig Ape: [Redacted]\r\n\r\nBig Ape: And that's why you should never date a Hylotl.\r\n\r\nThornwing: Kluex save us.\r\n\r\nGreenfinger: [Redacted]"
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/1",
+      "value": "ビッグ・エイプ：[Redacted]\n\nビッグ・エイプ：[Redacted]\n\nビッグ・エイプ：[Redacted]\n\nビッグ・エイプ：そういうわけで、ハイロトルとは絶対に付き合うな。\n\nソーンウィング：クルーエクスよ、我らを救いたまえ。\n\nグリーンフィンガー：[Redacted]"
     }
   ]
 ]

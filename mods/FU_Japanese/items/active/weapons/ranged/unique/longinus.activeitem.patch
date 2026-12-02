@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "高音質。 すごく楽しい。\n^cyan; セットボーナスの「プラズマ」としてカウントします。^reset;\n^yellow;狩りの武器としてのカウント^reset;"
+      "value": "大口径。最高に楽しい。\n^cyan;セットボーナスでは「プラズマ」として扱われる。^reset;\n^yellow;狩猟武器として扱われる^reset;"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "高音質。 スーパーデュパー楽しい。\n^cyan; セットボーナスの「プラズマ」としてカウントします。^reset;\n^yellow;狩りの武器としてのカウント^reset;"
+      "value": "さらに大口径。もっともっと楽しい。\n^cyan;セットボーナスでは「プラズマ」として扱われる。^reset;\n^yellow;狩猟武器として扱われる^reset;"
     }
   ],
   [
@@ -45,6 +45,30 @@
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
       "value": "^cyan;ロンギヌス MkII^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "High-Calibre. Super fun.\r\n^cyan;Counts as 'plasma' for set bonuses.^reset;\r\n^yellow;Counts as Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "大口径。最高に楽しい。\n^cyan;セットボーナスでは「プラズマ」として扱われる。^reset;\n^yellow;狩猟武器として扱われる^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "Higher Calibre. Super duper fun.\r\n^cyan;Counts as 'plasma' for set bonuses.^reset;\r\n^yellow;Counts as Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "さらに大口径。もっともっと楽しい。\n^cyan;セットボーナスでは「プラズマ」として扱われる。^reset;\n^yellow;狩猟武器として扱われる^reset;"
     }
   ]
 ]

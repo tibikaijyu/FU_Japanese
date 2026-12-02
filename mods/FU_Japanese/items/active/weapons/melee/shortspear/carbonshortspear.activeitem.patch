@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "敵を突き刺すための高密度金属製のスパイク。\n^cyan;出血を引き起こす^reset;\n^cyan;ハンティング武器^reset;"
+      "value": "敵を貫くための、高密度の金属製の槍。\n^cyan;出血を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "炭素短絡"
+      "value": "カーボンの短槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A dense metal spear for puncturing enemies.\r\n^cyan;Inflicts bleeding^reset;\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "敵を貫くための、高密度の金属製の槍。\n^cyan;出血を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

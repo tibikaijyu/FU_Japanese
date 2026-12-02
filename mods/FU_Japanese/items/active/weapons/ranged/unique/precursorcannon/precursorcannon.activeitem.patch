@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "前駆体の圧縮された範囲。\n^cyan;料金^reset;"
+      "value": "プリカーサーの怒りを凝縮したもの。\n^cyan;チャージ可能^reset;"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "前駆体アニヒレータ"
+      "value": "プリカーサー・アニヒレーター"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The compressed rage of the Precursors.\r\n^cyan;Charges Up^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "プリカーサーの怒りを凝縮したもの。\n^cyan;チャージ可能^reset;"
     }
   ]
 ]

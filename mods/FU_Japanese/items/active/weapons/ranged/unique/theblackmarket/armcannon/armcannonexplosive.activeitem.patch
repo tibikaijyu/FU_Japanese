@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "前腕に取り付けられます。 爆風を発射する。\n^yellow;「ロケット発射機」、セットボーナスに^reset;"
+      "value": "前腕に装着する。爆発弾を発射。\n^yellow;セットボーナスでは「ロケットランチャー」として扱われる^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "^red; 武器大砲(ミサイル)^reset;"
+      "value": "^red;アームキャノン（ミサイル）^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Attaches to the forearm. Fires explosive blasts.\r\n^yellow;Counts as 'rocket launcher' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "前腕に装着する。爆発弾を発射。\n^yellow;セットボーナスでは「ロケットランチャー」として扱われる^reset;"
     }
   ]
 ]

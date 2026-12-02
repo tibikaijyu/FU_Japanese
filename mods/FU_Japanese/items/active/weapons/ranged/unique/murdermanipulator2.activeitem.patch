@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "食肉処理装置"
+      "value": "虐殺マニピュレーター"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters2/description",
-      "value": "愛はパンジーのためだ。 代わりにこれを試してみてください。"
+      "value": "愛なんて軟弱者のもの。代わりにこれを試そう。"
     }
   ],
   [
@@ -45,6 +45,18 @@
       "op": "replace",
       "path": "/upgradeParameters2/shortdescription",
       "value": "ヘイトビーム"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A repurposed manipulator. This one murders! Yay!\r\n^cyan;Floran^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "リユースされたマニピュレーター。 これは殺人です! やった!\n^cyan;フローラン^reset;"
     }
   ]
 ]

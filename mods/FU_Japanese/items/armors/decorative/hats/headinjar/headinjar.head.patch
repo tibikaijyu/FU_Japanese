@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "頭部の保存・保存に使用されます。 H2OG脂を充填します。 頭部を生かすための特殊な液体です。 栄養分が豊富で、飲むとさっぱりします。\n^cyan;免疫^reset;:酸素"
+      "value": "頭部を収納・保存するためのもの。頭部を生かしておく特殊な液体、H2OGfatで満たされている。栄養豊富で、飲むとさわやか。\n^cyan;無効化^reset;：酸欠"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ジャール号の頭"
+      "value": "瓶の中の頭"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Used to store and preserve heads. Filled with H2OGfat. A special liquid used to keep heads alive. It is rich in nutrients and refreshing to drink.\r\n^cyan;Immune^reset;: Oxygen"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "頭部を収納・保存するためのもの。頭部を生かしておく特殊な液体、H2OGfatで満たされている。栄養豊富で、飲むとさわやか。\n^cyan;無効化^reset;：酸欠"
     }
   ]
 ]

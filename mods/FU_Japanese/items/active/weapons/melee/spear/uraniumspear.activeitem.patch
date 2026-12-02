@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ウランが大きかった。 それはあなたの親切です。\n^cyan;ハンティング武器^reset;"
+      "value": "殺傷力の高い濃縮ウランが込められている。ご親切なことだ。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ウラン"
+      "value": "ウランのランス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Infused with deadly enriched uranium. That's kind of you.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "殺傷力の高い濃縮ウランが込められている。ご親切なことだ。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

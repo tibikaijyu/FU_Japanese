@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/altAbility/name",
-      "value": "衝撃手すり"
+      "value": "電撃グレネード"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "対ロボット戦用の信頼性の高い歩兵武器。\n^yellow; 電化 ^reset; に作用します。\n^green;Area-DenialAlt^reset;"
+      "value": "対ロボット戦で頼れる歩兵用武器。\n^yellow;帯電を付与^reset;\n^green;副射撃で範囲制圧^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "イオンライフル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Reliable infantry weapon for anti-robot warfare.\r\n^yellow;Inflicts Electrified^reset;\r\n^green;Area-Denial Alt^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "対ロボット戦で頼れる歩兵用武器。\n^yellow;帯電を付与^reset;\n^green;副射撃で範囲制圧^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "バグ修正を目的とした 3x3 エリア内のすべての衝突を破棄します。 ^red;前景タイルを削除します。^reset;"
+      "value": "バグ修正用に、3x3の範囲にある衝突判定をすべて除去します。^red;前景のタイルを削除します。^reset;"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "衝突修正ツール"
+      "value": "衝突判定修正ツール"
     }
   ]
 ]

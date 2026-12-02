@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "+^green;20^reset;% シャドウ&コズミックレジスト\n+^green;30^reset;%メンタル抵抗\n健康x^green;1.32^reset;"
+      "value": "闇耐性・宇宙耐性+^green;20^reset;%\n精神耐性+^green;30^reset;%\n体力 x^green;1.32^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^green;Yokarの目^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "+^green;20^reset;% Shadow & Cosmic Resist\r\n+^green;30^reset;% Mental Resistance\r\nHealth x^green;1.32^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "闇耐性・宇宙耐性+^green;20^reset;%\n精神耐性+^green;30^reset;%\n体力 x^green;1.32^reset;"
     }
   ]
 ]

@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "放射性物質を動力源として利用。 ^orange;10-360W ^reset; を生成し、燃料スロットを個別に出力します。 高い出力は ^red; 放射線 ^reset; を生成する。 ^blue;左入力 ^reset;:ON/OFFスイッチ"
+      "value": "放射性物質を使って発電する。発電量は^orange;10-360W^reset;で、各燃料スロットは独立して出力する。高出力時には^red;放射線^reset;を発生させる。^blue;左側の入力端子^reset;：オン／オフ切替。"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/floranDescription",
-      "value": "ロッスが入り、パワーが出てきます。"
+      "value": "燃料棒を入れたら、電力が出てくるぞ。"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/glitchDescription",
-      "value": "神経質。 これを賢く使わないといけない。"
+      "value": "不安。使い方を誤ると、悲惨な結果を招く。"
     }
   ],
   [
@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/humanDescription",
-      "value": "こっちは、船外へ出ないようにしよう...。"
+      "value": "これでやりすぎないようにしよう……。"
     }
   ],
   [

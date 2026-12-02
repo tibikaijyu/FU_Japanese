@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/altAbility/name",
-      "value": "スタン圏"
+      "value": "気絶球"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "素早い火の放射能喜び!\n^yellow;放射線照射による熱傷^reset;"
+      "value": "放射能の喜びを連射しよう！\n^yellow;放射線熱傷を付与^reset;"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "クリッパー機関銃"
+      "value": "クリプラー機関銃"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Rapid fire radioactive joy!\r\n^yellow;Inflicts Radiation Burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "放射能の喜びを連射しよう！\n^yellow;放射線熱傷を付与^reset;"
     }
   ]
 ]

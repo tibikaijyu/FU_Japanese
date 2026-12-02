@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "プリズムクオータースタッフ"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Beat em down.\r\n^yellow;Counts as 'energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "殴りなさい。\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;"
+    }
   ]
 ]

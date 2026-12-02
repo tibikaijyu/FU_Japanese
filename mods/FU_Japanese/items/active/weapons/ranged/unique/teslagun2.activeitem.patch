@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "改良されたTesla製の銃。\n^yellow;トリッキー、しかし危険。^reset;\n^cyan;Alt 火災を消火する ^reset;"
+      "value": "大幅に改造されたテスラガン。\n^yellow;扱いは難しいが、危険な武器だ。^reset;\n^cyan;敵を殲滅する副射撃^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^cyan;マーシー^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A heavily modified Tesla gun.\r\n^yellow;Tricky, but dangerous.^reset;\r\n^cyan;Decimating Alt Fire^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "大幅に改造されたテスラガン。\n^yellow;扱いは難しいが、危険な武器だ。^reset;\n^cyan;敵を殲滅する副射撃^reset;"
     }
   ]
 ]

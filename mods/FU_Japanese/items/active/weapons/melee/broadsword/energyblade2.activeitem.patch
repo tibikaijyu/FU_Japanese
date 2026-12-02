@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "非常に破壊的。 目を突っ込むな。\n^blue; 電化 ^reset; に作用します。\n^cyan;Epic Swooshy Alt^reset;"
+      "value": "破壊力抜群。自分の目を突かないように。\n^blue;帯電を付与^reset;\n^cyan;ド派手にぶん回す副攻撃^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "反物質ブレード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Highly destructive. Don't poke your eye out.\r\n^blue;Inflicts Electrified^reset;\r\n^cyan;Epic Swooshy Alt^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "破壊力抜群。自分の目を突かないように。\n^blue;帯電を付与^reset;\n^cyan;ド派手にぶん回す副攻撃^reset;"
     }
   ]
 ]

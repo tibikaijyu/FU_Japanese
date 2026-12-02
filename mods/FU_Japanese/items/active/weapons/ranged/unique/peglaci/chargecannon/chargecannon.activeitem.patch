@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "帯電して、放射性電気ブラストを放出する。\n^yellow;チャージでダメージを増加します。^reset;"
+      "value": "チャージして、放射線と電気の弾を放つ。\n^yellow;チャージでダメージ増加^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "赤色帯電体"
+      "value": "放射線チャージャー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Charge and release radioactive-electric blasts.\r\n^yellow;Increases damage with charge^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "チャージして、放射線と電気の弾を放つ。\n^yellow;チャージでダメージ増加^reset;"
     }
   ]
 ]

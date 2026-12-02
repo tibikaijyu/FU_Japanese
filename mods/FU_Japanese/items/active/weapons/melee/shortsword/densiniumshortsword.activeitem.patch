@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "優れた職人技。 ほとんど壊れない。\n^cyan; 電化 ^reset; に作用します。"
+      "value": "優れた職人技。 ほとんど壊れない。\n^cyan;帯電を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "短刀"
+      "value": "デンシニウムの短剣"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Superior craftsmanship. Nearly unbreakable.\r\n^cyan;Inflicts Electrified^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "優れた職人技。 ほとんど壊れない。\n^cyan;帯電を付与^reset;"
     }
   ]
 ]

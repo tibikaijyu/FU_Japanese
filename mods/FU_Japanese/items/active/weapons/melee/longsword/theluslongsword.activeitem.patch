@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ロシアロングソード"
+      "value": "テルシアンの長剣"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A lethal edged weapon of the Thelusians.\r\n^cyan;Counts as Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "テルシアンの致命的な刃の武器。\n^cyan;狩りの武器としてのカウント^reset;"
     }
   ]
 ]

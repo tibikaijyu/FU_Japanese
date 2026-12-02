@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "敵を氷の上に置きなさい。\n^green;ドローンを生成^reset;\n^cyan;スローな敵^reset;"
+      "value": "敵を氷漬けにしてやれ。\n^green;ドローンを生成する^reset;\n^cyan;敵の動きを遅くする^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ツェルチウム狙撃ライフル"
+      "value": "ゼルケシウムの狙撃銃"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Put your enemies on ice.\r\n^green;Generate drones^reset;\r\n^cyan;Slows enemies^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "敵を氷漬けにしてやれ。\n^green;ドローンを生成する^reset;\n^cyan;敵の動きを遅くする^reset;"
     }
   ]
 ]

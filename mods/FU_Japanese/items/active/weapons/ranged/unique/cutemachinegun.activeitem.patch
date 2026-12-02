@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "プリズマティック機関銃"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Light up the room. With death.\r\n^yellow;Counts as 'energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "部屋を照らしなさい。 死によって。\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;"
+    }
   ]
 ]

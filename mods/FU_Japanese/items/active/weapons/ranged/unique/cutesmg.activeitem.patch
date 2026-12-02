@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "エネルギー弾丸で彼らを殺せ!\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;"
+      "value": "エネルギー弾で、死ぬまで抱きしめてあげよう！\n^yellow;セットボーナスでは「エネルギー」として扱われる^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "虹色のサブマシンガン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Snuggle them to death with energy bullets!\r\n^yellow;Counts as 'energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "エネルギー弾で、死ぬまで抱きしめてあげよう！\n^yellow;セットボーナスでは「エネルギー」として扱われる^reset;"
     }
   ]
 ]

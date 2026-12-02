@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "敵が避けることを好むミニミサイルを発射する...しかし、できません!\n^yellow;ホーミング発射体^reset;"
+      "value": "敵が避けたくても避けられない、小型ミサイルを撃つ！\n^yellow;追尾弾^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "マイクロロケットランチャー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fires mini-missiles that enemies prefer to avoid...but can't!\r\n^yellow;Homing projectiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "敵が避けたくても避けられない、小型ミサイルを撃つ！\n^yellow;追尾弾^reset;"
     }
   ]
 ]

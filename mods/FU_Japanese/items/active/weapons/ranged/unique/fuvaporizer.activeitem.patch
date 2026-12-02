@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "負のエネルギーは全ての固体を根絶する。\n^yellow;極限の火の速度^reset;\n^green; 麻痺alt-炎^reset;"
+      "value": "負のエネルギーで、あらゆる固体物質を消し去る。\n^yellow;極めて速い射撃^reset;\n^green;副射撃で麻痺させる^reset;"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "前駆気化器"
+      "value": "プリカーサー・ヴェイパライザー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Negative energy eradicates all solid matter.\r\n^yellow;Extreme fire speed^reset;\r\n^green;Paralyzing alt-Fire^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "負のエネルギーで、あらゆる固体物質を消し去る。\n^yellow;極めて速い射撃^reset;\n^green;副射撃で麻痺させる^reset;"
     }
   ]
 ]

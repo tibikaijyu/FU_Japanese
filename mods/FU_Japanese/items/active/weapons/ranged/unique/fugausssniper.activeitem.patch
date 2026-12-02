@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "いくつかのコイルステージを持つ強力なコンデンサ。\n^yellow;領域損傷^reset;\n^yellow;ハンティング武器^reset;\n^yellow;高速発射体^reset;"
+      "value": "強力なコンデンサと、多段のコイル。\n^yellow;範囲ダメージ^reset;\n^yellow;狩猟武器^reset;\n^yellow;高速弾^reset;"
     }
   ],
   [
@@ -32,7 +32,31 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "オーバークロックされたコンデンサはガウス力学を極端に利用する。\n^yellow;領域損傷^reset;\n^yellow;ハンティング武器^reset;\n^yellow;高速発射体^reset;"
+      "value": "オーバークロックしたコンデンサで、ガウスの原理を極限まで活用する。\n^yellow;範囲ダメージ^reset;\n^yellow;狩猟武器^reset;\n^yellow;高速弾^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Powerful capacitors with several coil stages.\r\n^yellow;Area damage^reset;\r\n^yellow;Hunting weapon^reset;\r\n^yellow;High velocity projectile^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "強力なコンデンサと、多段のコイル。\n^yellow;範囲ダメージ^reset;\n^yellow;狩猟武器^reset;\n^yellow;高速弾^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "Overclocked capacitors take Gaussian mechanics to the extreme.\r\n^yellow;Area damage^reset;\r\n^yellow;Hunting weapon^reset;\r\n^yellow;High velocity projectile^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "オーバークロックしたコンデンサで、ガウスの原理を極限まで活用する。\n^yellow;範囲ダメージ^reset;\n^yellow;狩猟武器^reset;\n^yellow;高速弾^reset;"
     }
   ]
 ]

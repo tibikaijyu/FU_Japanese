@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "毒雲を排出する。 楽しい。\n^yellow; 毒を与える ^reset;"
+      "value": "毒雲を排出する。 楽しい。\n^yellow;毒を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "毒エジェクター"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ejects poisonous clouds. Fun.\r\n^yellow;Inflicts Poisoned^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "毒雲を排出する。 楽しい。\n^yellow;毒を付与^reset;"
     }
   ]
 ]

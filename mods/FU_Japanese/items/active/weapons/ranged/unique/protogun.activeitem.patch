@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "このエネルギーショットガンで幸せに敵を爆破します。\n^yellow;弾頭発射体^reset;"
+      "value": "このエネルギーショットガンで、楽しく敵を吹き飛ばそう。\n^yellow;跳ね返る弾^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "プロトガン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Blast foes happily with this energy shotgun.\r\n^yellow;Bouncing projectiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "このエネルギーショットガンで、楽しく敵を吹き飛ばそう。\n^yellow;跳ね返る弾^reset;"
     }
   ]
 ]

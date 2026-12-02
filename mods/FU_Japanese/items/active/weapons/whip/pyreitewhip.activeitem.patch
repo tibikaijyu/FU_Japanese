@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "これより熱くなることはない。 それを君と同じように取りなさい。\n^cyan;ナパーム^reset;"
+      "value": "これ以上熱いムチはない。どう解釈するかはご自由に。\n^cyan;ナパームを付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "パイライトホイップ"
+      "value": "パイライトのムチ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "There is no whip hotter than this. Take that as you will.\r\n^cyan;Inflicts Napalm^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "これ以上熱いムチはない。どう解釈するかはご自由に。\n^cyan;ナパームを付与^reset;"
     }
   ]
 ]

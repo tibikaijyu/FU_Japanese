@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "奇妙でユニークな武器は、頭を回すことが保証されています。 そして、それらを削除します。\n^yellow;ブーメラン-blasts, ^cyan;フローラン ^reset;"
+      "value": "確実に振り向かせる、奇妙でユニークな武器。そして、その頭を落とす。\n^yellow;ブーメラン状の弾、^cyan;フローラン^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ヴァシュタカッター"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A weird and unique weapon guaranteed to turn heads. And remove them.\r\n^yellow;Boomerang-blasts, ^cyan;Floran^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "確実に振り向かせる、奇妙でユニークな武器。そして、その頭を落とす。\n^yellow;ブーメラン状の弾、^cyan;フローラン^reset;"
     }
   ]
 ]

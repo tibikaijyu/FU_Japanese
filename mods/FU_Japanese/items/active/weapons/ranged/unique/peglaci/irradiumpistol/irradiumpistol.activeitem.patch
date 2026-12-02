@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "放射線は決してとても愛らしい致命的ではありません。\n^yellow;放射線燃焼に影響を及ぼす^reset;"
+      "value": "こんなに愛らしく、しかも致命的な放射線は初めて。\n^yellow;放射線熱傷を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "イラジウムピストル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Radiation has never been so adorably lethal.\r\n^yellow;Inflicts radiation burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "こんなに愛らしく、しかも致命的な放射線は初めて。\n^yellow;放射線熱傷を付与^reset;"
     }
   ]
 ]

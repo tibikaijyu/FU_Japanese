@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "これを打ち負かすようなカタナはない。\n^cyan; Massive 10 - コンボヒット!^reset;"
+      "value": "これを超える刀はない。\n^cyan;強烈な10ヒットコンボ！^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "カタナアテリアウム"
+      "value": "エーテリウムの刀"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "真剣な男の剣。"
+      "value": "屈強な男にふさわしい、頑丈な刀。"
     }
   ],
   [
@@ -44,7 +44,19 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "アテロームソウルスラッシャー"
+      "value": "エーテリウム・ソウルスラッシャー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "There isn't any katana that can top this.\r\n^cyan;Massive 10-hit combo!^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "これを超える刀はない。\n^cyan;強烈な10ヒットコンボ！^reset;"
     }
   ]
 ]

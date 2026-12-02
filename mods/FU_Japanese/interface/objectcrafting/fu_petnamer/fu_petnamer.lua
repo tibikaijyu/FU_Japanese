@@ -40,7 +40,7 @@ function petHouseButton()
 								widget.setText("nameTextbox", "非対応のMODを検出")
 							end)
 						else
-							widget.setText("nameTextbox", "追加種族のペットにはBYOS Modded Race Support Patchが必要です")
+							widget.setText("nameTextbox", "MODで追加されたペットにはBYOS Modded Race Support Patchが必要です")
 						end
 					end)
 				else

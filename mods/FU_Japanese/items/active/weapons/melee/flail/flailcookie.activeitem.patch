@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "それは...クッキーを撃つ。\n^cyan;ブロックを壊す...何とか^reset;"
+      "value": "これは…クッキーを撃つ。\n^cyan;どういうわけかブロックも壊す^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "クッキー・ストライカー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "It...shoots a cookie.\r\n^cyan;Breaks blocks...somehow^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "これは…クッキーを撃つ。\n^cyan;どういうわけかブロックも壊す^reset;"
     }
   ]
 ]

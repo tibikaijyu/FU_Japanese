@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "+^green;10^reset;%槍/弓 マスター。\n健康x^green;1.12^reset;\n^cyan;免疫:電化 ^reset;"
+      "value": "+^green;10^reset;% 槍/弓 習熟度\n体力 x^green;1.12^reset;\n^cyan;無効化: 帯電^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "骨トロフィー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "+^green;10^reset;% Spear/Bow Mastery\r\nHealth x^green;1.12^reset;\r\n^cyan;Immune: Electrified^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+^green;10^reset;% 槍/弓 習熟度\n体力 x^green;1.12^reset;\n^cyan;無効化: 帯電^reset;"
     }
   ]
 ]

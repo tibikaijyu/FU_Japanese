@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "凍った死と敵対する。\n^cyan;目標を遅くする ^reset;"
+      "value": "氷の死で敵を刈り取れ。\n^cyan;標的を減速させる^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "氷"
+      "value": "アイサー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Reap foes with icey death.\r\n^cyan;Slows targets ^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "氷の死で敵を刈り取れ。\n^cyan;標的を減速させる^reset;"
     }
   ]
 ]

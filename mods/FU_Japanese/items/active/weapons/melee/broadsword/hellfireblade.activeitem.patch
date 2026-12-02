@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ホットとスパイシーなダイの側面。\n^cyan;焼成現象^reset;"
+      "value": "熱くて刺激的。付け合わせは死。\n^cyan;炎上を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "地獄炎刃"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hot and spicy with a side of die.\r\n^cyan;Inflicts Burning^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "熱くて刺激的。付け合わせは死。\n^cyan;炎上を付与^reset;"
     }
   ]
 ]

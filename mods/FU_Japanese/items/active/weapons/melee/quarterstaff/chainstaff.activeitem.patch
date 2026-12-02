@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "スライスし、ダイスし、仮設の杖として機能します。\n^cyan;出血を引き起こす^reset;"
+      "value": "薄切りにも、みじん切りにも…間に合わせの杖にも使える。\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "チェーンスタッフ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "It slices, it dices...and acts as a makeshift walking stick.\r\n^cyan;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "薄切りにも、みじん切りにも…間に合わせの杖にも使える。\n^cyan;出血を付与^reset;"
     }
   ]
 ]

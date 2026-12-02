@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;12^reset;% スピード ^green;8^reset;% ジャンプ\n^yellow;^reset; +^green;25^reset;% ジャンプ技術効率\n^yellow;^reset; +^green;25^reset;% ダッシュ/回避 技術効率\n^yellow;^reset; +^green;25^reset;% フェーズテック効率\n^yellow;^reset;短剣/ピストル:+^green;4^reset;%クリティカル率"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;12^reset;% 移動速度, ^green;8^reset;% ジャンプ力\n^yellow;^reset; +^green;25^reset;% ジャンプテック効率\n^yellow;^reset; +^green;25^reset;% ダッシュ/回避テック効率\n^yellow;^reset; +^green;25^reset;% フェーズテック効率\n^yellow;^reset; 短剣/ピストル: +^green;4^reset;% クリティカル率"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "エージェント・ヘッドセット"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;12^reset;% Speed, ^green;8^reset;% Jump\r\n^yellow;^reset; +^green;25^reset;% Jump Tech Efficiency\r\n^yellow;^reset; +^green;25^reset;% Dash/Dodge Tech Efficiency\r\n^yellow;^reset; +^green;25^reset;% Phase Tech Efficiency\r\n^yellow;^reset; Dagger/Pistol: +^green;4^reset;% Crit Chance"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;12^reset;% 移動速度, ^green;8^reset;% ジャンプ力\n^yellow;^reset; +^green;25^reset;% ジャンプテック効率\n^yellow;^reset; +^green;25^reset;% ダッシュ/回避テック効率\n^yellow;^reset; +^green;25^reset;% フェーズテック効率\n^yellow;^reset; 短剣/ピストル: +^green;4^reset;% クリティカル率"
     }
   ]
 ]

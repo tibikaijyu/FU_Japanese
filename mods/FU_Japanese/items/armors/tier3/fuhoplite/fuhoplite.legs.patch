@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset;+^green;20^reset;%盾 再生、+^green;10^reset;%シールドバッシュ/押し出し\n^yellow;^reset; +^green;12^reset;% ノックバック抵抗\n^yellow;^reset;(ショート) スピアス:+^green;3^reset;% クリティカルチャンス\n^yellow;^reset;山岳^reset;:+^green;2.5^reset;%クリティカル チャンス\n^yellow;^reset; ^cyan;免疫 : 原毒^reset;"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; シールド再生+^green;20^reset;%、シールドバッシュ/押し出し+^green;10^reset;%\n^yellow;^reset; ノックバック耐性+^green;12^reset;%\n^yellow;^reset; （短）槍: クリティカル率+^green;3^reset;%\n^yellow;^reset; 山岳^reset;: クリティカル率+^green;2.5^reset;%\n^yellow;^reset; ^cyan;無効化：プロト毒^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ホプリット・グレイブ"
+      "value": "ホプライトのすね当て"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;20^reset;% Shield Regen, +^green;10^reset;% Shield Bash/Push\r\n^yellow;^reset; +^green;12^reset;% Knockback Resist\r\n^yellow;^reset; (Short) Spears: +^green;3^reset;% Crit Chance\r\n^yellow;^reset; Mountainous^reset;: +^green;2.5^reset;% Crit Chance\r\n^yellow;^reset; ^cyan;Immune: Proto-Poison^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; シールド再生+^green;20^reset;%、シールドバッシュ/押し出し+^green;10^reset;%\n^yellow;^reset; ノックバック耐性+^green;12^reset;%\n^yellow;^reset; （短）槍: クリティカル率+^green;3^reset;%\n^yellow;^reset; 山岳^reset;: クリティカル率+^green;2.5^reset;%\n^yellow;^reset; ^cyan;無効化：プロト毒^reset;"
     }
   ]
 ]

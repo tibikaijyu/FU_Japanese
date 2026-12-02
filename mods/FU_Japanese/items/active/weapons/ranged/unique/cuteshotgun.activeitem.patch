@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "散弾銃"
+      "value": "プリズマティック・ショットガン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fires colorful blasts.\r\n^yellow;Counts as 'energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "カラフルな爆風を発射する。\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;"
     }
   ]
 ]

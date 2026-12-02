@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "従来のロケット発射装置ではない。\n^yellow;照明エリア^reset;\n^green; 長寿命発射体 ^reset;"
+      "value": "型破りなロケットランチャー。\n^yellow;周囲を照らす^reset;\n^green;持続時間の長い弾^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ルナリ大砲"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A non-conventional rocket launcher.\r\n^yellow;Lights areas^reset;\r\n^green;Long-lived projectiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "型破りなロケットランチャー。\n^yellow;周囲を照らす^reset;\n^green;持続時間の長い弾^reset;"
     }
   ]
 ]

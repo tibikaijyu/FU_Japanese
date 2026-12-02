@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; ^cyan;ゆっくりと落ちる^reset;\n^yellow;^reset; ^cyan;免疫^reset;:酸素、圧力、ガス、極端放射線。"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;ゆっくりと落ちる^reset;\n^yellow;^reset; ^cyan;無効化^reset;:酸欠、圧力、ガス、極度の放射線"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ヴァルキリー・ハードスーツ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; ^cyan;Slow Fall^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Oxygen, Pressure, Gas, Extreme Radiation"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;ゆっくりと落ちる^reset;\n^yellow;^reset; ^cyan;無効化^reset;:酸欠、圧力、ガス、極度の放射線"
     }
   ]
 ]

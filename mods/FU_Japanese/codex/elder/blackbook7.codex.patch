@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "混迷を表すハイブマインドを呼び出す。\n    混乱感を呼び起こす。\n    順序なし。\n    ネズペルディアの混乱の精神ザルゴ\n    壁の後ろで待つ人。\n    "
+      "value": "混沌を体現する集合精神を呼び起こす。\n    混沌の感覚を呼び起こす。\n    秩序なく。\n    混沌のネズペルディア集合精神。ザルゴ。\n    壁の向こうで待つ者。\n    "
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/title",
-      "value": "カロシュビール"
+      "value": "Xallosh Feer"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "To invoke the hive-mind representing chaos.\r\n    Invoking the feeling of chaos.\r\n    With out order.\r\n    The Nezperdian hive-mind of chaos. Zalgo.\r\n    He who Waits Behind The Wall.\r\n    "
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "混沌を体現する集合精神を呼び起こす。\n    混沌の感覚を呼び起こす。\n    秩序なく。\n    混沌のネズペルディア集合精神。ザルゴ。\n    壁の向こうで待つ者。\n    "
     }
   ]
 ]

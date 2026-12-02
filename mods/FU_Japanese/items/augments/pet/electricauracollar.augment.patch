@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "あなたのペットは電気オーラをゲット!\n^green;+20%^reset;電気抵抗"
+      "value": "あなたのペットは電気オーラをゲット!\n^green;+20%^reset; 電気 耐性"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ショック・オーラ・コラーI"
+      "value": "電撃オーラの首輪I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Your pet gets an electric aura!\r\n^green;+20%^reset; Electric Resistance"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "あなたのペットは電気オーラをゲット!\n^green;+20%^reset; 電気 耐性"
     }
   ]
 ]

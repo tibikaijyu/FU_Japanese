@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^yellow;壁から跳ねる^reset;\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;"
+      "value": "^yellow;壁で跳ね返る^reset;\n^yellow;セットボーナスでは「エネルギー」として扱う^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "テレブリアムチャクラム"
+      "value": "テレブリウムチャクラム"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^yellow;Bounces off walls^reset;\r\n^yellow;Counts as 'energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^yellow;壁で跳ね返る^reset;\n^yellow;セットボーナスでは「エネルギー」として扱う^reset;"
     }
   ]
 ]

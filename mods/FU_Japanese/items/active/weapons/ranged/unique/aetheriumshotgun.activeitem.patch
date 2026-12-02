@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "死を約束する爆風を消す。\n^cyan; エネルギー兵器 ^reset; 。"
+      "value": "死を約束する、すべてを消し去る爆撃。\n^cyan;エネルギー武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "チタンエーテル"
+      "value": "エーテリウム・タイタン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Obliterating blasts that promise death.\r\n^cyan;Energy weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "死を約束する、すべてを消し去る爆撃。\n^cyan;エネルギー武器^reset;"
     }
   ]
 ]

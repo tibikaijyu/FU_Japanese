@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "生のカオスから作られた。\n^cyan;ハンティング武器^reset;"
+      "value": "生のカオスから作られた。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "火炎器"
+      "value": "ヘルファイアの槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Made from the stuff of raw Chaos.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "生のカオスから作られた。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

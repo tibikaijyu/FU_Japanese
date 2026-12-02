@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "汎用的で致命的な古代の武器。\n^cyan;速い発射体^reset;\n^yellow;Phasing alt-fire^reset;"
+      "value": "万能で殺傷力の高い古代の武器。\n^cyan;弾速が速い^reset;\n^yellow;位相型の副射撃^reset;"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "古代の炭化物"
+      "value": "古代のカービン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Versatile and lethal ancient weapon.\r\n^cyan;Fast projectiles^reset;\r\n^yellow;Phasing alt-fire^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "万能で殺傷力の高い古代の武器。\n^cyan;弾速が速い^reset;\n^yellow;位相型の副射撃^reset;"
     }
   ]
 ]

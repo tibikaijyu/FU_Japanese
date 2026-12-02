@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "凍った霧があなたの楽しみを武器に\n^yellow;凍結に影響を及ぼす^reset;\n^green;マルチショット^reset;"
+      "value": "凍てつく霧を、楽しめる武器にした\n^yellow;凍結を付与^reset;\n^green;マルチショット^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ミストラルアイススロー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Freezing mists weaponized for your enjoyment\r\n^yellow;Inflicts freezing^reset;\r\n^green;Multi-shot^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "凍てつく霧を、楽しめる武器にした\n^yellow;凍結を付与^reset;\n^green;マルチショット^reset;"
     }
   ]
 ]

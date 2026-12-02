@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "肉と他の粗悪なクラップから細かく作られています。\n^cyan;出血を引き起こす^reset;"
+      "value": "肉や、ほかの気色悪いものから精巧に作られている。\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "短刀"
+      "value": "カルト信者の短剣"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Finely made from... flesh and other gross crap.\r\n^cyan;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "肉や、ほかの気色悪いものから精巧に作られている。\n^cyan;出血を付与^reset;"
     }
   ]
 ]

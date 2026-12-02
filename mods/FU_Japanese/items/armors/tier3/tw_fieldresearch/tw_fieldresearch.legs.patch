@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; マグノーブ: ダメージ x ^green;1.25^reset;\n^yellow;^reset; ^cyan;免疫^reset;酸素、毒ガス\n^yellow;^reset; 研究ボーナス+^green;1^reset;"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; マグノーブ: ダメージ x^green;1.25^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 酸欠、毒、ガス\n^yellow;^reset; 研究ボーナス+^green;1^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "研究者の挨拶"
+      "value": "研究者のすね当て"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Magnorbs: Damage x^green;1.25^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Oxygen, Poisoned, Gas\r\n^yellow;^reset; Research Bonus +^green;1^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; マグノーブ: ダメージ x^green;1.25^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 酸欠、毒、ガス\n^yellow;^reset; 研究ボーナス+^green;1^reset;"
     }
   ]
 ]

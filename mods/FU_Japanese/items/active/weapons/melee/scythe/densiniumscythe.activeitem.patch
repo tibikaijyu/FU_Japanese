@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "おそらく最も致命的な曲がった刃の周り。\n^cyan; 電化 ^reset; に作用します。"
+      "value": "おそらく、このあたりで最も殺傷力の高い曲刀。\n^cyan;帯電を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "デンシニウムサイス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Perhaps the deadliest curved blade around.\r\n^cyan;Inflicts Electrified^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "おそらく、このあたりで最も殺傷力の高い曲刀。\n^cyan;帯電を付与^reset;"
     }
   ]
 ]

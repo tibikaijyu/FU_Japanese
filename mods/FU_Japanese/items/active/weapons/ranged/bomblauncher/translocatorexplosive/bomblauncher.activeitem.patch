@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "爆発ディスクを発射する。\n^yellow;40^reset; 損傷\n^orange;トライコーダー^reset; を使ってアップグレードします。"
+      "value": "爆発ディスクを発射する。\n^yellow;40^reset;ダメージ\n^orange;トライコーダー^reset;で強化できる。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "爆発キノコランチャー"
+      "value": "ブラストキャップランチャー"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "爆発ディスクを発射する。\n^yellow;60^reset; 損傷\n^orange;トライコーダー^reset; を使ってアップグレードします。"
+      "value": "爆発ディスクを発射する。\n^yellow;60^reset;ダメージ\n^orange;トライコーダー^reset;で強化できる。"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters2/description",
-      "value": "爆発ディスクを発射する。\n^yellow;80^reset; 損傷\n^orange;トライコーダー^reset; を使ってアップグレードします。"
+      "value": "爆発ディスクを発射する。\n^yellow;80^reset;ダメージ\n^orange;トライコーダー^reset;で強化できる。"
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters3/description",
-      "value": "爆発ディスクを発射する。\n^yellow;100^reset; 損傷\n^orange;トライコーダー^reset; を使ってアップグレードします。"
+      "value": "爆発ディスクを発射する。\n^yellow;100^reset;ダメージ\n^orange;トライコーダー^reset;で強化できる。"
     }
   ],
   [
@@ -104,7 +104,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters4/description",
-      "value": "爆発ディスクを発射する。\n^yellow;120^reset; 損傷\n^green; 完全にアップグレード ^reset; 。"
+      "value": "爆発ディスクを発射する。\n^yellow;120^reset;ダメージ\n^green;強化完了^reset;。"
     }
   ],
   [
@@ -117,6 +117,66 @@
       "op": "replace",
       "path": "/upgradeParameters4/shortdescription",
       "value": "^orange;ブラストキャップランチャーMk5^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fires explosive discs.\r\n^yellow;40^reset; damage\r\nUpgrade using your ^orange;Tricorder^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "爆発ディスクを発射する。\n^yellow;40^reset;ダメージ\n^orange;トライコーダー^reset;で強化できる。"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "Fires explosive discs.\r\n^yellow;60^reset; damage\r\nUpgrade using your ^orange;Tricorder^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "爆発ディスクを発射する。\n^yellow;60^reset;ダメージ\n^orange;トライコーダー^reset;で強化できる。"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters2/description",
+      "value": "Fires explosive discs.\r\n^yellow;80^reset; damage\r\nUpgrade using your ^orange;Tricorder^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters2/description",
+      "value": "爆発ディスクを発射する。\n^yellow;80^reset;ダメージ\n^orange;トライコーダー^reset;で強化できる。"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters3/description",
+      "value": "Fires explosive discs.\r\n^yellow;100^reset; damage\r\nUpgrade using your ^orange;Tricorder^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters3/description",
+      "value": "爆発ディスクを発射する。\n^yellow;100^reset;ダメージ\n^orange;トライコーダー^reset;で強化できる。"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters4/description",
+      "value": "Fires explosive discs.\r\n^yellow;120^reset; damage\r\n^green;Fully Upgraded^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters4/description",
+      "value": "爆発ディスクを発射する。\n^yellow;120^reset;ダメージ\n^green;強化完了^reset;。"
     }
   ]
 ]

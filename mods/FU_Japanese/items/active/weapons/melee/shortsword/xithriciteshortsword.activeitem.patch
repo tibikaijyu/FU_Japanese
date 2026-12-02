@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "宇宙の力による殺人\n^cyan;マイナーな脆弱性に影響を及ぼす^reset;"
+      "value": "宇宙の力による殺人\n^cyan;軽度の脆弱を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "宇宙ショートソード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Murder with cosmic power\r\n^cyan;Inflicts Minor Vulnerability^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "宇宙の力による殺人\n^cyan;軽度の脆弱を付与^reset;"
     }
   ]
 ]

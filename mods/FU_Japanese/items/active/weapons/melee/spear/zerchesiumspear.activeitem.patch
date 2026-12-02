@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "素晴らしく作られた戦争の道具。\n^cyan;ハンティング武器^reset;"
+      "value": "見事な造りの戦争の道具。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ザルチウムスパイク"
+      "value": "ゼルケシウムの槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A wonderfully made tool of war.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "見事な造りの戦争の道具。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

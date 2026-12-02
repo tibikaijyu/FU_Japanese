@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "NXOR /ゲート。 すべての入力は /'on'/ または /'off'/ のいずれかで動作する必要があります。"
+      "value": "NXORゲート。作動するには、すべての入力がオンか、すべての入力がオフでなければならない。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/floranDescription",
-      "value": "NXOR /ゲート。 すべての入力は /'on'/ または /'off'/ のいずれかで動作するように要求します。"
+      "value": "NXORゲート。全部の入力がオンか、全部の入力がオフじゃないと動かない。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/glitchDescription",
-      "value": "観察。 NXOR /ゲート。 すべての入力は /'on'/ または /'off'/ のいずれかで動作する必要があります。"
+      "value": "観察。NXORゲート。作動するには、すべての入力がオンか、すべての入力がオフでなければならない。"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "隣の門"
+      "value": "NXORゲート"
     }
   ]
 ]

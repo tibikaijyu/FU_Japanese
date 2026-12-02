@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "危険なほど強力な小型銃。\n^cyan;「プラズマ」に数えられるボーナス数^reset;\n^yellow;重い。 極限火力率^reset;"
+      "value": "危険なほど強力なミニガン。\n^cyan;セットボーナスでは「プラズマ」として扱われる^reset;\n^yellow;重く、極めて高い連射速度^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "パニッシャー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A dangerously powerful minigun.\r\n^cyan;Counts as 'plasma' for set bonuses^reset;\r\n^yellow;Heavy. Extreme fire rate^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "危険なほど強力なミニガン。\n^cyan;セットボーナスでは「プラズマ」として扱われる^reset;\n^yellow;重く、極めて高い連射速度^reset;"
     }
   ]
 ]

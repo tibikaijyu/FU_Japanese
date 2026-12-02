@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; ^cyan;竜^reset;\n^yellow;^reset; 拳: ダメージ x^green;1.2^reset;, +^green;20^reset;% ノックバック\n^yellow;^reset; ^cyan;免疫^reset;砂嵐、リク。 窒素・原毒"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;棘の反撃^reset;\n^yellow;^reset; 拳: ダメージ x^green;1.2^reset;, +^green;20^reset;% ノックバック\n^yellow;^reset; ^cyan;無効化^reset;砂嵐、液体窒素、プロト毒"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "グラディエーターグリーブ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; ^cyan;Thorns^reset;\r\n^yellow;^reset; Fist: Damage x^green;1.2^reset;, +^green;20^reset;% Knockback\r\n^yellow;^reset; ^cyan;Immune^reset;: Sandstorms, Liq. Nitrogen, Proto-Poison"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;棘の反撃^reset;\n^yellow;^reset; 拳: ダメージ x^green;1.2^reset;, +^green;20^reset;% ノックバック\n^yellow;^reset; ^cyan;無効化^reset;砂嵐、液体窒素、プロト毒"
     }
   ]
 ]

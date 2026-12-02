@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "カスタム調整でお尻を。\n^yellow; 高いダメージホーミングラウンド。^reset;"
+      "value": "凄腕のための特注調整。\n^yellow;高ダメージの追尾弾。^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ベルベットリボルバー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Custom-tweaked for a badass.\r\n^yellow;High damage homing rounds.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "凄腕のための特注調整。\n^yellow;高ダメージの追尾弾。^reset;"
     }
   ]
 ]

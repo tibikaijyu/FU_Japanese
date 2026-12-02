@@ -8,7 +8,19 @@
     {
       "op": "replace",
       "path": "/slimepersonDescription",
-      "value": "「でも、カラスは今でも、ぼくのファンをみんなにっこり笑わせている。\n鳥の前のクッションのついた席を直進して、バストとドアを・・・」"
+      "value": "「だが、大烏はなお私の思いを引きつけ、笑みを誘っていた。\n私はすぐ、鳥と胸像と扉の前に、クッション付きの椅子を寄せた…」"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/slimepersonDescription",
+      "value": "\"But the Raven still beguiling all my fancy into smiling,\r\nStraight I wheeled a cushioned seat in front of bird, and bust and door...\""
+    },
+    {
+      "op": "replace",
+      "path": "/slimepersonDescription",
+      "value": "「だが、大烏はなお私の思いを引きつけ、笑みを誘っていた。\n私はすぐ、鳥と胸像と扉の前に、クッション付きの椅子を寄せた…」"
     }
   ]
 ]

@@ -104,7 +104,7 @@ function update(dt, fireMode, shiftHeld)
 		return
 	elseif worldType == "sgfortresscorebase" then
 		if storage.fireTimer <= 0 then
-			effectUtil.say("グレッグ。ロバ。虹。")
+			effectUtil.say("グレッグ。ドンク。ボウ。")
 			storage.fireTimer = 1
 		end
 		return
@@ -116,7 +116,7 @@ function update(dt, fireMode, shiftHeld)
 		return
 	elseif worldType == "outpost" then
 		if storage.fireTimer <= 0 then
-			effectUtil.say("グレッグロバレインボー。グレッグ！ グレッグ。グレッグ…$!@#$!@% グレッグ。")
+			effectUtil.say("グレッグドンキーボウ。グレッグ！ グレッグ。グレッグ…$!@#$!@% グレッグ。")
 			storage.fireTimer = 1
 		end
 		return

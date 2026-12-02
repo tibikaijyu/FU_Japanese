@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "健康維持率が高い。\n^cyan;無効化 ^reset;:狂気。"
+      "value": "体力の蓄えが豊富。\n^cyan;無効化^reset;: 狂気。"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "テックナイトの兜"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "High health reserve.\r\n^cyan;Immune^reset;: Insanity."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "体力の蓄えが豊富。\n^cyan;無効化^reset;: 狂気。"
     }
   ]
 ]

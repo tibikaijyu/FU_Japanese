@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "受信した暗号化されていない量子送信\nUSCMCENTCOMアースより\nメッセージを開始します。\n全ての駅。 地球は重く攻撃されている。 ご注文は速さでお持ちください。 幸運\nメッセージ"
+      "value": "未暗号化の量子通信を受信\n送信元：USCMCENTCOM EARTH\n通信開始：\n全拠点へ。地球が激しい攻撃を受けている。持ち場を守れ。幸運を祈る\n通信終了"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "USCM 人事ログ #12572"
+      "value": "USCM隊員日誌 #12572"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/title",
-      "value": "USCM 人事ログ #12572"
+      "value": "USCM隊員日誌 #12572"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "UNENCRYPTED QUANTUM TRANSMISSION RECEIVED\r\nFROM: USCMCENTCOM EARTH\r\nBEGIN MESSAGE:\r\nALL STATIONS. EARTH UNDER HEAVY ATTACK. ORDERS ARE TO HOLD FAST. GOOD LUCK\r\nEND MESSAGE"
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "未暗号化の量子通信を受信\n送信元：USCMCENTCOM EARTH\n通信開始：\n全拠点へ。地球が激しい攻撃を受けている。持ち場を守れ。幸運を祈る\n通信終了"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^cyan;通常操作^reset;: Place Foreground\n^yellow;副操作^reset;: 場所の背景\n^cyan;Shift + 通常操作 ^reset;: Mod を選択します。\n^yellow;シフト+セカンダリ^reset; : 変更モード"
+      "value": "^cyan;通常操作^reset;：前景に配置\n^yellow;副操作^reset;：背景に配置\n^cyan;Shift＋通常操作^reset;：表面素材を選択\n^yellow;Shift＋副操作^reset;：モードを変更"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "材料モードプレーサー"
+      "value": "表面素材配置ツール"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Primary^reset;: Place Foreground\r\n^yellow;Secondary^reset;: Place Background\r\n^cyan;Shift + Primary^reset;: Select Mod\r\n^yellow;Shift + Secondary^reset;: Change Mode"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;通常操作^reset;：前景に配置\n^yellow;副操作^reset;：背景に配置\n^cyan;Shift＋通常操作^reset;：表面素材を選択\n^yellow;Shift＋副操作^reset;：モードを変更"
     }
   ]
 ]

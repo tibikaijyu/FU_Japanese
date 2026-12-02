@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "死の針。\n^cyan; 毒を与える ^reset;"
+      "value": "死の針。\n^cyan;毒を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "フローラン・ニードラー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Needles of death.\r\n^cyan;Inflicts Poisoned^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "死の針。\n^cyan;毒を付与^reset;"
     }
   ]
 ]

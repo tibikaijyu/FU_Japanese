@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "敵を見張れ。\n^cyan;出血を引き起こす^reset;"
+      "value": "敵を見張れ。\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "血織りのサイス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Keep an... eye... on your enemy.\r\n^cyan;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "敵を見張れ。\n^cyan;出血を付与^reset;"
     }
   ]
 ]

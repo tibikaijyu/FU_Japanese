@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "明らかに友情と寛容のツール。\n^cyan;凍結に影響を及ぼす^reset;"
+      "value": "明らかに友情と寛容のツール。\n^cyan;凍結を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "いそげんそり"
+      "value": "アイソゲン大槌"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Clearly a tool of friendship and tolerance.\r\n^cyan;Inflicts Freezing^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "明らかに友情と寛容のツール。\n^cyan;凍結を付与^reset;"
     }
   ]
 ]

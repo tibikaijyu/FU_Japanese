@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset;体力 x ^green;1.25^reset;^reset;\n^yellow;^reset;近接:+^green;1.5^reset;/^green;3^reset;%クリティカル チャンス\n^yellow;^reset; ^cyan;免疫^reset;酸、酸素"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; HP x^green;1.25^reset;^reset;\n^yellow;^reset;近接:+^green;1.5^reset;/^green;3^reset;%クリティカル チャンス\n^yellow;^reset; ^cyan;無効化^reset;: 酸, 酸素不足"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ガイスト・ヘルム"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Health x^green;1.25^reset;^reset;\r\n^yellow;^reset; Melee: +^green;1.5^reset;/^green;3^reset;% Crit Chance\r\n^yellow;^reset; ^cyan;Immune^reset;: Acid, Oxygen"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; HP x^green;1.25^reset;^reset;\n^yellow;^reset;近接:+^green;1.5^reset;/^green;3^reset;%クリティカル チャンス\n^yellow;^reset; ^cyan;無効化^reset;: 酸, 酸素不足"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "倒れた伝説の刃。\n^cyan;出血の原因^reset;"
+      "value": "倒れた伝説の刃。\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "婚約者"
+      "value": "悪魔殺し"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Blade of a fallen legend.\r\n^cyan;Inflicts Bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "倒れた伝説の刃。\n^cyan;出血を付与^reset;"
     }
   ]
 ]

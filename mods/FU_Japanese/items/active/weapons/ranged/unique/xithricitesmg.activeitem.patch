@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "宇宙弾丸を除くモールスコード。\n^cyan;コスミックブラスト^reset;"
+      "value": "モールス信号のように、宇宙の弾を撃つ。\n^cyan;宇宙のエネルギー弾^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "シトリサイトSMG"
+      "value": "ジスリサイトSMG"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Morse code except its cosmic bullets.\r\n^cyan;Cosmic blasts^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "モールス信号のように、宇宙の弾を撃つ。\n^cyan;宇宙のエネルギー弾^reset;"
     }
   ]
 ]

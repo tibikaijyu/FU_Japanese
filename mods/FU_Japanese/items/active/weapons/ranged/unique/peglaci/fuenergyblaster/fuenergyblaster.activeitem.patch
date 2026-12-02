@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "制御されたエネルギーを利用する非常に有用な武器。\n^yellow;例外ユーティリティ^reset;\n^cyan; 電化ステータス ^reset;"
+      "value": "制御されたエネルギーを活用する、極めて有用な武器。\n^yellow;並外れた実用性^reset;\n^cyan;帯電状態を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "エネルギーロバー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An extremely useful weapon utilizing controlled energy.\r\n^yellow;Exceptional utility^reset;\r\n^cyan;Inflicts Electrified status^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "制御されたエネルギーを活用する、極めて有用な武器。\n^yellow;並外れた実用性^reset;\n^cyan;帯電状態を付与^reset;"
     }
   ]
 ]

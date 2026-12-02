@@ -58,7 +58,7 @@ Is debating purchasing prophylactics	避妊具を買うかどうか迷ってい�
 Is farting loudly for far too long	大きなおならをいつまでも続けている
 Is feelimg empty-headed	頭の中が空っぽに感じる
 Is positive that they imagined you	あなたは自分の想像の産物だと確信している
-Is representing for the gangstas all across the world	世界中のギャングを代表しているつもりだ
+Is representing for the gangstas all across the world	世界中のギャングを代表している
 Is slowly going crazy. 1-2-3-4-5-6, switch	少しずつ正気を失っている。1-2-3-4-5-6、切り替え
 Is snarshing his garflipps	自分のガーフリップをスナーシュしている
 Is suffering from an intestinal parasite	腸内寄生虫に苦しんでいる
@@ -96,7 +96,7 @@ Refuses to flush public toilets	公衆トイレの水を流そうとしない
 Remotely piloting a drone into a windmill	遠隔操作でドローンを風車に突っ込ませている
 Rudely gestures at you using a piece of garflipp	ガーフリップのかけらで、あなたに下品な身ぶりをしている
 Running away	逃げている
-Running their mouth	口からでまかせを言っている
+Running their mouth	しゃべりまくっている
 Screaming internally	心の中で叫んでいる
 Secretly videotaping your bathroom breaks	あなたがトイレへ行くところをこっそり撮影している
 Secretly wishes you were homeless	あなたが住む場所を失えばいいとひそかに思っている

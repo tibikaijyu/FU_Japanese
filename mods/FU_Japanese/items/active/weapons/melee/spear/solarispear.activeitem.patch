@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "クリスタルムーンニは敵の喉を突き刺す。\n^cyan;ハンティング武器^reset;"
+      "value": "敵の喉を貫くためのルナリ結晶。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ルナリ"
+      "value": "ルナリの槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Crystalline lunari to pierce foes throats.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "敵の喉を貫くためのルナリ結晶。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

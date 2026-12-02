@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "大工を意図したものではない。\n^cyan;ナパーム^reset;"
+      "value": "おそらく大工仕事向けには作られていない。\n^cyan;ナパームを付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "パイライトハンマー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Probably not intended for carpentry.\r\n^cyan;Inflicts Napalm^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "おそらく大工仕事向けには作られていない。\n^cyan;ナパームを付与^reset;"
     }
   ]
 ]

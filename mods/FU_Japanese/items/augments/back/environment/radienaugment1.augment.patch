@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "摩耗したギアに成長し、抵抗を増加させます。\n^cyan;+10% すべての抵抗 ^reset;"
+      "value": "着用している装備の上で成長し、耐性を高める。\n^cyan;全耐性+10%^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "シーのキチン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Grows onto worn gear and increases resistances.\r\n^cyan;+10% All Resistances^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "着用している装備の上で成長し、耐性を高める。\n^cyan;全耐性+10%^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset;損傷/健康x^green;1.16^reset;\n^yellow;^reset; 剣+盾+^green;10^reset;% フィス。 レジスト\n^yellow;^reset;斧/短槍 + 盾: ダメージ x ^green;1.25^reset;\n^yellow;^reset; ^cyan;免疫^reset;:中程度の熱、酸。"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ダメージ/HP x^green;1.16^reset;\n^yellow;^reset; 剣+盾: +^green;10^reset;% 物理耐性\n^yellow;^reset; 斧/短槍 + シールド: ダメージ x^green;1.25^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 中程度の高温, 酸."
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "虫よけの胸片"
+      "value": "爬虫類の鱗の胸当て"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Damage/Health x^green;1.16^reset;\r\n^yellow;^reset; Sword+Shield: +^green;10^reset;% Phys. Resist\r\n^yellow;^reset; Axe/Shortspear + Shield: Damage x^green;1.25^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Moderate Heat, Acid."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ダメージ/HP x^green;1.16^reset;\n^yellow;^reset; 剣+盾: +^green;10^reset;% 物理耐性\n^yellow;^reset; 斧/短槍 + シールド: ダメージ x^green;1.25^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 中程度の高温, 酸."
     }
   ]
 ]

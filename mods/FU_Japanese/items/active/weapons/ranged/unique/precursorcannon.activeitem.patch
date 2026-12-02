@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "古代デザインの好奇心とユニークな武器。\n^yellow; 電化 ^reset; に作用します。\n^green;信じられないほどのノックバック^reset;"
+      "value": "古代の設計による、風変わりでユニークな武器。\n^yellow;帯電を付与^reset;\n^green;驚異的なノックバック^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "前駆体ハルビンガー"
+      "value": "プリカーサー・ハービンジャー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A curious, unique weapon of ancient design.\r\n^yellow;Inflicts Electrified^reset;\r\n^green;Incredible knockback^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "古代の設計による、風変わりでユニークな武器。\n^yellow;帯電を付与^reset;\n^green;驚異的なノックバック^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "前腕に取り付けられます。 火は致命的な爆風を放つ。\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;"
+      "value": "前腕に装着し、致命的な弾を撃ち出す。\n^yellow;セットボーナスでは「エネルギー」として扱われる^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "プリズムアームブラスター"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Attaches to the forearm. Fires deadly blasts.\r\n^yellow;Counts as 'energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "前腕に装着し、致命的な弾を撃ち出す。\n^yellow;セットボーナスでは「エネルギー」として扱われる^reset;"
     }
   ]
 ]

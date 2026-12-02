@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "宇宙リフトを開き、刺さった刃を召喚します。\n^cyan;マイナーな脆弱性に影響を及ぼす^reset;"
+      "value": "宇宙の裂け目を開き、突き刺す刃を召喚する。\n^cyan;軽度の脆弱を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "宇宙ブレードラッシュ"
+      "value": "コズミック・ブレードラッシュ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Opens cosmic rifts to summon stabby blades.\r\n^cyan;Inflicts Minor Vulnerability^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "宇宙の裂け目を開き、突き刺す刃を召喚する。\n^cyan;軽度の脆弱を付与^reset;"
     }
   ]
 ]

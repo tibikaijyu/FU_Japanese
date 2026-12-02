@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "凍結冷間衝撃ハンマー。\n^cyan;ブロックを破る^reset;"
+      "value": "凍えるほど冷たい衝撃ハンマー。\n^cyan;ブロックを破壊する^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "セルチウムストライカー"
+      "value": "ゼルケシウムのストライカー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Freezing cold impact hammer.\r\n^cyan;Breaks blocks^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "凍えるほど冷たい衝撃ハンマー。\n^cyan;ブロックを破壊する^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/Data/misc/0/1",
-      "value": "^#e43774;[FR]^reset; 種族ボーナス (%%status.statusProperty(\"fr_enabled\")%%)"
+      "value": "^#e43774;[FR]^reset; プレイヤーボーナス (%%status.statusProperty(\"fr_enabled\")%%)"
     }
   ],
   [
@@ -152,7 +152,7 @@
     {
       "op": "replace",
       "path": "/Data/miscAdmin/0/1",
-      "value": "[Admin] 状態異常を解除"
+      "value": "[Admin] 状態効果を解除"
     }
   ],
   [
@@ -164,7 +164,7 @@
     {
       "op": "replace",
       "path": "/GUI/subtitle",
-      "value": "船舶搭載型人工知能システム"
+      "value": "船載型人工知能ラティス"
     }
   ],
   [
@@ -320,7 +320,7 @@
     {
       "op": "replace",
       "path": "/TextData/strings/customAI",
-      "value": "下のスロットにAIチップを入れると、AIをカスタマイズできます。\n「^green;作成^reset;」ボタンを押すと、AIチップの製作メニューが開きます。"
+      "value": "下のスロットにAIチップを入れると、AIをカスタマイズできます。\n「^green;CRAFT^reset;」（作成）ボタンを押すと、AIチップの製作メニューが開きます。"
     }
   ],
   [

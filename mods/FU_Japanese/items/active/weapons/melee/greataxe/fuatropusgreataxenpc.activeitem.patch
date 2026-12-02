@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "革命的な生物兵器。\n^cyan; 毒を与える ^reset;"
+      "value": "おぞましい生物兵器。\n^cyan;毒を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "フレッシュウィーブ大軸"
+      "value": "フレッシュウィーブの大斧"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A revolting bio-weapon.\r\n^cyan;Inflicts Poisoned^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "おぞましい生物兵器。\n^cyan;毒を付与^reset;"
     }
   ]
 ]

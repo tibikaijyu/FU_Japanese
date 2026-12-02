@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "+^green;10^reset;% ピストルマスター。\n+^green;10^reset;% 狙撃手  \nエネルギーx^green;1.15^reset;\n^orange; 闇に光る ^reset;"
+      "value": "+^green;10^reset;% ピストル 習熟度\n+^green;10^reset;% 狙撃銃の習熟度\nエネルギーx^green;1.15^reset;\n^orange; 闇に光る ^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "夜明けシジル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "+^green;10^reset;% Pistol Mastery\r\n+^green;10^reset;% Sniper Mastery  \r\nEnergy x^green;1.15^reset;\r\n^orange;Glow in the Dark^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+^green;10^reset;% ピストル 習熟度\n+^green;10^reset;% 狙撃銃の習熟度\nエネルギーx^green;1.15^reset;\n^orange; 闇に光る ^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "基本的な保護側腕。 信頼性とコンパクト。"
+      "value": "護民官政府の基本的な携帯火器。信頼性が高く、コンパクト。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/improvedParameters/description",
-      "value": "二回発火。\n^cyan;+1 発射体 ^reset;"
+      "value": "2点バーストで発射する。\n^cyan;発射体数+1^reset;"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/improvedParameters/shortdescription",
-      "value": "^cyan;プロテクタレートインコンデンサ^reset; ^yellow;^reset;"
+      "value": "^cyan;護民官政府のインキャパシテーター^reset; ^yellow;^reset;"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "プロテクタートピストル"
+      "value": "護民官政府のピストル"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "二回発火。\n^cyan;+1 発射体 ^reset;"
+      "value": "2点バーストで発射する。\n^cyan;発射体数+1^reset;"
     }
   ],
   [
@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "^cyan;プロテクタレートインコンデンサ^reset; ^yellow;^reset;"
+      "value": "^cyan;護民官政府のインキャパシテーター^reset; ^yellow;^reset;"
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters2/description",
-      "value": "危険なバーストファイアと微調整ピストル!\n^cyan;+3 発射体 ^reset;"
+      "value": "精密に調整された、危険なバースト射撃が可能な拳銃！\n^cyan;発射体数+3^reset;"
     }
   ],
   [
@@ -92,7 +92,43 @@
     {
       "op": "replace",
       "path": "/upgradeParameters2/shortdescription",
-      "value": "^cyan;プロテクター・デシメータ^reset; ^yellow;^reset;"
+      "value": "^cyan;護民官政府のデシメーター^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/improvedParameters/description",
+      "value": "Fires two-round bursts.\r\n^cyan;+1 projectiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/improvedParameters/description",
+      "value": "2点バーストで発射する。\n^cyan;発射体数+1^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "Fires two-round bursts.\r\n^cyan;+1 projectiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "2点バーストで発射する。\n^cyan;発射体数+1^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters2/description",
+      "value": "A finely-tuned pistol with dangerous burst-fire!\r\n^cyan;+3 projectiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters2/description",
+      "value": "精密に調整された、危険なバースト射撃が可能な拳銃！\n^cyan;発射体数+3^reset;"
     }
   ]
 ]

@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "グラビトンガン"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Micro-gravity turned into a weapon.\r\n^yellow;Wave-burst primary^reset;\r\nAlt: ^green;Big knockback, Major Vulnerability^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "微小重力を兵器にしたもの。\n^yellow;通常攻撃：波動の連射^reset;\n副攻撃：^green;大きく吹き飛ばし、被ダメージを大幅に増加させる^reset;"
+    }
   ]
 ]

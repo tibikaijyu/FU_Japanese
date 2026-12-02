@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "結晶美で輝きます。\n^blue; スロー敵 ^reset;"
+      "value": "結晶の美しさで、きらめく。\n^blue;敵を減速^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ルナリ大公"
+      "value": "ルナリの大斧"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Glistening with crystalline beauty.\r\n^blue;Slows Enemies^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "結晶の美しさで、きらめく。\n^blue;敵を減速^reset;"
     }
   ]
 ]

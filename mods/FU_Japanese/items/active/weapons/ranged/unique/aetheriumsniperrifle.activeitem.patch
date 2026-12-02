@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "エーテルVインジケータ"
+      "value": "エーテリウム・ヴィンディケーター"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Dangerous and supremely accurate.\r\n^cyan;Energy weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "危険で非常に正確です。\n^cyan; エネルギー兵器 ^reset; 。"
     }
   ]
 ]

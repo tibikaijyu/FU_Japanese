@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "闇 要素に抵抗する EPP モジュール。\n^green;+10% シャドウレジスト\n^cyan;免疫:影の色合い^reset;"
+      "value": "闇属性に対抗するEPPモジュール。\n^green;闇耐性+10%\n^cyan;無効化: 闇の汚染^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "シャドウバリア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An EPP module that resists the Shadow element.\r\n^green;+10% Shadow Resist\r\n^cyan;Immune: Shadow Taint^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "闇属性に対抗するEPPモジュール。\n^green;闇耐性+10%\n^cyan;無効化: 闇の汚染^reset;"
     }
   ]
 ]

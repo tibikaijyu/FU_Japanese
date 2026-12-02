@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "ケルの無欠の刀"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Well crafted, but heavy.\r\n^yellow;3 hit combo^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "よく出来ていますが重いです。\n^yellow;3 ヒットコンボ^reset;"
+    }
   ]
 ]

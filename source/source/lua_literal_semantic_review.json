@@ -1,0 +1,433 @@
+{
+  "reviews": [
+    {
+      "source": "Output (",
+      "before": "出力（",
+      "after": "出力 (",
+      "literal_ids": [
+        "99d21e4f01422f2f572a"
+      ],
+      "rationale": "元コードの閉じ括弧はASCIIなので、開き括弧も同じ形へそろえる。"
+    },
+    {
+      "source": "Primary:",
+      "before": "通常：",
+      "after": "メイン：",
+      "literal_ids": [
+        "ece3f5c7f37207fbae6d",
+        "4c35aa6540eceaefbfcf",
+        "d3dd91bcef6bc41d3880"
+      ],
+      "rationale": "primaryAbilityの見出しであり、通常攻撃だけを指す語へ限定しない。"
+    },
+    {
+      "source": "Unknown[",
+      "before": "不明［",
+      "after": "不明[",
+      "literal_ids": [
+        "dd24838221cf6d087f7b",
+        "654455f151f5689ff1bf",
+        "60285ac47a6cf24a97e6",
+        "b665cf354cade009d6f4",
+        "6af5840e5024a0d4a047",
+        "6941dd7dde6b25490146"
+      ],
+      "rationale": "元コードが付けるASCIIの閉じ角括弧と、同じ形の開き角括弧を使う。"
+    },
+    {
+      "source": " (Hue:",
+      "before": "（色相：",
+      "after": " (色相：",
+      "literal_ids": [
+        "c14499c4357d21a7fdd1",
+        "259f16f27529adef4baf"
+      ],
+      "rationale": "苗木の葉・幹の色相の開き括弧を、元コードのASCIIの閉じ括弧とそろえる。色相の数値と葉／幹の内部IDは保持する。"
+    },
+    {
+      "source": " ^white;(Yield: x",
+      "before": " ^white;（産出倍率：x",
+      "after": " ^white;(産出倍率：x",
+      "literal_ids": [
+        "01ed6e422442f0896b05",
+        "07d4b631503ac14b1354",
+        "a5579424226c2acf6a19",
+        "e07c349740ab18d50b82",
+        "b64354048b3bf2246f3f",
+        "17ff19b442a09e338e23",
+        "edfd599c7ced85344299"
+      ],
+      "rationale": "複数の断片から作る産出倍率の表示で、元コードのASCII閉じ括弧と開き括弧をそろえる。倍率・居住者数・色指定・計算処理を保持する。"
+    },
+    {
+      "source": " ^white;(Yield Multiplier: ^",
+      "before": " ^white;（産出倍率：^",
+      "after": " ^white;(産出倍率：^",
+      "literal_ids": [
+        "a4441686b670183b093c"
+      ],
+      "rationale": "複数の断片から作る産出倍率の表示で、元コードのASCII閉じ括弧と開き括弧をそろえる。倍率・居住者数・色指定・計算処理を保持する。"
+    },
+    {
+      "source": "Missing string table for '",
+      "before": "表示文データがありません：クエスト系統『",
+      "after": "クエスト系統『",
+      "literal_ids": [
+        "664b0624a76a73fe69fa",
+        "6f6a9a117725e144c186"
+      ],
+      "rationale": "前後の断片を一緒に組み立て、クエスト系統の表示文データがないという完成文にする。"
+    },
+    {
+      "source": "' questline",
+      "before": "』の表示文",
+      "after": "』の表示文データがありません。",
+      "literal_ids": [
+        "e4a01b2ec2518b3e8982",
+        "0fdcf61a10a1ad698cfc"
+      ],
+      "rationale": "対応する開始断片と一緒に、原文の欠損内容を重複せずに示す。"
+    },
+    {
+      "source": "Greg. Donk. Bow.",
+      "before": "グレッグ。ロバ。虹。",
+      "after": "グレッグ。ドンク。ボウ。",
+      "literal_ids": [
+        "a6795a56be5d3750a535"
+      ],
+      "rationale": "sgfortresscorebaseで発話する断片的な台詞。Donk/Bowをロバ・虹と断定する証拠が得られないため、原綴りを識別できる編集上の音写とする。唯一の作者発音や意図を確定したとは扱わない。"
+    },
+    {
+      "source": "ERROR - Missing config for '",
+      "before": "エラー：設定データがありません：『",
+      "after": "エラー：設定データがありません：'",
+      "literal_ids": [
+        "983bb91c459fa4287d5c"
+      ],
+      "rationale": "元コードはクエストIDの後ろにASCIIの単引用符を付ける。開き側だけを『に変えず、両側の引用符を一致させる。"
+    },
+    {
+      "source": "Gregdonkeybow. GREG! Greg. greg...$!@#$!@% GREG.",
+      "before": "グレッグロバレインボー。グレッグ！ グレッグ。グレッグ…$!@#$!@% グレッグ。",
+      "after": "グレッグドンキーボウ。グレッグ！ グレッグ。グレッグ…$!@#$!@% グレッグ。",
+      "literal_ids": [
+        "beb719d964280cf48cd9",
+        "21da3794a81c4a37de21"
+      ],
+      "rationale": "Gregdonkeybowという造語のbowをrainbowと断定する原文上の根拠は確定できない。原綴りを識別できる編集上の音写とし、後続の発話と記号を保持する。作者の唯一の発音や意図は断定しない。"
+    },
+    {
+      "source": "The BYOS Moded Race Support Patch Is Required For Modded Pets",
+      "before": "追加種族のペットにはBYOS Modded Race Support Patchが必要です",
+      "after": "MODで追加されたペットにはBYOS Modded Race Support Patchが必要です",
+      "literal_ids": [
+        "210daf983819eb5566a7"
+      ],
+      "rationale": "元の判定はpetCaptureWhitelist[petInfo.petType]であり、種族を検査しない。Modded Petsを追加種族のペットだけへ狭めず、MODで追加されたペットとして訳す。パッチ名は保持する。"
+    },
+    {
+      "source": "\n^red;Lower output: ^white;item network^reset;\n^red;Upper outputs: ^white;Item Input/Output Fill^reset;",
+      "before": "\n^red;下側の出力：^white;アイテムネットワーク^reset;\n^red;上側の出力：^white;アイテム入出力の充填状態^reset;",
+      "after": "\n^red;下側の出力：^white;アイテムネットワーク^reset;\n^red;上側の出力：^white;入力／出力スロットのアイテム有無^reset;",
+      "literal_ids": [
+        "582d75efbfd4604eeafb"
+      ],
+      "rationale": "実装のoutPartialFillNode/outCompleteFillNodeは入力・出力スロットにアイテムがあるかで真偽を出す。容量が満杯かを示す表現へ限定せず、アイテムの有無を示す。位置・色・改行・ネットワーク出力の説明は保持する。"
+    },
+    {
+      "source": "^orange;Only matches a single item^reset;. ^orange;Mutually exclusive with Slot Split^reset;.",
+      "before": "^orange;一致するアイテムは1種類のみ^reset;。^orange;『スロット分配』とは併用できません^reset;。",
+      "after": "^orange;同じアイテムのスタックだけが対象^reset;。^orange;『スロット分配』とは併用できません^reset;。",
+      "literal_ids": [
+        "1ea6eb81aa7c55eae8b7"
+      ],
+      "rationale": "ITDのonlyStackToggle隣接文とrouteItemsを照合。既存スタックへの追加のみを許し、複数種類を扱うこと自体は禁止しない。「1種類のみ」という余分な制限を取り除く。スロット分配との排他関係・色指定を保持。"
+    }
+  ],
+  "assets": [
+    {
+      "asset": "bees/beeExaminerITNShell.lua",
+      "upstream_sha256": "48763be1cbfe320ef6fb4a8b84894f090ffc19135cc254071781a49d5dcfef36",
+      "before_sha256": "7829c8c6e67d294af4370277888a49e5001dcc96bd09e1fc1d90e61e3f07568f",
+      "after_sha256": "f1bc9e4efb5f9e714b3972bc5d18dcfffa528280170905c8bf29e6fdb80eda7f",
+      "literal_locations": [
+        {
+          "id": "582d75efbfd4604eeafb",
+          "token_index": 10
+        }
+      ]
+    },
+    {
+      "asset": "interface/kheAA/kheAA_router/kheAA_routerGui.lua",
+      "upstream_sha256": "8e771a34af6bca3fc071c84961c603619514f2928f2f8fa24abf04e1021c045d",
+      "before_sha256": "2f6b955c906721ec22fd3312a816b6160fdb1d2bb911de5726bdb873982aa665",
+      "after_sha256": "fda502c7de36360d44bf70cf9d2ca74d2ba0b6052946401ca79757b61034bdc7",
+      "literal_locations": [
+        {
+          "id": "1ea6eb81aa7c55eae8b7",
+          "token_index": 98
+        }
+      ]
+    },
+    {
+      "asset": "interface/kukagps/kukagps.lua",
+      "upstream_sha256": "8dd57db790792f152a09c4d6d6b70947b41dd34f210a0d860135f33d43855013",
+      "before_sha256": "ec586d923c590c1296bd36deb269cfd5bf5a34fc06b8da92f96874e1feb543cb",
+      "after_sha256": "d5e8ece99dc74493eccd8f93e550fdba204478f5d40f1ad3d441379eeeaa7b3d",
+      "literal_locations": [
+        {
+          "id": "dd24838221cf6d087f7b",
+          "token_index": 102
+        },
+        {
+          "id": "654455f151f5689ff1bf",
+          "token_index": 104
+        },
+        {
+          "id": "60285ac47a6cf24a97e6",
+          "token_index": 106
+        },
+        {
+          "id": "b665cf354cade009d6f4",
+          "token_index": 108
+        },
+        {
+          "id": "6af5840e5024a0d4a047",
+          "token_index": 110
+        },
+        {
+          "id": "6941dd7dde6b25490146",
+          "token_index": 112
+        }
+      ]
+    },
+    {
+      "asset": "interface/objectcrafting/fu_petnamer/fu_petnamer.lua",
+      "upstream_sha256": "7f1be073b4663bf95c96ff87e37ac45295a14e9c0885c65470f208489e2e9df9",
+      "before_sha256": "9ca103e0b10af5633250c7a825b4bbf940f7ffa223d054cc79dd02c0129ead6a",
+      "after_sha256": "d2611b05b9f50477ee40c4eedfe38d1b06fb30eb17c9fa472f078bee16af6eaf",
+      "literal_locations": [
+        {
+          "id": "210daf983819eb5566a7",
+          "token_index": 11
+        }
+      ]
+    },
+    {
+      "asset": "interface/objectcrafting/fu_racializer/fu_racializer_gui.lua",
+      "upstream_sha256": "2bfca72057d72abd17f05b4858e9652d6b196c2fa7d0f14207b0a585b982bd6c",
+      "before_sha256": "126e02777f8c3f97bfd3514e78e727b0a931896f1af8d58644581489ec01e883",
+      "after_sha256": "58057e606f6f4704a7415b44dcf1ea6bfbcefce26a6322f14cbfdebd3f27c2a3",
+      "literal_locations": [
+        {
+          "id": "99d21e4f01422f2f572a",
+          "token_index": 77
+        }
+      ]
+    },
+    {
+      "asset": "items/active/weapons/other/skittlegun/skittlegun.lua",
+      "upstream_sha256": "9d3a7ba0aa7d974cc66507d3492961444fd901ba6189162d1a6aaf6e15ad93ba",
+      "before_sha256": "dc94042272d5a3e046d75cf0f24b3a3326f2a70f04e910f66801711abe4d8d9b",
+      "after_sha256": "03b9250f053b629c6933fd79944cbe6174389679209e7d7b2849ab8dcaadf68a",
+      "literal_locations": [
+        {
+          "id": "beb719d964280cf48cd9",
+          "token_index": 51
+        }
+      ]
+    },
+    {
+      "asset": "items/active/weapons/other/skittlegun/skittlegunfake.lua",
+      "upstream_sha256": "e7a78ef1eec28de714710ef228f1a2978894c42cfac51829787ce294e7567e8a",
+      "before_sha256": "cb918bbb57a673549a61d913453426a72670fa9fad6812bdfb37cc15e57e246a",
+      "after_sha256": "5ea505040363a4363d4236574d5db41bb0ae15ab93d2e315c748428efc30c18a",
+      "literal_locations": [
+        {
+          "id": "a6795a56be5d3750a535",
+          "token_index": 35
+        },
+        {
+          "id": "21da3794a81c4a37de21",
+          "token_index": 39
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/buildfuoverheatweapon.lua",
+      "upstream_sha256": "0d4d64b67521ed89c1a28b777071280f0f95dd4d6cdef440a62a9c2c016ecc3a",
+      "before_sha256": "31e0647fbb78e27570aca6dbee4072bf5caee8f9615b231e08d793bfb177323a",
+      "after_sha256": "f92aab83dbcd417cca9a18520591ede5f3178fc63687bc81b4b9dba24665e3e3",
+      "literal_locations": [
+        {
+          "id": "ece3f5c7f37207fbae6d",
+          "token_index": 37
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/buildsapling.lua",
+      "upstream_sha256": "6d98c1042060f8a3aa058c177b9f277cf0255dd1b2a0a88d994c4b72f8bbcb8e",
+      "before_sha256": "6bbac07533b8f4d8d7c77f7836690373ae1b1e20497e776bc9c8cd00cff49dd4",
+      "after_sha256": "c7cb18c14f690744aead0e7dcb6ec7bceb7a76ec258935f95f28c2a632806635",
+      "literal_locations": [
+        {
+          "id": "c14499c4357d21a7fdd1",
+          "token_index": 18
+        },
+        {
+          "id": "259f16f27529adef4baf",
+          "token_index": 21
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/buildunrandweapon.lua",
+      "upstream_sha256": "728118b42185637ddab5fc4b0796d19dbeca7b70c625f546e0e5d6f28d66669e",
+      "before_sha256": "9044b936b949628aa461b303505f4460886d0af896c07cfd3309ec87d253ab28",
+      "after_sha256": "cff8c713bdd4c741b936b54a40965aaa69e122ebfa158d87341604d729377d39",
+      "literal_locations": [
+        {
+          "id": "4c35aa6540eceaefbfcf",
+          "token_index": 82
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/buildweapon.lua",
+      "upstream_sha256": "88be745fa6d14af10ed3647397a8447cd6271f1fdd0d2539b0ab46de9df7f1d8",
+      "before_sha256": "58fe47d57d030bc9ec8a8761fd4dd61fb993eafa10dbaf9eadee28672dedb051",
+      "after_sha256": "c57a079d330b09a483d24068def1d5db4d54036bbfb4e32fcff4ec7d0c99db6d",
+      "literal_locations": [
+        {
+          "id": "d3dd91bcef6bc41d3880",
+          "token_index": 113
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/blooddonation/blooddonation.lua",
+      "upstream_sha256": "f7d832143c21bca344825661916bb4c72c0b85244f5dcf82f7ee980bf7efafc5",
+      "before_sha256": "2a1c9004e90881a4f628f1353f4943d8b74cabc12e5aae99e577c76ecf866288",
+      "after_sha256": "a1e0a9fb79e1eb2999e69ba72bfb76dd564c4757d1ee8a8029df53cf40221592",
+      "literal_locations": [
+        {
+          "id": "01ed6e422442f0896b05",
+          "token_index": 17
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/communitygarden/communitygarden.lua",
+      "upstream_sha256": "3512cadbb2f7ddad4145280704fdbbfd9a3089d22824e83552bdea0d45d99afe",
+      "before_sha256": "f1f828499451671c954e5e88da286147e3da80feffa82d4b6f35d07cb8b5c94b",
+      "after_sha256": "08e22143b815b9d92c998e12d61c08fa1706b83dc98f5c9a9ec2918ee5062932",
+      "literal_locations": [
+        {
+          "id": "07d4b631503ac14b1354",
+          "token_index": 70
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/drugdiffuser/drugdiffuser.lua",
+      "upstream_sha256": "7a7bcbf5939302affe81d9a2b6c677867591fc42c8f93598469a864ca2e2f5c8",
+      "before_sha256": "55494f2fa005fa161520b15ec0c312d126a40ce5c2c03f1ff89f29c88db682c3",
+      "after_sha256": "1ba1524f8588091f003b9dbe4e046e7c6cc793abb37505804eff154d14cde401",
+      "literal_locations": [
+        {
+          "id": "a5579424226c2acf6a19",
+          "token_index": 19
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/hiddencameras/hiddencameras.lua",
+      "upstream_sha256": "ce523ab66696d260914d31f7fcc0dc20eb01c8ee6b210e9325190acf67e1323f",
+      "before_sha256": "41de5bc1751dcd75ff9e4018c599fcd552d43f8c9d7521a26d02f396916ff930",
+      "after_sha256": "cf7bc74d5aa8a80866ef11fb6bfa9a5e2080e50553b29b435694d2e244614644",
+      "literal_locations": [
+        {
+          "id": "e07c349740ab18d50b82",
+          "token_index": 17
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/psionicharvester/psionicharvester.lua",
+      "upstream_sha256": "7bbb501a4ac0ee76b238a8b44be7913b3a34c25018a46938093eca6d6b00e9e6",
+      "before_sha256": "051c25517d4bce0d1efd4b996bc0f8100ca0c4e3442e90c8b87c196032a06afd",
+      "after_sha256": "40214fbb25c595d580d73ca34807a1b4f261639d7445eda5ceb73de0f54a9ce2",
+      "literal_locations": [
+        {
+          "id": "b64354048b3bf2246f3f",
+          "token_index": 22
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/recyclingcenter/recyclingcenter.lua",
+      "upstream_sha256": "ebdd98f79a9b4f2446cbaefb1f94dd3d103af209834f1050969c4c48be89d043",
+      "before_sha256": "0c9c2ae68a6247370561720d3f2b24ee50c92e3d82bb2c65fd8aa617234c1435",
+      "after_sha256": "460bc0c1d8c9f46616c16ea59ec286bdfabe2e2fc2b45c52768a6dab4060e944",
+      "literal_locations": [
+        {
+          "id": "17ff19b442a09e338e23",
+          "token_index": 17
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/sewagetreatment/sewagetreatment.lua",
+      "upstream_sha256": "ebb52ee6a7032ccce3d9bb12e2064b9dd01ddc48168e4b890600a9d9c69a0e60",
+      "before_sha256": "5bf13eba8968edba75be271afda83273225de92bb769de3ab86210a3a4f5d28b",
+      "after_sha256": "f65ce2084f67f7ac062e26e5c8cc180119a1db115af78d17e08d82df3a378587",
+      "literal_locations": [
+        {
+          "id": "edfd599c7ced85344299",
+          "token_index": 17
+        }
+      ]
+    },
+    {
+      "asset": "objects/minibiome/elder/cultaltar/cultaltar.lua",
+      "upstream_sha256": "6e56bcfefc2f96da19be1413efab5bda38fdf1467556718dda7495a102197f44",
+      "before_sha256": "0d5a02749e22ca58d6f0bde340b32845e5158a0d378091f8d28d99f98938f673",
+      "after_sha256": "c5d4abed30021602d5f5d8c40d91199d2f763810dc56648aa49ef7f0e30d338e",
+      "literal_locations": [
+        {
+          "id": "a4441686b670183b093c",
+          "token_index": 18
+        }
+      ]
+    },
+    {
+      "asset": "zb/questList/questList.lua",
+      "upstream_sha256": "04097092807ce0a9ce163dcf5789ad91ca9af5c219e0e8a77aca3d11af1e8170",
+      "before_sha256": "6ccd1491ddaca66fff78ea12b8c0c61409d4bafbc20f81aa90f47c5d4624880e",
+      "after_sha256": "b01a7735850589532dd078641c10ead18d344ef8e8b9d20bbb2a4b1129a4bdd0",
+      "literal_locations": [
+        {
+          "id": "664b0624a76a73fe69fa",
+          "token_index": 71
+        },
+        {
+          "id": "e4a01b2ec2518b3e8982",
+          "token_index": 72
+        },
+        {
+          "id": "983bb91c459fa4287d5c",
+          "token_index": 142
+        },
+        {
+          "id": "6f6a9a117725e144c186",
+          "token_index": 221
+        },
+        {
+          "id": "0fdcf61a10a1ad698cfc",
+          "token_index": 222
+        }
+      ]
+    }
+  ]
+}

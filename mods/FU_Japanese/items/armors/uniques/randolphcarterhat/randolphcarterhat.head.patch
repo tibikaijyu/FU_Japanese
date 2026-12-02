@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "勇敢に最も汚い生き物に直面します。\n^green;20^reset;%メンタルレジスト"
+      "value": "最もおぞましい生き物にも、勇敢に立ち向かえ。\n精神耐性^green;20^reset;%"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ランドルフ・カーター・ハット"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Face the foulest creatures bravely.\r\n^green;20^reset;% Mental Resist"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "最もおぞましい生き物にも、勇敢に立ち向かえ。\n精神耐性^green;20^reset;%"
     }
   ]
 ]

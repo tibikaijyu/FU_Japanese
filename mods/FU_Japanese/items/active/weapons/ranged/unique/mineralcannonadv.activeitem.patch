@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "大爆風の可能性。\n^yellow;瓦の破壊^reset;"
+      "value": "計り知れない爆破能力。\n^yellow;地形ブロックを破壊^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "粒子大砲"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Enormous blasting potential.\r\n^yellow;Destroys tiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "計り知れない爆破能力。\n^yellow;地形ブロックを破壊^reset;"
     }
   ]
 ]

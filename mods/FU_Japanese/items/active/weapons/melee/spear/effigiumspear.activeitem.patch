@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "霊としての幽霊。\n^cyan;ハンティング武器^reset;"
+      "value": "霊のようにおぼろげ。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ファンタズム・スピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ghostly as a spirit.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "霊のようにおぼろげ。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

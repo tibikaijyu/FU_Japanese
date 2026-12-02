@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "冷たい気持ちを分かち合う。\n^cyan;凍結に影響を及ぼす^reset;"
+      "value": "冷たい気持ちを分かち合う。\n^cyan;凍結を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "アイソゲンナイフ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Share your cold feelings.\r\n^cyan;Inflicts Freezing^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "冷たい気持ちを分かち合う。\n^cyan;凍結を付与^reset;"
     }
   ]
 ]

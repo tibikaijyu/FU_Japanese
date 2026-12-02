@@ -280,7 +280,7 @@ end
 function onlyStackToggle(name)
 	if helpMode then
 		widget.setText("filterFunctionsLabel2","既存スタックのみ：すでにあるスタックへの追加だけを試みます。")
-		widget.setText("filterFunctionsLabel","^orange;一致するアイテムは1種類のみ^reset;。^orange;『スロット分配』とは併用できません^reset;。")
+		widget.setText("filterFunctionsLabel","^orange;同じアイテムのスタックだけが対象^reset;。^orange;『スロット分配』とは併用できません^reset;。")
 		return
 	end
 

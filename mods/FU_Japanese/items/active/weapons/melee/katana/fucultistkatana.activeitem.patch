@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "皮膚と目から作られた...そしていくつかの金属。\n^cyan;出血を引き起こす^reset;\n^yellow;8 ヒットコンボ^reset;"
+      "value": "皮膚と目から作られた...そしていくつかの金属。\n^cyan;出血を付与^reset;\n^yellow;8 ヒットコンボ^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "カルティスト・カタナ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Made from skin and eyes... and some metal.\r\n^cyan;Inflicts bleeding^reset;\r\n^yellow;8 hit combo^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "皮膚と目から作られた...そしていくつかの金属。\n^cyan;出血を付与^reset;\n^yellow;8 ヒットコンボ^reset;"
     }
   ]
 ]

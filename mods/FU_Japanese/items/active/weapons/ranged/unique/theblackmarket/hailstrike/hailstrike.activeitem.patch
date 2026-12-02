@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "機関銃の形で、宇宙の力を発揮します。\n^yellow;エネルギー兵器を収容する。^reset;\n^green;アルトは壁を無視する^reset;"
+      "value": "宇宙の力を機関銃の形で操ろう。\n^yellow;追尾するエネルギー武器。^reset;\n^green;副射撃は壁を無視する^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "^#bb39ce;かかとストライキ^reset;"
+      "value": "^#bb39ce;ヘイルストライク^reset;"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "完璧。\n^cyan;+2 発射体 ^reset;\n^yellow;ホーミング発射体^reset;\n^green;アルトは壁を無視する^reset;"
+      "value": "完璧。\n^cyan;発射体数+2^reset;\n^yellow;追尾弾^reset;\n^green;副射撃は壁を無視する^reset;"
     }
   ],
   [
@@ -44,7 +44,31 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "^cyan;デスストライキ^reset; ^yellow;^reset;"
+      "value": "^cyan;デスストライク^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Harness the power of the cosmos, in machinegun form.\r\n^yellow;Homing energy weapon.^reset;\r\n^green;Alt ignores walls^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "宇宙の力を機関銃の形で操ろう。\n^yellow;追尾するエネルギー武器。^reset;\n^green;副射撃は壁を無視する^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "Perfection.\r\n^cyan;+2 projectiles^reset;\n^yellow;Homing projectiles^reset;\r\n^green;Alt ignores walls^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "完璧。\n^cyan;発射体数+2^reset;\n^yellow;追尾弾^reset;\n^green;副射撃は壁を無視する^reset;"
     }
   ]
 ]

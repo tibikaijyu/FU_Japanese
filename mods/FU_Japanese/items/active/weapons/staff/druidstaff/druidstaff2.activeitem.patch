@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "骨と石化木材からファッショナブル。\n^cyan;フローラン^reset;"
+      "value": "骨と珪化木から作られている。\n^cyan;フローラン^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "自然の怒り"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fashioned from bones and petrified wood.\r\n^cyan;Floran^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "骨と珪化木から作られている。\n^cyan;フローラン^reset;"
     }
   ]
 ]

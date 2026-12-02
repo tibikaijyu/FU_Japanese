@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "炎の爪? はい、お願いします。 ただ...手を焼くな。\n^cyan;焼成現象^reset;"
+      "value": "炎の爪だって？ ぜひ欲しい。ただ……自分の手を焼かないように。\n^cyan;炎上を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ヘリオン爪"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Flaming claws? Yes please. Just... don't burn your hands.\r\n^cyan;Inflicts Burning^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "炎の爪だって？ ぜひ欲しい。ただ……自分の手を焼かないように。\n^cyan;炎上を付与^reset;"
     }
   ]
 ]

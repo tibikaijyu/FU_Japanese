@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "電動ギアを作成します。"
+      "value": "電力機器を製作する。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/0/itemSpawnParameters/description",
-      "value": "電動ギアを作成します。"
+      "value": "電力機器を製作する。"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/1/interactData/paneLayoutOverride/lblSubTitle/value",
-      "value": " ^#dddddd;端末無効化へのアクセス。"
+      "value": " ^#dddddd;端末へのアクセスは無効です。"
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/1/itemSpawnParameters/description",
-      "value": "ハイテク電源装置。"
+      "value": "ハイテクな電力機器。"
     }
   ],
   [
@@ -92,7 +92,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/1/itemSpawnParameters/shortdescription",
-      "value": "^orange; パワーステーション ^reset; _"
+      "value": "^orange;電力作業台^reset;"
     }
   ]
 ]

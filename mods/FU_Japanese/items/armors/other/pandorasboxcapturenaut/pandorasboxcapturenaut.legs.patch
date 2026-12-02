@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; ^cyan;獣師^reset;: 30%\n^yellow;^reset; ^cyan;捕獲探検家^reset;"
+      "value": "^orange;セットボーナス^reset;：\n^yellow;^reset; ^cyan;ビーストマスター^reset;：30%\n^yellow;^reset; ^cyan;捕獲探検家^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "捕獲探検家 ズボン"
+      "value": "捕獲探検家のズボン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; ^cyan;Beastmaster^reset;: 30%\r\n^yellow;^reset; ^cyan;Capturenaut^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;：\n^yellow;^reset; ^cyan;ビーストマスター^reset;：30%\n^yellow;^reset; ^cyan;捕獲探検家^reset;"
     }
   ]
 ]

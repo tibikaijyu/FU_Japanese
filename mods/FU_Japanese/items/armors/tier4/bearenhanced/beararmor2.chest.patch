@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;30^reset;% ノックバック抵抗\n^yellow;^reset; 軸、両手メリー:+^green;4.5^reset;% 危機的状況と被害x^green;1.25^reset;\n^yellow;^reset; ^cyan;免疫^reset;: アイスステータス効果"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ノックバック耐性+^green;30^reset;%\n^yellow;^reset; 斧、両手近接武器: クリティカル率+^green;4.5^reset;%、ダメージ x^green;1.25^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 氷の状態異常"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "サベージベアコート"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;30^reset;% Knockback Resist\r\n^yellow;^reset; Axes, Two-handed Melee: +^green;4.5^reset;% Crit Chance, Damage x^green;1.25^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Ice status effects"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ノックバック耐性+^green;30^reset;%\n^yellow;^reset; 斧、両手近接武器: クリティカル率+^green;4.5^reset;%、ダメージ x^green;1.25^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 氷の状態異常"
     }
   ]
 ]

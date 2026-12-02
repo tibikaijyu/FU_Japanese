@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; ^cyan;ダーク・コマンダー^reset;: 30%\n^yellow;^reset; ^cyan;ダークネス・レーゲン^reset;\n^yellow;^reset;高齢者武器:損傷x ^green;1.25^reset;\n^yellow;^reset; ^cyan;免疫^reset;:狂気、影の色合い、膿、酸、リク。 窒素"
+      "value": "^orange;セットボーナス^reset;：\n^yellow;^reset; ^cyan;ダークコマンダー^reset;：30%\n^yellow;^reset; ^cyan;暗闇での再生^reset;\n^yellow;^reset; 旧きものの武器：ダメージ x^green;1.25^reset;\n^yellow;^reset; ^cyan;無効化^reset;：狂気、闇の汚染、膿、酸、液体窒素"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "長老墓"
+      "value": "旧きもののすね当て"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; ^cyan;Dark Commander^reset;: 30%\r\n^yellow;^reset; ^cyan;Darkness Regen^reset;\r\n^yellow;^reset; Elder Weapons: Damage x^green;1.25^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Insanity, Shadow Taint, Pus, Acid, Liq. Nitrogen"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;：\n^yellow;^reset; ^cyan;ダークコマンダー^reset;：30%\n^yellow;^reset; ^cyan;暗闇での再生^reset;\n^yellow;^reset; 旧きものの武器：ダメージ x^green;1.25^reset;\n^yellow;^reset; ^cyan;無効化^reset;：狂気、闇の汚染、膿、酸、液体窒素"
     }
   ]
 ]

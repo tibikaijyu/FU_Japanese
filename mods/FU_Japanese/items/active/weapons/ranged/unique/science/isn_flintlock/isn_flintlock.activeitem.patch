@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "驚異的な停電。"
+      "value": "驚異的な制止力。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "リボルバー...進化した。\n^cyan;+1Projectile^reset;"
+      "value": "進化したリボルバー…。\n^cyan;発射体数+1^reset;"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters2/description",
-      "value": "敵に多くの大きな穴を開けなさい。\n^cyan;+2Projectile^reset;"
+      "value": "敵に大きな穴をいくつも開けろ。\n^cyan;発射体数+2^reset;"
     }
   ],
   [
@@ -68,7 +68,31 @@
     {
       "op": "replace",
       "path": "/upgradeParameters2/shortdescription",
-      "value": "^cyan;等化器^reset; ^yellow;^reset;"
+      "value": "^cyan;イコライザー^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "Revolver...evolved.\r\n^cyan;+1 projectile^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "進化したリボルバー…。\n^cyan;発射体数+1^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters2/description",
+      "value": "Open many large holes in your foes.\r\n^cyan;+2 projectile^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters2/description",
+      "value": "敵に大きな穴をいくつも開けろ。\n^cyan;発射体数+2^reset;"
     }
   ]
 ]

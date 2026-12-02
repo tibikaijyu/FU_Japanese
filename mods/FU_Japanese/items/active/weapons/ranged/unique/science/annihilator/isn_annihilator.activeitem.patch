@@ -34,5 +34,17 @@
       "path": "/shortdescription",
       "value": "波銃"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fires unusual blasts that ignore physics.\r\n^yellow;Ignores walls^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "物理学を無視する異常な爆発を発射する。\n^yellow;壁を無視する^reset;"
+    }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange; ボーナス^reset;(^orange;Part2^reset;) を設定します。\n^yellow;^reset; ^cyan;免疫^reset;:プロト、毒、硫酸、燃焼、放射線燃焼。"
+      "value": "^orange;セットボーナス^reset; (^orange;その 2^reset;):\n^yellow;^reset; ^cyan;無効化^reset;:プロト、毒、硫酸、炎上、放射線火傷。"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ショゴット・チェストガード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset; (^orange;Part 2^reset;):\r\n^yellow;^reset; ^cyan;Immune^reset;: Proto, Poisoned, Sulphuric Acid, Burning, Radiation Burn"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset; (^orange;その 2^reset;):\n^yellow;^reset; ^cyan;無効化^reset;:プロト、毒、硫酸、炎上、放射線火傷。"
     }
   ]
 ]

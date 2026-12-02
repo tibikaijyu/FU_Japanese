@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "光と残酷な放射性。 死の引き金となる。\n^cyan;放射線熱傷 ^reset;\n^cyan;ハンティング武器^reset;"
+      "value": "軽く、凶悪な放射能を帯びる。確実に死をもたらす。\n^cyan;放射線熱傷を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "赤外線短距離"
+      "value": "イラジウムの短槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Light and brutally radioactive. Guaranteed to cause death.\r\n^cyan;Inflicts Rad-Burn^reset;\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "軽く、凶悪な放射能を帯びる。確実に死をもたらす。\n^cyan;放射線熱傷を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

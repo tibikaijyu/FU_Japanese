@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ほとんどの状況で効果的ですが、やや冷えています。\n^yellow;凍結に影響を及ぼす^reset;"
+      "value": "ほとんどの状況で効果的ですが、やや冷えています。\n^yellow;凍結を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "窒素SMG"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Effective in most situations, though somewhat chilling.\r\n^yellow;Inflicts freezing^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ほとんどの状況で効果的ですが、やや冷えています。\n^yellow;凍結を付与^reset;"
     }
   ]
 ]

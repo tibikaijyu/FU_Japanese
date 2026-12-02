@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; ^cyan;生涯貝殻^reset;: 100%, 10%/s、 3ス)\n^yellow;^reset; ^cyan;シェル免疫^reset;:すべての熱/冷/放射線、エーテル、影の色合い。\n^yellow;^reset; ^cyan;免疫^reset;圧力、酸素、狂気"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;ライフシェル^reset;: 100%、10%/秒、3秒\n^yellow;^reset; ^cyan;シェルの無効化効果^reset;: あらゆる高温/低温/放射線、エーテル、闇の汚染\n^yellow;^reset; ^cyan;無効化^reset;: 圧力、酸欠、狂気"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ドリーマーズ・チェストプレート"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; ^cyan;Life Shell^reset;: 100%, 10%/s, 3s\r\n^yellow;^reset; ^cyan;Shell Immunities^reset;: All Heat/Cold/Radiation, Aether, Shadow Taint\r\n^yellow;^reset; ^cyan;Immune^reset;: Pressure, Oxygen, Insanity"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;ライフシェル^reset;: 100%、10%/秒、3秒\n^yellow;^reset; ^cyan;シェルの無効化効果^reset;: あらゆる高温/低温/放射線、エーテル、闇の汚染\n^yellow;^reset; ^cyan;無効化^reset;: 圧力、酸欠、狂気"
     }
   ]
 ]

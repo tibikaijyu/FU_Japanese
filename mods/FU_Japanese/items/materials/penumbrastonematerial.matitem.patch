@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "傘石"
+      "value": "影の石"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Umbral stone"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "影の石"
     }
   ]
 ]

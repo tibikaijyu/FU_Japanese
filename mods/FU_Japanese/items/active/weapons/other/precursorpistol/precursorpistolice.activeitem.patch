@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "フリーズ!\n^yellow;コールドで敵を解放する^reset;"
+      "value": "とんでもなく寒い！\n^yellow;冷気で敵を凍らせる^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "前身冷凍銃"
+      "value": "プリカーサー冷凍銃"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Frickin' Freezing!\r\n^yellow;Freeze enemies with cold^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "とんでもなく寒い！\n^yellow;冷気で敵を凍らせる^reset;"
     }
   ]
 ]

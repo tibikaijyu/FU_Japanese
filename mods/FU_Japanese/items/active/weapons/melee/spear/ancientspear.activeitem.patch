@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "安定した時間に最適です。 本当に年老いた\n^cyan;ハンティング武器^reset;"
+      "value": "突き刺して楽しむのに最適。実に古い代物だ。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "古代ランス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Great for stabby times. Really old\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "突き刺して楽しむのに最適。実に古い代物だ。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

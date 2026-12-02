@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;^orange;ボーナス設定^reset;: ^reset;\n^yellow;^reset; +^green;10^reset;% 速さ\n^yellow;^reset;(マシン) ピストル : ダメージ x ^green;1.075/ 1.15^reset;"
+      "value": "^orange;^orange;セットボーナス^reset;: ^reset;\n^yellow;^reset; +^green;10^reset;% 移動速度\n^yellow;^reset;(マシン) ピストル : ダメージ x ^green;1.075/ 1.15^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "バガボンドコート"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;^orange;Set Bonuses^reset;: ^reset;\r\n^yellow;^reset; +^green;10^reset;% Speed\r\n^yellow;^reset; (Machine) Pistol: Damage x^green;1.075/1.15^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;^orange;セットボーナス^reset;: ^reset;\n^yellow;^reset; +^green;10^reset;% 移動速度\n^yellow;^reset;(マシン) ピストル : ダメージ x ^green;1.075/ 1.15^reset;"
     }
   ]
 ]

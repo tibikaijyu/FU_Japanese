@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "私はここで出来る限りのことをした。 廃虚の中で暮らすフローランは、フローランの基準でも、不自然な野放しに見えるが、それは私の主な問題ではない。 神殿には深いものがあり、目と耳だけが感覚ではありません。\n\n隠れ続けることも難しくなっています 先日は、何らかの儀式を目撃しながら、間近で筆をとった。"
+      "value": "ここでできることは、すべてやった。遺跡に住むフローランは、同族の基準でも、不自然なほど凶暴に見える。だが、それが最大の問題ではない。神殿の奥には何かがいる。そいつらの感覚は、目と耳だけではない。\n\n身を隠し続けるのも難しくなってきた。先日、何かの儀式を見ている時、危うく見つかるところだった。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/contentPages/1",
-      "value": "フローランの一人が祭壇の凹面に無力なバニーを落とし、それを犠牲にして炎に委ねることに夢中になった。 バニーはいますが、どんなお尻も適切な犠牲だったと思います。"
+      "value": "フローランの一人が、抵抗できないウサギを祭壇のくぼみへ落とし、炎へ投じて生贄にするのを、夢中で見過ぎていた。彼らはウサギを飼っているが、小動物なら、何でも生贄になっただろう。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/contentPages/2",
-      "value": "言うまでもなく、私はほとんど発見され、彼らの戦士が私の位置に家に入る前に逃げなければならなかった。 私はここで終わりました - 私は自分の機器を詰めるのに十分な長さの滞在さえしません。"
+      "value": "言うまでもなく、見つかりかけた。戦士たちが私の居場所へ殺到する前に、逃げねばならなかった。ここは、もう終わりだ。機材を荷造りする時間さえ惜しんで、去るつもりだ。"
     }
   ],
   [
@@ -57,6 +57,18 @@
       "op": "replace",
       "path": "/title",
       "value": "(ブラインスター)研究記録"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "I've done all I can here. The Floran living amidst the ruins appear to be unnaturally savage, even by Floran standards, but they aren't my main problem. There are things deeper in the temple, and eyes and ears aren't their only senses.\r\n\r\nIt's also getting harder to stay hidden. I had a close brush the other day while witnessing some kind of ritual."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "ここでできることは、すべてやった。遺跡に住むフローランは、同族の基準でも、不自然なほど凶暴に見える。だが、それが最大の問題ではない。神殿の奥には何かがいる。そいつらの感覚は、目と耳だけではない。\n\n身を隠し続けるのも難しくなってきた。先日、何かの儀式を見ている時、危うく見つかるところだった。"
     }
   ]
 ]

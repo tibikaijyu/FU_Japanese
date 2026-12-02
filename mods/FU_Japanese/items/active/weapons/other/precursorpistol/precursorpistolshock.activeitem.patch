@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "前身のヨルトガン"
+      "value": "プリカーサー電撃銃"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Shockingly fun\r\n^yellow;Electrocute your enemies.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "驚くほど楽しい\n^yellow; 敵を電撃する。^reset;"
     }
   ]
 ]

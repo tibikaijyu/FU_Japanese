@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset;アイソジェン武器:+^green;15^reset;%フィス。 レジスト、+^green;3^reset;%クリティカル チャンス。\n^yellow;^reset; ^cyan;免疫^reset;:全熱、酸素"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; イソゲン武器: 物理耐性+^green;15^reset;%、クリティカル率+^green;3^reset;%\n^yellow;^reset; ^cyan;無効化^reset;: あらゆる高温、酸欠"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "イソゲンヘルム"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Isogen weapons: +^green;15^reset;% Phys. Resist, +^green;3^reset;% Crit Chance\r\n^yellow;^reset; ^cyan;Immune^reset;: All Heat, Oxygen"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; イソゲン武器: 物理耐性+^green;15^reset;%、クリティカル率+^green;3^reset;%\n^yellow;^reset; ^cyan;無効化^reset;: あらゆる高温、酸欠"
     }
   ]
 ]

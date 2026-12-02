@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/altAbility/name",
-      "value": "リフトアロー"
+      "value": "裂け目の矢"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "悪意で熟す。\n^cyan;副射撃 は、Rift を Far Realm に開きます。^reset;"
+      "value": "悪意に満ちている。\n^cyan;副射撃でFar Realmへの裂け目を開く。^reset;"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "長弓"
+      "value": "旧きものの弓"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ripe with malice.\r\n^cyan;Alt-Fire opens Rift to Far Realm.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "悪意に満ちている。\n^cyan;副射撃でFar Realmへの裂け目を開く。^reset;"
     }
   ]
 ]

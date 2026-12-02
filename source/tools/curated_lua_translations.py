@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 
 PROJECT = Path(__file__).resolve().parents[1]
-SOURCES = json.loads((PROJECT/'source/lua_unique_sources.json').read_text())
+SOURCES = json.loads((PROJECT/'source/lua_unique_sources.json').read_text(encoding='utf-8'))
 assert len(SOURCES) == 467 and SOURCES[386] == 'FF;0.1'
 
 JA = {
@@ -485,6 +485,8 @@ JA = {
 assert set(JA) == set(range(467)) - {386}
 translations = {SOURCES[i]: target for i, target in JA.items()}
 translations.update({' am':' 午前', ' pm':' 午後'})
+from lua_literal_semantic_review import current_translations
+translations = current_translations(PROJECT, translations)
 target = PROJECT/'source/lua_translations.json'
-target.write_text(json.dumps(translations,ensure_ascii=False,indent=2)+'\n')
+target.write_text(json.dumps(translations,ensure_ascii=False,indent=2)+'\n', encoding='utf-8', newline='\n')
 print(f'Wrote {len(translations)} individually reviewed Lua display translations.')

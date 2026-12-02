@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "致命的なロケット。 使用していない場合、エネルギープールによって充電される内部バッテリー。\n^cyan; 熱探知Alt(3 ティックロックオン) ^reset;\n^yellow;Altは遅くなり、照射され、燃えます!^reset;"
+      "value": "殺傷力の高いロケット。未使用時には使用者のエネルギーで内蔵電池を充電する。\n^cyan;副射撃は熱追尾（3ティックでロックオン）^reset;\n^yellow;副射撃で鈍足・放射線被曝・炎上を付与！^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "スパンク"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Deadly rockets. Internal battery charged by your energy pool when not in use.\r\n^cyan;Heat-Seeking Alt (3 tick lock-on)^reset;\r\n^yellow;Alt slows, irradiates and burns!^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "殺傷力の高いロケット。未使用時には使用者のエネルギーで内蔵電池を充電する。\n^cyan;副射撃は熱追尾（3ティックでロックオン）^reset;\n^yellow;副射撃で鈍足・放射線被曝・炎上を付与！^reset;"
     }
   ]
 ]

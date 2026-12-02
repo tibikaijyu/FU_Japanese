@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ナイターの武器の中で最も重く、最も貴重。\n^green;太刀・太刀など。^reset;\n^cyan;出血を引き起こす^reset;"
+      "value": "ナイターの武器の中でも、ひときわ重く価値が高い。\n^green;大斧または両手剣として扱われる^reset;\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "夜の開戦"
+      "value": "ナイターの戦闘用大鉈"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Easily the heaviest and most valuable of Nightar weapons.\r\n^green;Counts as Greataxe or Broadsword^reset;\r\n^cyan;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ナイターの武器の中でも、ひときわ重く価値が高い。\n^green;大斧または両手剣として扱われる^reset;\n^cyan;出血を付与^reset;"
     }
   ]
 ]

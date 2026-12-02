@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "アンバーとキチンはボーナス楽しいポイントを付与します。\n^cyan;狩りの武器としてのカウント^reset;"
+      "value": "琥珀とキチンで、ボーナス楽しさポイントが付く。\n^cyan;狩猟武器として扱う^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ルシアンアクス"
+      "value": "テルシアンの斧"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Amber and chitin grant bonus Fun Points.\r\n^cyan;Counts as Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "琥珀とキチンで、ボーナス楽しさポイントが付く。\n^cyan;狩猟武器として扱う^reset;"
     }
   ]
 ]

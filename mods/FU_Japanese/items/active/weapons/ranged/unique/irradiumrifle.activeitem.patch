@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/altAbility/name",
-      "value": "バリアー圏"
+      "value": "バリアスフィア"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "放牧しても、放射線は致命的です。\n^yellow;放射線燃焼に影響を及ぼす^reset;"
+      "value": "かすっただけでも、放射線熱傷は致命的。\n^yellow;放射線熱傷を付与^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "イラジウムエネルギーライフル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Even if you graze 'em, the radiation burn is deadly.\r\n^yellow;Inflicts radiation burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "かすっただけでも、放射線熱傷は致命的。\n^yellow;放射線熱傷を付与^reset;"
     }
   ]
 ]

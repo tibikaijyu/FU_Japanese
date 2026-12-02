@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/descriptions/findClues",
-      "value": "^green;オブジェクトをスキャン^reset; 見つけるために ^orange;フローランの手がかり^reset;"
+      "value": "^green;オブジェクトをスキャン^reset;して、^orange;フローランの手掛かり^reset;を探す。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/descriptions/turnIn",
-      "value": "戻ります。 ^orange;エステル^reset; では ^orange;アーク^reset;"
+      "value": "^orange;エスター^reset;の所へ戻る。居場所は^orange;アーク^reset;。"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/radioMessages/complete/text",
-      "value": "素晴らしい - 私は今、人工物がどこにあるかもしれないか知っていると思います! ^#71f2f6;準備が整ったら、アークで会いに来てください。^reset;やあ"
+      "value": "素晴らしいわ。アーティファクトがありそうな場所が、やっと分かったと思うの！ ^#71f2f6;準備ができたら、アークの私の所へ戻ってきてね^reset;。"
     }
   ],
   [
@@ -128,7 +128,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/radioMessages/genericProgress/2/text",
-      "value": "フローランは歴史にはあまり注意を払っていませんが、彼らは非常に伝統を大切にします。 文化の絵を作るのが役に立つ。"
+      "value": "フローランは歴史にはあまり関心を払わないけれど、伝統はとても大切にするの。文化の全体像をつかむ手掛かりになるわ。"
     }
   ],
   [
@@ -176,7 +176,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/radioMessages/genericProgress/4/text",
-      "value": "フィレンツェの文化における暴力は、時には乱れ、時には自然の中で組織される。"
+      "value": "フローランの文化を支配するのは暴力よ。無秩序なものもあれば、組織立ったものもあるわ。"
     }
   ],
   [
@@ -248,7 +248,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/radioMessages/genericProgress/7/text",
-      "value": "そのようなアイテムを価値として評価し、このように表示するのが興味深い。"
+      "value": "こんな品物を大切にして、こんなふうに飾るなんて、興味深いわね。"
     }
   ],
   [
@@ -272,7 +272,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/radioMessages/genericProgress/8/text",
-      "value": "なんて珍しいのだろう。 でも、意外な情報は、予想される情報よりもさらに価値がある。"
+      "value": "なんて妙なのかしら！ でも、予想外の情報には、予想どおりの情報よりも価値があることも……。"
     }
   ],
   [
@@ -320,7 +320,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/radioMessages/startAlreadyComplete/text",
-      "value": "あなたはフローランの古物のコレクターです! あなたはすでに私が人工物の位置を特定することができるように十分な手がかりを見つけているようです!"
+      "value": "あなたは、フローランの古物の立派な収集家ね！ アーティファクトの場所を特定するのに十分な手掛かりが、もう見つかっているようだわ！"
     }
   ],
   [
@@ -368,7 +368,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/radioMessages/uniqueProgress/championspeardisplay/text",
-      "value": "伝統的なフローラン文化は狩猟と狩猟者にとって非常に重要視されています。 私はそれが彼らの人工物の位置に影響を与えると確信しています。'."
+      "value": "フローランの伝統文化では、狩りと狩人がとても重要なの……。そのことは、きっとアーティファクトの場所にも関わっているはずよ。"
     }
   ],
   [
@@ -392,7 +392,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/radioMessages/uniqueProgress/floranhunterpainting/text",
-      "value": "この画像は、フローランハンター、彼らの衣服はほとんど式典のようですを描きます。"
+      "value": "フローランの狩人を描いた絵ね。その衣装は、ほとんど儀式用に見えるわ。"
     }
   ],
   [
@@ -416,7 +416,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/radioMessages/uniqueProgress/floranspinneret/text",
-      "value": "このスピナレットは異常に大きい - どのような生物がそのような器官をサポートすることができるか? これは明らかに貴重なトロフィーです。 なんだろう?"
+      "value": "この糸を出す器官は、並外れて大きいわ。こんな器官を持てるのは、一体どんな生き物なのかしら？ 明らかに、大切にされている戦利品ね。うーん……。"
     }
   ],
   [
@@ -440,7 +440,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/radioMessages/uniqueProgress/floranwebbing/text",
-      "value": "この光沢のあるウェビングは、珍しい色合いと質感です。 生産した種は、その特性においてユニークでなければならず、おそらくその環境において限定的である。"
+      "value": "このねばつくクモの巣は、色合いも手触りも変わっているわ。これを作った種は、独特な特徴を持ち、限られた環境にしかいないのでしょうね。"
     }
   ],
   [
@@ -464,7 +464,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/radioMessages/uniqueProgress/ixolingpike/text",
-      "value": "これらの残存する生物は、この地域に固有のものではありません - 私は私の分類学的な記録を調べ、その起源と重要性を発見することができるかどうかを確認します。"
+      "value": "この遺骸の主は、この辺りに元からいた生物ではないわ。分類記録を調べて、どこから来たのか、どんな意味を持つのか分かるか確かめてみるわね。"
     }
   ],
   [
@@ -476,7 +476,7 @@
     {
       "op": "replace",
       "path": "/text",
-      "value": "スキャンに慣れ親しんだら、^green; は、これらの ^orange; アーティファクト ^reset; を見つけ始める必要があります。 はい、フローランが最初に一つ。 彼らのコロニーは、その位置へのバイタル^orange;手がかり^reset;を含んでいます。 フローランは、今日も生きていますが、まだ^orange;森林^reset;惑星の密集した^orange;ジェントルスター^reset; の植生を好みます。 幸運を祈る、そしてありがとう。"
+      "value": "スキャンには慣れたわね。^green;そろそろ、あの^orange;アーティファクト^reset;を探し始めましょう。まずはフローランのものね……。彼らの集落には、所在を知るための重要な^orange;手掛かり^reset;があるはずよ。今ではあちこちに住んでいるフローランも、やはり深い^orange;森林^reset;の植生を好むわ。そんな惑星は、^orange;穏やかな恒星^reset;の周りにあるの。幸運を祈るわ。それと、ありがとう。"
     }
   ],
   [
@@ -488,7 +488,7 @@
     {
       "op": "replace",
       "path": "/title",
-      "value": "花のアーチファクトを見つけるためのクロースを見つける"
+      "value": "フローランのアーティファクトを探す手掛かり"
     }
   ]
 ]

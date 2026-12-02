@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "部族のルール\n\nルーインズ与えるスパークレス\n\nスパークレスギフトパワー\n\nデバースパークレス\n\nキープウェイミーツ\n\n他の花を逃さない\n\n強食者になる"
+      "value": "部族の掟\n\n遺跡 キラキラくれる\n\nキラキラ 力くれる\n\nキラキラ 食らえ\n\n肉ども 近づけるな\n\n他のフローラン 近づけるな\n\n最強になる"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "いつものフローラン・スクロールよりさらに悪い。"
+      "value": "普段のフローランの走り書きより、さらにひどい。"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/title",
-      "value": "(ブラインスター) 陰気な落書き"
+      "value": "(ブラインスター) 野蛮な走り書き"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "RULESS OF TRIBE\r\n\r\nRUINSS GIVESS SSPARKLIESS\r\n\r\nSSPARKLIESS GIVESS POWER\r\n\r\nDEVOUR SSPARKLIESS\r\n\r\nKEEP AWAY MEATSSS\r\n\r\nKEEP AWAY OTHER FLORAN\r\n\r\nBECOME SSSTRONGESST"
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "部族の掟\n\n遺跡 キラキラくれる\n\nキラキラ 力くれる\n\nキラキラ 食らえ\n\n肉ども 近づけるな\n\n他のフローラン 近づけるな\n\n最強になる"
     }
   ]
 ]

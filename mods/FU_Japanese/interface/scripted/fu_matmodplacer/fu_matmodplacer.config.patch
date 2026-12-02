@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/gui/scrollArea/children/itemList/schema/listTemplate/itemName/value",
-      "value": "私を置き換える"
+      "value": "置換用テキスト"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/gui/windowtitle/subtitle",
-      "value": "材料モッドのスタッフを設定します。"
+      "value": "地形装飾の杖を設定します。"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/gui/windowtitle/title",
-      "value": "マテリアル・モッド構成"
+      "value": "地形装飾の設定"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/matMods/0/description",
-      "value": "悪天候の影響からビルドを保護します。"
+      "value": "建築物を侵食する天候の影響から保護します。"
     }
   ],
   [
@@ -128,7 +128,7 @@
     {
       "op": "replace",
       "path": "/matMods/100/description",
-      "value": "サーファー。 設置には硫黄が必要です。"
+      "value": "硫黄。設置には硫黄が必要です。"
     }
   ],
   [
@@ -152,7 +152,7 @@
     {
       "op": "replace",
       "path": "/matMods/101/description",
-      "value": "テレブリアム。 テレブリアム結晶が必要です。"
+      "value": "テレブリウム。設置にはテレブリウム結晶が必要です。"
     }
   ],
   [
@@ -176,7 +176,7 @@
     {
       "op": "replace",
       "path": "/matMods/102/description",
-      "value": "トリウム。 トリウム鉱石が必要です。"
+      "value": "トリウム。設置にはトリウム鉱石が必要です。"
     }
   ],
   [
@@ -200,7 +200,7 @@
     {
       "op": "replace",
       "path": "/matMods/103/description",
-      "value": "チタン。 チタン鉱石が必要です。"
+      "value": "チタン。設置にはチタン鉱石が必要です。"
     }
   ],
   [
@@ -224,7 +224,7 @@
     {
       "op": "replace",
       "path": "/matMods/104/description",
-      "value": "トライアングリアム。 三角鉱石が必要です。"
+      "value": "トライアングリウム。配置にはトライアングリウム鉱石が必要。"
     }
   ],
   [
@@ -248,7 +248,7 @@
     {
       "op": "replace",
       "path": "/matMods/105/description",
-      "value": "タングステン。 タングステン鉱石が必要です。"
+      "value": "タングステン。設置にはタングステン鉱石が必要です。"
     }
   ],
   [
@@ -272,7 +272,7 @@
     {
       "op": "replace",
       "path": "/matMods/106/description",
-      "value": "ウラン ウラン鉱石が必要です。"
+      "value": "ウラン。設置にはウラン鉱石が必要です。"
     }
   ],
   [
@@ -296,7 +296,7 @@
     {
       "op": "replace",
       "path": "/matMods/107/description",
-      "value": "バイオリン。 バイオリウム鉱石の設置が必要です。"
+      "value": "ヴィオリウム。配置するにはヴィオリウム鉱石が必要。"
     }
   ],
   [
@@ -308,7 +308,7 @@
     {
       "op": "replace",
       "path": "/matMods/107/name",
-      "value": "ヴァイオリウム鉱石"
+      "value": "ヴィオリウム鉱石"
     }
   ],
   [
@@ -320,7 +320,7 @@
     {
       "op": "replace",
       "path": "/matMods/108/description",
-      "value": "シトリシテ 配置するには公理鉱石が必要です。"
+      "value": "ジスリサイト。設置にはジスリサイト鉱石が必要です。"
     }
   ],
   [
@@ -344,7 +344,7 @@
     {
       "op": "replace",
       "path": "/matMods/109/description",
-      "value": "ザルチウム。 座金は座金が必要です。"
+      "value": "ゼルケシウム。配置するにはゼルケシウム鉱石が必要。"
     }
   ],
   [
@@ -368,7 +368,7 @@
     {
       "op": "replace",
       "path": "/matMods/11/description",
-      "value": "緑豊かな草は生で熟します。"
+      "value": "生命に満ちた、青々とした草。"
     }
   ],
   [
@@ -392,7 +392,7 @@
     {
       "op": "replace",
       "path": "/matMods/110/description",
-      "value": "このジャンクは、いくつかの有用な部分を含んでいるかもしれません。 スペアパーツの配置が必要です。"
+      "value": "このがらくたには、役立つ部品が入っているかもしれません。設置には予備部品が必要です。"
     }
   ],
   [
@@ -416,7 +416,7 @@
     {
       "op": "replace",
       "path": "/matMods/111/description",
-      "value": "コアナイト。 コアナイトの設置が必要です。"
+      "value": "コアナイト。設置にはコアナイトが必要です。"
     }
   ],
   [
@@ -440,7 +440,7 @@
     {
       "op": "replace",
       "path": "/matMods/112/description",
-      "value": "マスカナイト。 配置するにはマスカナイトが必要です。"
+      "value": "マスカグナイト。設置にはマスカグナイトが必要です。"
     }
   ],
   [
@@ -464,7 +464,7 @@
     {
       "op": "replace",
       "path": "/matMods/113/description",
-      "value": "サイト 配置にはシビテが必要です。"
+      "value": "シヴァイト。配置するにはシヴァイトが必要。"
     }
   ],
   [
@@ -476,7 +476,7 @@
     {
       "op": "replace",
       "path": "/matMods/113/name",
-      "value": "シビテ鉱石"
+      "value": "シヴァイト鉱石"
     }
   ],
   [
@@ -488,7 +488,7 @@
     {
       "op": "replace",
       "path": "/matMods/114/description",
-      "value": "ゴアで覆われた骨の塊。"
+      "value": "血と臓物に覆われた骨の塊。"
     }
   ],
   [
@@ -500,7 +500,7 @@
     {
       "op": "replace",
       "path": "/matMods/114/name",
-      "value": "骨"
+      "value": "血まみれの骨"
     }
   ],
   [
@@ -512,7 +512,7 @@
     {
       "op": "replace",
       "path": "/matMods/115/description",
-      "value": "化石化した骨。 骨の配置が必要です。"
+      "value": "化石化した骨。設置には骨が必要です。"
     }
   ],
   [
@@ -536,7 +536,7 @@
     {
       "op": "replace",
       "path": "/matMods/116/description",
-      "value": "藻類。 藻類が必要。"
+      "value": "藻類。設置には藻類が必要です。"
     }
   ],
   [
@@ -560,7 +560,7 @@
     {
       "op": "replace",
       "path": "/matMods/117/description",
-      "value": "熱帯雨林の花。 バイオサンプルを配置する必要があります。"
+      "value": "熱帯雨林の花。設置にはバイオサンプルが必要です。"
     }
   ],
   [
@@ -584,7 +584,7 @@
     {
       "op": "replace",
       "path": "/matMods/118/description",
-      "value": "ネオンチューブ。 ネオンチューブが必要です。"
+      "value": "ネオンチューブ。設置にはネオンチューブが必要です。"
     }
   ],
   [
@@ -608,7 +608,7 @@
     {
       "op": "replace",
       "path": "/matMods/119/description",
-      "value": "やわらかく光るペースト。 ジェルを発光させる必要があります。"
+      "value": "淡く光るペースト。設置には光るゲルが必要です。"
     }
   ],
   [
@@ -632,7 +632,7 @@
     {
       "op": "replace",
       "path": "/matMods/12/description",
-      "value": "くそ、骨が砕けてる!"
+      "value": "うえっ、砕けた骨だ！"
     }
   ],
   [
@@ -656,7 +656,7 @@
     {
       "op": "replace",
       "path": "/matMods/120/description",
-      "value": "やわらかく光るペースト。 青い光沢のあるゲルが必要です。"
+      "value": "淡く光るペースト。設置には青く光るゲルが必要です。"
     }
   ],
   [
@@ -668,7 +668,7 @@
     {
       "op": "replace",
       "path": "/matMods/120/name",
-      "value": "ブルーグロージェル"
+      "value": "青く光るゲル"
     }
   ],
   [
@@ -680,7 +680,7 @@
     {
       "op": "replace",
       "path": "/matMods/121/description",
-      "value": "やわらかく光るペースト。 緑色の光沢のあるゲルが必要です。"
+      "value": "淡く光るペースト。設置には緑に光るゲルが必要です。"
     }
   ],
   [
@@ -704,7 +704,7 @@
     {
       "op": "replace",
       "path": "/matMods/122/description",
-      "value": "やわらかく光るペースト。 紫色の光るゲルが必要です。"
+      "value": "淡く光るペースト。設置には紫に光るゲルが必要です。"
     }
   ],
   [
@@ -728,7 +728,7 @@
     {
       "op": "replace",
       "path": "/matMods/123/description",
-      "value": "やわらかく光るペースト。 赤い光沢のあるゲルが必要です。"
+      "value": "淡く光るペースト。設置には赤く光るゲルが必要です。"
     }
   ],
   [
@@ -752,7 +752,7 @@
     {
       "op": "replace",
       "path": "/matMods/124/description",
-      "value": "やわらかく光るペースト。 黄色の光沢のあるゲルが必要です。"
+      "value": "淡く光るペースト。設置には黄色く光るゲルが必要です。"
     }
   ],
   [
@@ -776,7 +776,7 @@
     {
       "op": "replace",
       "path": "/matMods/125/description",
-      "value": "速いペースト。 アクセルゲルの配置が必要です。"
+      "value": "加速するペースト。設置には加速ゲルが必要です。"
     }
   ],
   [
@@ -788,7 +788,7 @@
     {
       "op": "replace",
       "path": "/matMods/125/name",
-      "value": "加速器ゲル"
+      "value": "加速ゲル"
     }
   ],
   [
@@ -800,7 +800,7 @@
     {
       "op": "replace",
       "path": "/matMods/126/description",
-      "value": "弾力のあるペースト。 ゲルをバウンスする必要があります。"
+      "value": "弾力のあるペースト。設置にはバウンスゲルが必要です。"
     }
   ],
   [
@@ -824,7 +824,7 @@
     {
       "op": "replace",
       "path": "/matMods/127/description",
-      "value": "非常に滑りやすい素材で作られたストリップ。 低摩擦帯が必要です。"
+      "value": "非常に滑りやすい素材でできた帯。設置には低摩擦帯が必要です。"
     }
   ],
   [
@@ -848,7 +848,7 @@
     {
       "op": "replace",
       "path": "/matMods/128/description",
-      "value": "踏む人なら誰でも飛び回るストリップ。 配置には推進ストリップLsが必要です。"
+      "value": "踏んだ者を勢いよく飛ばす帯。設置には推進帯Lが必要です。"
     }
   ],
   [
@@ -872,7 +872,7 @@
     {
       "op": "replace",
       "path": "/matMods/129/description",
-      "value": "踏む人なら誰でも飛び回るストリップ。 配置には推進ストリップRsが必要です。"
+      "value": "踏んだ者を勢いよく飛ばす帯。設置には推進帯Rが必要です。"
     }
   ],
   [
@@ -896,7 +896,7 @@
     {
       "op": "replace",
       "path": "/matMods/13/description",
-      "value": "天井からぶら下がっているモス。"
+      "value": "天井から垂れ下がるコケ。"
     }
   ],
   [
@@ -908,7 +908,7 @@
     {
       "op": "replace",
       "path": "/matMods/13/name",
-      "value": "天井モス"
+      "value": "天井のコケ"
     }
   ],
   [
@@ -944,7 +944,7 @@
     {
       "op": "replace",
       "path": "/matMods/15/description",
-      "value": "雪がとても寒いので天井にくっついている。"
+      "value": "あまりの冷たさに天井へ張り付いた雪。"
     }
   ],
   [
@@ -968,7 +968,7 @@
     {
       "op": "replace",
       "path": "/matMods/16/description",
-      "value": "灰草の中で炭化した草が生え続ける。"
+      "value": "灰の中で命をつなぐ、炭化した草。"
     }
   ],
   [
@@ -992,7 +992,7 @@
     {
       "op": "replace",
       "path": "/matMods/17/description",
-      "value": "粘土の軽い層。"
+      "value": "薄い粘土の層。"
     }
   ],
   [
@@ -1016,7 +1016,7 @@
     {
       "op": "replace",
       "path": "/matMods/18/description",
-      "value": "クレイ"
+      "value": "粘土。"
     }
   ],
   [
@@ -1040,7 +1040,7 @@
     {
       "op": "replace",
       "path": "/matMods/19/description",
-      "value": "なんとも固い雲! あなたはそれらの上を歩くこともできます!"
+      "value": "ある程度の固さがある雲！ 上を歩くことさえできます！"
     }
   ],
   [
@@ -1088,7 +1088,7 @@
     {
       "op": "replace",
       "path": "/matMods/20/description",
-      "value": "緑豊かで、濃厚で、カラフルな草が生えています。"
+      "value": "青々とした色鮮やかな草が、密に生えています。"
     }
   ],
   [
@@ -1124,7 +1124,7 @@
     {
       "op": "replace",
       "path": "/matMods/21/name",
-      "value": "結晶ガラス"
+      "value": "結晶の草"
     }
   ],
   [
@@ -1136,7 +1136,7 @@
     {
       "op": "replace",
       "path": "/matMods/22/description",
-      "value": "不思議な真っ暗な草...。"
+      "value": "暗闇が固まったような、奇妙な草……。"
     }
   ],
   [
@@ -1184,7 +1184,7 @@
     {
       "op": "replace",
       "path": "/matMods/24/description",
-      "value": "草が生えている。"
+      "value": "気味の悪い、肉のような草。"
     }
   ],
   [
@@ -1196,7 +1196,7 @@
     {
       "op": "replace",
       "path": "/matMods/24/name",
-      "value": "フレッシュグラス 1"
+      "value": "肉の草 1"
     }
   ],
   [
@@ -1220,7 +1220,7 @@
     {
       "op": "replace",
       "path": "/matMods/25/name",
-      "value": "フレッシュグラス 2"
+      "value": "肉の草 2"
     }
   ],
   [
@@ -1232,7 +1232,7 @@
     {
       "op": "replace",
       "path": "/matMods/26/description",
-      "value": "豪華な花の草。"
+      "value": "花の咲いた、青々とした草。"
     }
   ],
   [
@@ -1256,7 +1256,7 @@
     {
       "op": "replace",
       "path": "/matMods/27/description",
-      "value": "砂をまぶす。"
+      "value": "光る砂。"
     }
   ],
   [
@@ -1280,7 +1280,7 @@
     {
       "op": "replace",
       "path": "/matMods/28/description",
-      "value": "豊かな、厚い草がここで生えている。"
+      "value": "青々とした草が、密に生えています。"
     }
   ],
   [
@@ -1328,7 +1328,7 @@
     {
       "op": "replace",
       "path": "/matMods/3/description",
-      "value": "厚い赤いエイリアンの草。"
+      "value": "密に生えた赤い異星の草。"
     }
   ],
   [
@@ -1340,7 +1340,7 @@
     {
       "op": "replace",
       "path": "/matMods/3/name",
-      "value": "赤草"
+      "value": "異星の赤い草"
     }
   ],
   [
@@ -1352,7 +1352,7 @@
     {
       "op": "replace",
       "path": "/matMods/30/description",
-      "value": "草が生えている。"
+      "value": "気味の悪い、ヘックの草。"
     }
   ],
   [
@@ -1376,7 +1376,7 @@
     {
       "op": "replace",
       "path": "/matMods/31/description",
-      "value": "草が生えている。"
+      "value": "気味の悪い、巣のような天井の草。"
     }
   ],
   [
@@ -1388,7 +1388,7 @@
     {
       "op": "replace",
       "path": "/matMods/31/name",
-      "value": "巣穴 天井 草"
+      "value": "巣状の天井の草"
     }
   ],
   [
@@ -1400,7 +1400,7 @@
     {
       "op": "replace",
       "path": "/matMods/32/description",
-      "value": "草が生えている。"
+      "value": "気味の悪い、巣のような草。"
     }
   ],
   [
@@ -1412,7 +1412,7 @@
     {
       "op": "replace",
       "path": "/matMods/32/name",
-      "value": "雑草"
+      "value": "巣状の草"
     }
   ],
   [
@@ -1424,7 +1424,7 @@
     {
       "op": "replace",
       "path": "/matMods/33/description",
-      "value": "天井の草が生えている。"
+      "value": "巣のような天井の草。"
     }
   ],
   [
@@ -1436,7 +1436,7 @@
     {
       "op": "replace",
       "path": "/matMods/33/name",
-      "value": "巣穴 天井 草 2"
+      "value": "巣状の天井の草 2"
     }
   ],
   [
@@ -1448,7 +1448,7 @@
     {
       "op": "replace",
       "path": "/matMods/34/description",
-      "value": "草が生えている。"
+      "value": "巣のような草。"
     }
   ],
   [
@@ -1460,7 +1460,7 @@
     {
       "op": "replace",
       "path": "/matMods/34/name",
-      "value": "雑草 2"
+      "value": "巣状の草 2"
     }
   ],
   [
@@ -1496,7 +1496,7 @@
     {
       "op": "replace",
       "path": "/matMods/36/description",
-      "value": "ハチミツを固くする。"
+      "value": "粘り気のあるハチミツ。"
     }
   ],
   [
@@ -1520,7 +1520,7 @@
     {
       "op": "replace",
       "path": "/matMods/37/description",
-      "value": "薄くてジャグドな氷。"
+      "value": "薄く、ギザギザした氷。"
     }
   ],
   [
@@ -1544,7 +1544,7 @@
     {
       "op": "replace",
       "path": "/matMods/38/description",
-      "value": "厚く、ぎゅうぎゅうした氷。"
+      "value": "厚く、ギザギザした氷。"
     }
   ],
   [
@@ -1568,7 +1568,7 @@
     {
       "op": "replace",
       "path": "/matMods/39/description",
-      "value": "濃いジャングル草。"
+      "value": "密生したジャングルの草。"
     }
   ],
   [
@@ -1640,7 +1640,7 @@
     {
       "op": "replace",
       "path": "/matMods/41/description",
-      "value": "緑豊かな草は生で熟します。"
+      "value": "生命に満ちた、青々とした草。"
     }
   ],
   [
@@ -1652,7 +1652,7 @@
     {
       "op": "replace",
       "path": "/matMods/41/name",
-      "value": "ラッシュグラス"
+      "value": "青々とした草"
     }
   ],
   [
@@ -1712,7 +1712,7 @@
     {
       "op": "replace",
       "path": "/matMods/44/description",
-      "value": "粉塵に崩れ落ちた石。"
+      "value": "粉々に砕けた隕石。"
     }
   ],
   [
@@ -1784,7 +1784,7 @@
     {
       "op": "replace",
       "path": "/matMods/47/description",
-      "value": "コケの層を突き刺す草。"
+      "value": "コケの層から顔を出す草。"
     }
   ],
   [
@@ -1796,7 +1796,7 @@
     {
       "op": "replace",
       "path": "/matMods/47/name",
-      "value": "雑草"
+      "value": "コケの生えた草"
     }
   ],
   [
@@ -1808,7 +1808,7 @@
     {
       "op": "replace",
       "path": "/matMods/48/description",
-      "value": "ある種の厄介な人々 - グループ。"
+      "value": "人のものらしい、気味の悪い粘液。"
     }
   ],
   [
@@ -1820,7 +1820,7 @@
     {
       "op": "replace",
       "path": "/matMods/48/name",
-      "value": "嫌な人 - グープ"
+      "value": "気味の悪い人の粘液"
     }
   ],
   [
@@ -1832,7 +1832,7 @@
     {
       "op": "replace",
       "path": "/matMods/49/description",
-      "value": "雑草。"
+      "value": "暗がりの草。"
     }
   ],
   [
@@ -1856,7 +1856,7 @@
     {
       "op": "replace",
       "path": "/matMods/5/description",
-      "value": "乾燥した、歯ごたえのある草。"
+      "value": "乾いて、ぱりぱりした草。"
     }
   ],
   [
@@ -1880,7 +1880,7 @@
     {
       "op": "replace",
       "path": "/matMods/50/description",
-      "value": "濃い紫色の草。"
+      "value": "密に生えた紫の草。"
     }
   ],
   [
@@ -1904,7 +1904,7 @@
     {
       "op": "replace",
       "path": "/matMods/51/description",
-      "value": "紫水晶。"
+      "value": "紫色の結晶。"
     }
   ],
   [
@@ -1916,7 +1916,7 @@
     {
       "op": "replace",
       "path": "/matMods/51/name",
-      "value": "紫水晶草"
+      "value": "紫色の結晶の草"
     }
   ],
   [
@@ -1928,7 +1928,7 @@
     {
       "op": "replace",
       "path": "/matMods/52/description",
-      "value": "豊かな、厚い草がここで生えている。"
+      "value": "青々とした草が、密に生えています。"
     }
   ],
   [
@@ -2000,7 +2000,7 @@
     {
       "op": "replace",
       "path": "/matMods/55/description",
-      "value": "クッキーで厚い草。"
+      "value": "ぱりぱりした、密生する草。"
     }
   ],
   [
@@ -2024,7 +2024,7 @@
     {
       "op": "replace",
       "path": "/matMods/56/description",
-      "value": "天井からぶら下がっている粘り強いスライム。"
+      "value": "天井から垂れ下がる、粘り気のあるスライム。"
     }
   ],
   [
@@ -2216,7 +2216,7 @@
     {
       "op": "replace",
       "path": "/matMods/63/description",
-      "value": "触手を脈打つ。"
+      "value": "脈打つ触手。"
     }
   ],
   [
@@ -2252,7 +2252,7 @@
     {
       "op": "replace",
       "path": "/matMods/64/name",
-      "value": "厚手のジャングル草"
+      "value": "密生したジャングルの草"
     }
   ],
   [
@@ -2264,7 +2264,7 @@
     {
       "op": "replace",
       "path": "/matMods/65/description",
-      "value": "濃厚で緑豊かな草。"
+      "value": "密に生えた、青々とした草。"
     }
   ],
   [
@@ -2276,7 +2276,7 @@
     {
       "op": "replace",
       "path": "/matMods/65/name",
-      "value": "厚草"
+      "value": "密生した草"
     }
   ],
   [
@@ -2288,7 +2288,7 @@
     {
       "op": "replace",
       "path": "/matMods/66/description",
-      "value": "濃厚で有毒な草。"
+      "value": "密に生えた、有毒な草。"
     }
   ],
   [
@@ -2324,7 +2324,7 @@
     {
       "op": "replace",
       "path": "/matMods/67/name",
-      "value": "成長不足"
+      "value": "下草"
     }
   ],
   [
@@ -2336,7 +2336,7 @@
     {
       "op": "replace",
       "path": "/matMods/68/description",
-      "value": "静脈の成長。"
+      "value": "血管状の生え物。"
     }
   ],
   [
@@ -2348,7 +2348,7 @@
     {
       "op": "replace",
       "path": "/matMods/68/name",
-      "value": "静脈の成長"
+      "value": "血管状の生え物"
     }
   ],
   [
@@ -2360,7 +2360,7 @@
     {
       "op": "replace",
       "path": "/matMods/69/description",
-      "value": "エージ塩。 地中鉱石が必要。"
+      "value": "イージサルト。配置するにはイージサルト鉱石が必要。"
     }
   ],
   [
@@ -2372,7 +2372,7 @@
     {
       "op": "replace",
       "path": "/matMods/69/name",
-      "value": "イージソルト鉱石"
+      "value": "イージサルト鉱石"
     }
   ],
   [
@@ -2384,7 +2384,7 @@
     {
       "op": "replace",
       "path": "/matMods/7/description",
-      "value": "紅葉。"
+      "value": "秋の落ち葉。"
     }
   ],
   [
@@ -2408,7 +2408,7 @@
     {
       "op": "replace",
       "path": "/matMods/70/description",
-      "value": "バーを鳴らしてください。 配置するにはシナバルが必要です。"
+      "value": "辰砂。設置には辰砂が必要です。"
     }
   ],
   [
@@ -2420,7 +2420,7 @@
     {
       "op": "replace",
       "path": "/matMods/70/name",
-      "value": "シナバル鉱石"
+      "value": "辰砂鉱石"
     }
   ],
   [
@@ -2432,7 +2432,7 @@
     {
       "op": "replace",
       "path": "/matMods/71/description",
-      "value": "石炭鉱石。 石炭が必要。"
+      "value": "石炭鉱石。設置には石炭が必要です。"
     }
   ],
   [
@@ -2456,7 +2456,7 @@
     {
       "op": "replace",
       "path": "/matMods/72/description",
-      "value": "銅鉱石。 銅鉱石が必要です。"
+      "value": "銅鉱石。設置には銅鉱石が必要です。"
     }
   ],
   [
@@ -2480,7 +2480,7 @@
     {
       "op": "replace",
       "path": "/matMods/73/description",
-      "value": "コア部分。 コアフラグメントを配置する必要があります。"
+      "value": "コアフラグメント。設置にはコアフラグメントが必要です。"
     }
   ],
   [
@@ -2492,7 +2492,7 @@
     {
       "op": "replace",
       "path": "/matMods/73/name",
-      "value": "コアフラグメントコア"
+      "value": "コアフラグメント鉱石"
     }
   ],
   [
@@ -2504,7 +2504,7 @@
     {
       "op": "replace",
       "path": "/matMods/74/description",
-      "value": "破損。 汚職を許さない。"
+      "value": "汚染物。設置には汚染物が必要です。"
     }
   ],
   [
@@ -2516,7 +2516,7 @@
     {
       "op": "replace",
       "path": "/matMods/74/name",
-      "value": "腐食鉱石"
+      "value": "汚染鉱石"
     }
   ],
   [
@@ -2528,7 +2528,7 @@
     {
       "op": "replace",
       "path": "/matMods/75/description",
-      "value": "クリスタル。 クリスタルの配置が必要です。"
+      "value": "結晶。設置には結晶が必要です。"
     }
   ],
   [
@@ -2552,7 +2552,7 @@
     {
       "op": "replace",
       "path": "/matMods/76/description",
-      "value": "超高密度寸法鉱石。 設置するにはデンシニウム鉱石が必要です。"
+      "value": "超高密度の次元鉱石。設置にはデンシニウム鉱石が必要です。"
     }
   ],
   [
@@ -2576,7 +2576,7 @@
     {
       "op": "replace",
       "path": "/matMods/77/description",
-      "value": "ダイヤモンド。 ダイヤモンドが必要です。"
+      "value": "ダイヤモンド。設置にはダイヤモンドが必要です。"
     }
   ],
   [
@@ -2600,7 +2600,7 @@
     {
       "op": "replace",
       "path": "/matMods/78/description",
-      "value": "鉄鉱石時代。 鉄鉱石の保管が必要です。"
+      "value": "デュラスチール鉱石。配置にはデュラスチール鉱石が必要。"
     }
   ],
   [
@@ -2624,7 +2624,7 @@
     {
       "op": "replace",
       "path": "/matMods/79/description",
-      "value": "エフィギウム 置くのに鉄鉱石が必要です。"
+      "value": "エフィギウム。設置にはエフィギウム鉱石が必要です。"
     }
   ],
   [
@@ -2672,7 +2672,7 @@
     {
       "op": "replace",
       "path": "/matMods/80/description",
-      "value": "エルキウスクリスタル。 水晶のerchius燃料を配置する必要があります。"
+      "value": "エルキウス結晶。設置には結晶エルキウス燃料が必要です。"
     }
   ],
   [
@@ -2696,7 +2696,7 @@
     {
       "op": "replace",
       "path": "/matMods/81/description",
-      "value": "フェロジウム フェロジウム鉱石が必要です。"
+      "value": "フェロジウム。配置するにはフェロジウム鉱石が必要。"
     }
   ],
   [
@@ -2720,7 +2720,7 @@
     {
       "op": "replace",
       "path": "/matMods/82/description",
-      "value": "ゴールド。 金鉱石が必要です。"
+      "value": "金。設置には金鉱石が必要です。"
     }
   ],
   [
@@ -2744,7 +2744,7 @@
     {
       "op": "replace",
       "path": "/matMods/83/description",
-      "value": "アイアン。 鉄鉱石が必要です。"
+      "value": "鉄。設置には鉄鉱石が必要です。"
     }
   ],
   [
@@ -2768,7 +2768,7 @@
     {
       "op": "replace",
       "path": "/matMods/84/description",
-      "value": "放射線。 設置するには、イラジウム鉱石が必要です。"
+      "value": "イラジウム。配置にはイラジウム鉱石が必要。"
     }
   ],
   [
@@ -2780,7 +2780,7 @@
     {
       "op": "replace",
       "path": "/matMods/84/name",
-      "value": "イラディウム鉱石"
+      "value": "イラジウム鉱石"
     }
   ],
   [
@@ -2792,7 +2792,7 @@
     {
       "op": "replace",
       "path": "/matMods/85/description",
-      "value": "アイソゲン。 アイソゲン鉱石が必要です。"
+      "value": "アイソゲン。設置にはアイソゲン鉱石が必要です。"
     }
   ],
   [
@@ -2816,7 +2816,7 @@
     {
       "op": "replace",
       "path": "/matMods/86/description",
-      "value": "リード。 必要は場所へ導く。"
+      "value": "鉛。設置には鉛が必要です。"
     }
   ],
   [
@@ -2840,7 +2840,7 @@
     {
       "op": "replace",
       "path": "/matMods/87/description",
-      "value": "ルナリクリスタル。 設置するにはムーンニ結晶が必要です。"
+      "value": "ルナリ結晶。配置にはルナリ結晶が必要。"
     }
   ],
   [
@@ -2864,7 +2864,7 @@
     {
       "op": "replace",
       "path": "/matMods/88/description",
-      "value": "マグネシウム。 マグネシウムが必要です。"
+      "value": "マグネシウム。設置にはマグネシウムが必要です。"
     }
   ],
   [
@@ -2888,7 +2888,7 @@
     {
       "op": "replace",
       "path": "/matMods/89/description",
-      "value": "ネプツニウム。 ネプツニウム鉱石が必要です。"
+      "value": "ネプツニウム。設置にはネプツニウム鉱石が必要です。"
     }
   ],
   [
@@ -2960,7 +2960,7 @@
     {
       "op": "replace",
       "path": "/matMods/91/description",
-      "value": "ペンダンブライト。 ペヌブライト鉱石が必要です。"
+      "value": "ペナンブライト。配置にはペナンブライト鉱石が必要。"
     }
   ],
   [
@@ -2984,7 +2984,7 @@
     {
       "op": "replace",
       "path": "/matMods/92/description",
-      "value": "プラスチック結晶。 プラズマ結晶の配置が必要です。"
+      "value": "プラズミック結晶。配置するにはプラズミック結晶が必要。"
     }
   ],
   [
@@ -2996,7 +2996,7 @@
     {
       "op": "replace",
       "path": "/matMods/92/name",
-      "value": "プラスチック結晶"
+      "value": "プラズミック結晶"
     }
   ],
   [
@@ -3008,7 +3008,7 @@
     {
       "op": "replace",
       "path": "/matMods/93/description",
-      "value": "プルトニウム。 プルトニウム鉱石が必要です。"
+      "value": "プルトニウム。設置にはプルトニウム鉱石が必要です。"
     }
   ],
   [
@@ -3032,7 +3032,7 @@
     {
       "op": "replace",
       "path": "/matMods/94/description",
-      "value": "プリシライト。 プリシライト鉱石が必要です。"
+      "value": "プリシライト。設置にはプリシライト鉱石が必要です。"
     }
   ],
   [
@@ -3056,7 +3056,7 @@
     {
       "op": "replace",
       "path": "/matMods/95/description",
-      "value": "原告。 プロトサイトまたは配置する必要があります。"
+      "value": "プロトサイト。設置にはプロトサイト鉱石が必要です。"
     }
   ],
   [
@@ -3080,7 +3080,7 @@
     {
       "op": "replace",
       "path": "/matMods/96/description",
-      "value": "パイライト。 パイライト鉱石が必要です。"
+      "value": "パイライト。設置にはパイライト鉱石が必要です。"
     }
   ],
   [
@@ -3104,7 +3104,7 @@
     {
       "op": "replace",
       "path": "/matMods/97/description",
-      "value": "静けさ。 静けさや場所が必要です。"
+      "value": "クワイエタス。配置にはクワイエタス鉱石が必要。"
     }
   ],
   [
@@ -3116,7 +3116,7 @@
     {
       "op": "replace",
       "path": "/matMods/97/name",
-      "value": "クワイタス鉱石"
+      "value": "クワイエタス鉱石"
     }
   ],
   [
@@ -3128,7 +3128,7 @@
     {
       "op": "replace",
       "path": "/matMods/98/description",
-      "value": "シルバー。 銀鉱石が必要です。"
+      "value": "銀。設置には銀鉱石が必要です。"
     }
   ],
   [
@@ -3152,7 +3152,7 @@
     {
       "op": "replace",
       "path": "/matMods/99/description",
-      "value": "太陽。 太陽鉱石が必要です。"
+      "value": "ソラリウム。設置にはソラリウム鉱石が必要です。"
     }
   ],
   [

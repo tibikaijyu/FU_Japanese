@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "極寒暗黒物質を発射するラウンド。\n^cyan;防御ドローンを産み出す^reset;"
+      "value": "極低温の暗黒物質を込めた弾を発射する。\n^cyan;防御ドローンを生成^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "Tk-12 赤社"
+      "value": "Tk-12アカシャ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fires super-cold dark matter infused rounds.\r\n^cyan;Spawns defensive drones^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "極低温の暗黒物質を込めた弾を発射する。\n^cyan;防御ドローンを生成^reset;"
     }
   ]
 ]

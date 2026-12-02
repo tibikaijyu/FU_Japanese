@@ -56,7 +56,7 @@ function cLInit()
 
 	local desc="^blue;入力：^white;アイテムネットワーク^reset;\n^red;出力：^white;アイテムネットワーク^reset;"
 	if self.outPartialFillNode then
-		desc=desc.."\n^red;下側の出力：^white;アイテムネットワーク^reset;\n^red;上側の出力：^white;アイテム入出力の充填状態^reset;"
+		desc=desc.."\n^red;下側の出力：^white;アイテムネットワーク^reset;\n^red;上側の出力：^white;入力／出力スロットのアイテム有無^reset;"
 	end
 	object.setConfigParameter('description',desc)
 end

@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/strings/research/default/1",
-      "value": ". グリッド上のアイコンをクリックして研究を選択します。\nマウスの左ボタンでドラッグすると、表示範囲を移動できます。\n画面左上のボタンでツリーの中央へ移動できます。研究一覧を開くボタンからは、別の研究へ視点を移せます。"
+      "value": ". グリッド上のアイコンをクリックして研究を選択します。\nマウスの左ボタンでドラッグすると、表示範囲を移動できます。\n画面左上の左のボタンで、ツリーの中央へ移動します。また、左のボタンで研究一覧を開き、そこから別の研究へズームできます。"
     }
   ],
   [
@@ -260,7 +260,7 @@
     {
       "op": "replace",
       "path": "/strings/research/isotopes6/1",
-      "value": "^orange;ティア 7^reset;\n\n同位体の力を最大限に活用する方法を学び、その過程でこの分野の知識を数世代分も進歩させた。これまでにない性質を持つ、まったく新しい同位体を作れるようになる。"
+      "value": "^orange;ティア 7^reset;\n\n同位体の力を最大限に活用する方法を学び、その過程でこの分野の知識を1、2世代分も進歩させた。これまでにない性質を持つ、まったく新しい同位体を作れるようになる。"
     }
   ],
   [
@@ -296,7 +296,7 @@
     {
       "op": "replace",
       "path": "/strings/research/metals_aegisalt/0",
-      "value": "イージソルト"
+      "value": "イージサルト"
     }
   ],
   [
@@ -308,7 +308,7 @@
     {
       "op": "replace",
       "path": "/strings/research/metals_aegisalt/1",
-      "value": "^orange;ティア 5^reset;\n\n^cyan;イージソルト^reset;の加工方法を学ぶ。 \n\n^reset;イージソルト^reset;は、^green;ティア 5^reset;の惑星で見つかる。"
+      "value": "^orange;ティア5^reset;\n\n^cyan;イージサルト^reset;の加工方法を学ぶ。\n\n^reset;イージサルト^reset;は、^green;ティア5^reset;のどの惑星でも見つかる。"
     }
   ],
   [
@@ -404,7 +404,7 @@
     {
       "op": "replace",
       "path": "/strings/research/metals_alloy4/1",
-      "value": "^orange;ティア 5.5^reset;\n\nヴァイオリウム、フェロジウム、イージソルトを混ぜ合わせ、さまざまな加工に役立つ超強靭な合金を作れるようになる。"
+      "value": "^orange;ティア5.5^reset;\n\nヴィオリウム、フェロジウム、イージサルトを混ぜ合わせると、さまざまな加工に役立つ、非常に強靭な合金を作れる。"
     }
   ],
   [
@@ -644,7 +644,7 @@
     {
       "op": "replace",
       "path": "/strings/research/metals_ferozium/1",
-      "value": "^orange;ティア 5^reset;\n\n^cyan;フェロジウム^reset;の加工方法を学ぶ。 \n\n^reset;フェロジウム^reset;は、^green;ティア 5^reset;の惑星で見つかる。"
+      "value": "^orange;ティア5^reset;\n\n^cyan;フェロジウム^reset;の加工方法を学ぶ。\n\n^reset;フェロジウム^reset;は、^green;ティア5^reset;のどの惑星でも見つかる。"
     }
   ],
   [
@@ -740,7 +740,7 @@
     {
       "op": "replace",
       "path": "/strings/research/metals_irradium/1",
-      "value": "^orange;ティア 4.5^reset;\n\n^cyan;イラディウム^reset;の加工方法を学ぶ。 \n\n主に^green;放射能汚染^reset;バイオームで見つかる。安全に加工できる鉱石の中では、群を抜いて放射性が強い。地質学的にも珍しく、放射能を生み出すと同時に打ち消す性質を持つ。"
+      "value": "^orange;ティア 4.5^reset;\n\n^cyan;イラジウム^reset;の加工方法を学ぶ。\n\n主に^green;放射線にさらされた^reset;バイオームで見つかる。安全に加工できる鉱石の中では、群を抜いて放射性が強い。地質学的にも珍しく、放射能を生み出すと同時に打ち消す性質を持つ。"
     }
   ],
   [
@@ -884,7 +884,7 @@
     {
       "op": "replace",
       "path": "/strings/research/metals_penumbrite/1",
-      "value": "^orange;ティア 3.5^reset;\n\n^cyan;ペナンブライト^reset;の加工方法を学ぶ。 \n\n^green;半影^reset;バイオームで見つかる。光を浴びて輝き、暗闇に戻しても数秒間きらめき続ける。鈍い青色の光を放つため、暗い場所でも見つけやすい。"
+      "value": "^orange;ティア 3.5^reset;\n\n^cyan;ペナンブライト^reset;の加工方法を学ぶ。 \n\n^green;ペヌムブラ^reset;バイオームで見つかる。光を浴びて輝き、暗闇に戻しても数秒間きらめき続ける。鈍い青色の光を放つため、暗い場所でも見つけやすい。"
     }
   ],
   [
@@ -908,7 +908,7 @@
     {
       "op": "replace",
       "path": "/strings/research/metals_plasmiccrystal/1",
-      "value": "^orange;ティア 4^reset;\n\n^cyan;プラズミック結晶^reset;の加工方法を学ぶ。 \n\nこの希少な結晶は、^green;ブラッドストーンの海^reset;や^green;アトロプス^reset;のバイオームでのみ見つかる。"
+      "value": "^orange;ティア4^reset;\n\n^cyan;プラズミック結晶^reset;の加工方法を学ぶ。\n\nこの希少な結晶は、^green;血石の海^reset;と^green;アトロプス^reset;のバイオームでしか見つからない。"
     }
   ],
   [
@@ -1052,7 +1052,7 @@
     {
       "op": "replace",
       "path": "/strings/research/metals_solarium/1",
-      "value": "^orange;ティア 6^reset;\n\n^cyan;ソラリウム^reset;の加工方法を学ぶ。 \n\n^reset;ソラリウム^reset;は、^green;ティア 6^reset;の惑星で見つかる。"
+      "value": "^orange;ティア 6^reset;\n\n^cyan;ソラリウム^reset;の加工方法を学ぶ。\n\n^reset;ソラリウム^reset;は、^green;ティア 6^reset;のどの惑星でも見つかる。"
     }
   ],
   [
@@ -1196,7 +1196,7 @@
     {
       "op": "replace",
       "path": "/strings/research/metals_tier5/1",
-      "value": "^orange;元素の金属 - ティア 5^reset;\n\nイージソルト、フェロジウム、ヴァイオリウムは、比較的価値が高く、需要のある資源だ。非常に便利な装備へ鍛造できる。"
+      "value": "^orange;元素金属 - ティア5^reset;\n\nイージサルト、フェロジウム、ヴィオリウムは、比較的価値が高く、需要のある資源だ。非常に役立つ装備へ鍛造できる。"
     }
   ],
   [
@@ -1352,7 +1352,7 @@
     {
       "op": "replace",
       "path": "/strings/research/metals_violium/0",
-      "value": "ヴァイオリウム"
+      "value": "ヴィオリウム"
     }
   ],
   [
@@ -1364,7 +1364,7 @@
     {
       "op": "replace",
       "path": "/strings/research/metals_violium/1",
-      "value": "^orange;ティア 5^reset;\n\n^cyan;ヴァイオリウム^reset;の加工方法を学ぶ。 \n\n^reset;ヴァイオリウム^reset;は、^green;ティア 5^reset;の惑星で見つかる。"
+      "value": "^orange;ティア5^reset;\n\n^cyan;ヴィオリウム^reset;の加工方法を学ぶ。\n\n^reset;ヴィオリウム^reset;は、^green;ティア5^reset;のどの惑星でも見つかる。"
     }
   ],
   [
@@ -1436,7 +1436,7 @@
     {
       "op": "replace",
       "path": "/strings/research/survival_1/1",
-      "value": "^orange;ティア 1^reset;\n\nプロテクター養成学校での四年間の訓練により、墜落事故に遭っても長期間生き延びるための、基本的なサバイバル技術を身に付けている。"
+      "value": "^orange;ティア 1^reset;\n\n護民官政府アカデミーでの四年間の訓練により、墜落事故に遭っても長期間生き延びるための、基本的なサバイバル技術を身に付けている。"
     }
   ],
   [

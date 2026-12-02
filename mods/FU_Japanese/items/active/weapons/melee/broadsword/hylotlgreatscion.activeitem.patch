@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ヒュロトスの伝統兵器。\n^cyan; 大きな力。 寒いエッジ^reset;。\n^green;遅いAlt^reset;"
+      "value": "ハイロトル伝統の戦闘用武器。\n^cyan;強烈な打撃力。冷気を帯びた刃^reset;。\n^green;減速効果のある副攻撃^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "偉大なるシオン"
+      "value": "グレート・サイオン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A traditional Hylotl weapon of war.\r\n^cyan;Huge striking power. Cold edged^reset;.\r\n^green;Slowing Alt^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ハイロトル伝統の戦闘用武器。\n^cyan;強烈な打撃力。冷気を帯びた刃^reset;。\n^green;減速効果のある副攻撃^reset;"
     }
   ]
 ]

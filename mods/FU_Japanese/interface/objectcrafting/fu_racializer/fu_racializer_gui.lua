@@ -222,7 +222,7 @@ function raceList_SelectedChanged()
             self.selectedText = itemData.title
             if (itemOld and itemPGI and self.selectedText) or ((itemOld and not itemPGI) and self.selectedText) then
                 --update the preview output image with the value of the associated race.
-                widget.setText(string.format("%s",  "preview_lbl2"), "出力（"..(raceTable[self.selectedText].name or self.selectedText)..")" )
+                widget.setText(string.format("%s",  "preview_lbl2"), "出力 ("..(raceTable[self.selectedText].name or self.selectedText)..")" )
                 local oldName = itemOldCfg.objectName
                 local oldRace = itemOldRace
                 local base = oldName:gsub(oldRace, ""):gsub("deco", ""):gsub("crew", "")		--Figure out a better way to handle "deco" and "crew" objects

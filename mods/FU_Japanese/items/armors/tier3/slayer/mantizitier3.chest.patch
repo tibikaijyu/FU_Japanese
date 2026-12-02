@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^cyan;反射ダメージ^reset;\n^orange;セットボーナス^reset;：\n拳／斧：ダメージ×^green;1.25^reset;"
+      "value": "^cyan;反射ダメージ^reset;\n^orange;セットボーナス^reset;:\n拳／斧：ダメージ×^green;1.25^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "スレイヤーガントレット"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Thorns^reset;\r\n^orange;Set Bonuses^reset;:\r\nFist/Axe: Damage x^green;1.25^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;反射ダメージ^reset;\n^orange;セットボーナス^reset;:\n拳／斧：ダメージ×^green;1.25^reset;"
     }
   ]
 ]

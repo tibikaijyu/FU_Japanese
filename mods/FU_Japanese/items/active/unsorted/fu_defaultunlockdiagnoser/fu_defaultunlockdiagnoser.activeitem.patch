@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "既定のロック解除がないかどうかを確認します。 問題をログに出力するアイテムを印刷します。"
+      "value": "初期解放項目に欠けているものがないか、調べるために使う。問題の原因になり得るアイテムを、ログへ出力する。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/strings/missingUnlocksPresent",
-      "value": "問題の可能性のあるデフォルトロック解除リストのログを確認してください。"
+      "value": "問題の原因と考えられる初期解放項目の一覧は、ログを確認してください。"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/strings/numMissingUnlocks",
-      "value": "<numMissing> デフォルトのロック解除がありません。"
+      "value": "初期解放項目が<numMissing>件、欠けています。"
     }
   ]
 ]

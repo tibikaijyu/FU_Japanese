@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/completionText",
-      "value": "約束どおり、あなたの報酬。 これ ^green;cash ^reset; がお役に立ちますように!"
+      "value": "約束どおり、報酬だ。この^green;お金^reset;が役に立つといいね！"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/turnInDescription",
-      "value": "持ち込み ^orange;粉体シフター^reset; 科学者に ^orange;科学前哨基地^reset;"
+      "value": "^orange;パウダーシフター^reset;を、^orange;科学前哨基地^reset;の科学者へ持っていく。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/text",
-      "value": "^orange; 粉末 Sifters ^reset; は聞いたことがありますが、まだ実戦では見たことがありません。 ^orange;Power ステーション^reset; にビルドして持ってきてください。"
+      "value": "^orange;パウダーシフター^reset;は聞いたことがあるが、実際に動いているところは見たことがない。^orange;電力作業台^reset;で作って持ってきてくれれば、何か力になれるかもしれない。"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/title",
-      "value": "粉体発電"
+      "value": "粉末の力"
     }
   ]
 ]

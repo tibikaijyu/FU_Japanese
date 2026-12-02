@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\nシールドバッシュ+^green;25^reset;%シールドレジナ/シールドスタミナ^reset;+^green;20^reset;%シールドバッシュ。\nメイス: ダメージx^green;1.15^reset;\nシールド:+^green;25^reset;%ノックバック抵抗"
+      "value": "^orange;セットボーナス^reset;:\n+^green;25^reset;% シールド再生/シールドスタミナ^reset;、+^green;20^reset;% シールドバッシュ\nメイス: ダメージ x^green;1.15^reset;\n盾: ノックバック耐性+^green;25^reset;%"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ガーディアン・キャラペイ"
+      "value": "ガーディアンの甲殻鎧"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n+^green;25^reset;% Shield Regen/Shield Stamina^reset;, +^green;20^reset;% Shield Bash\r\nMace: Damage x^green;1.15^reset;\r\nShield: +^green;25^reset;% Knockback Resistance"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n+^green;25^reset;% シールド再生/シールドスタミナ^reset;、+^green;20^reset;% シールドバッシュ\nメイス: ダメージ x^green;1.15^reset;\n盾: ノックバック耐性+^green;25^reset;%"
     }
   ]
 ]

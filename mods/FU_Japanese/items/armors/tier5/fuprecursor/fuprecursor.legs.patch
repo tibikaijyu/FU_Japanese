@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;5^reset;% クリティカルチャンス\n^yellow;^reset;エネルギー/前兆:損傷x ^green;1.15^reset;\n^yellow;^reset; ^cyan;免疫^reset;酸素、圧力"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;5^reset;% クリティカル率\n^yellow;^reset;エネルギー/先駆者: ダメージ x^green;1.15^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 酸素不足, 圧力"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "先駆的生育"
+      "value": "先駆者のすね当て"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;5^reset;% Crit Chance\r\n^yellow;^reset; Energy/Precursor: Damage x^green;1.15^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Oxygen, Pressure"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;5^reset;% クリティカル率\n^yellow;^reset;エネルギー/先駆者: ダメージ x^green;1.15^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 酸素不足, 圧力"
     }
   ]
 ]

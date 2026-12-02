@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/completionText",
-      "value": "^orange;ウォッチャー^reset;は特別です。 パワードデバイスは、遠くにいる間、プラネットサイドで動作している範囲^gray;(20ブロック)^reset;に保たれます。 ^red;惑星を離れると、すべてのウォッチングウォッチングをリセットします。^reset;SAILは遅くなる前にしか追跡できません。^red; ^reset; は使い過ぎではありません。"
+      "value": "^orange;ウォッチャー^reset;は特別だ。同じ惑星上なら、離れた場所にいても範囲内^gray;（20ブロック）^reset;の電力機器を稼働させ続けられる。^red;惑星を離れると、すべてのウォッチャーがリセットされる。^reset;追跡する数が多すぎると、SAILの動作が遅くなる。^red;使いすぎないこと^reset;。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/turnInDescription",
-      "value": "持ち込み ^orange;ウォッチャー^reset; へ ^green;紫の装甲科学者^reset; 最上階で ^orange;科学前哨基地^reset;"
+      "value": "^orange;ウォッチャー^reset;を、^green;紫色の防具を着た科学者^reset;へ持っていく。場所は^orange;科学前哨基地^reset;の最上階。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/text",
-      "value": "パワードステーションは ^green; 巨大な生産性ブースター ^reset; です。 ^orange;Watcher ^reset; があれば、さらに汎用性があります! ^orange;Watcher ^reset; をあなたの ^orange;Power ステーション ^reset; に作成して、私に持って来てください。"
+      "value": "電力で動く設備は、^green;生産性を大幅に高めてくれる^reset;。^orange;ウォッチャー^reset;があれば、さらに便利に使える！ ^orange;ウォッチャー^reset;を自分の^orange;電力作業台^reset;で作り、持ってきてくれ。"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/title",
-      "value": "長距離電源"
+      "value": "離れていても稼働"
     }
   ]
 ]

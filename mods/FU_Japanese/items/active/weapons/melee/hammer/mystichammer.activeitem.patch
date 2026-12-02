@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "神秘的なハンマー\n^red;ディールズ・フィジカル・ダメージ^reset;"
+      "value": "ミスティックハンマー\n^red;物理ダメージを与える^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Mystichammer\r\n^red;Deals Physical Damage^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "ミスティックハンマー\n^red;物理ダメージを与える^reset;"
     }
   ]
 ]

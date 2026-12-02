@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/completionText",
-      "value": "^orange; プロテクトレート ^reset;, 工作員 にようこそ。 あなたの助けを借りて、私たちは勝てることを知っています。 私たちの仕組みの一つは ^green;FTL ドライブを修復します。^reset; 任務を再開できる!"
+      "value": "エージェント、^orange;護民官政府^reset;へお帰りなさい。あなたの力があれば、必ず勝てると信じています。任務を再開できるよう、整備士の一人に^green;あなたのFTLドライブを修理^reset;させておきました！"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/BYOSCompletionText",
-      "value": "^orange; プロテクトレート ^reset;, 工作員 にようこそ。 あなたの助けを借りて、私たちは勝てることを知っています。 でも、その^red;壊れたFTLドライブ^reset;を最初に修正する必要があります! ^cyan;研究技術^reset; そして ^green;STLドライブを構築する^reset; で ^orange;加工作業台^reset;."
+      "value": "エージェント、^orange;護民官政府^reset;へお帰りなさい。あなたの力があれば、必ず勝てると信じています。ただ、まずはその^red;壊れたFTLドライブ^reset;を直す必要があります！ ^cyan;工学を研究^reset;し、^green;STLドライブを作製^reset;してください。作業には^orange;加工作業台^reset;を使います。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/descriptions/collectRepairItem",
-      "value": "^orange; エネルギー源 ^reset; を ^green; 洞窟 ^reset; に検索します。"
+      "value": "^orange;エネルギー源^reset;を^green;洞窟^reset;で探す。"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/descriptions/findGate",
-      "value": "^green;歓迎ビーコン^reset;のソースを検索します。"
+      "value": "^green;歓迎ビーコン^reset;の発信元を探す。"
     }
   ],
   [

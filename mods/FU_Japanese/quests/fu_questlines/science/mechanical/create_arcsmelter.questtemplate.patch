@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/completionText",
-      "value": "素晴らしい仕事! 本当にすごい。 約束どおり、報酬: ^green; _ お金の多く ^reset; _。"
+      "value": "見事な仕事だ！ 本当に素晴らしい。約束どおり、報酬の^green;大金^reset;だ。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/turnInDescription",
-      "value": "持ち込み ^orange;アーク製錬機^reset; 科学者に ^orange;科学前哨基地^reset;"
+      "value": "^orange;アーク溶鉱炉^reset;を、^orange;科学前哨基地^reset;の科学者へ持っていく。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/text",
-      "value": "高価なが、^green;非常に強力な^reset;技術、^orange;Arc Smelter^reset;があります。 ^orange;Power ステーション ^reset;を使ってビルドできることを証明してください。"
+      "value": "高価だが^green;非常に強力な^reset;設備に、^orange;アーク溶鉱炉^reset;というものがある。製錬で得られる量を大幅に増やせるんだ。^orange;電力作業台^reset;で作れることを示してくれれば、ボーナスをあげよう。"
     }
   ],
   [

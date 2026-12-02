@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "スナップが凍ったままにしてください。\n^cyan;凍結に影響を及ぼす^reset;"
+      "value": "瞬間凍結で敵を打て。\n^cyan;凍結を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "いそげんホイップ"
+      "value": "アイソゲンのムチ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hit 'em with the snap freeze.\r\n^cyan;Inflicts Freezing^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "瞬間凍結で敵を打て。\n^cyan;凍結を付与^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "植物と機械の致命的な混合物。\n^yellow;害は毒し ^cyan;フローラン^reset;\n^#e43774;6ラウンドマイクロバースト(x6dmg)^reset;"
+      "value": "植物と機械の、致命的な組み合わせ。\n^yellow;毒を付与、^cyan;フローラン^reset;\n^#e43774;6点マイクロバースト（ダメージx6）^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ビダントカービン"
+      "value": "ヴァーダント・カービン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A deadly mix of plant and machine.\r\n^yellow;Inflicts Poisoned, ^cyan;Floran^reset;\r\n^#e43774;6-round microbursts (x6 dmg)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "植物と機械の、致命的な組み合わせ。\n^yellow;毒を付与、^cyan;フローラン^reset;\n^#e43774;6点マイクロバースト（ダメージx6）^reset;"
     }
   ]
 ]

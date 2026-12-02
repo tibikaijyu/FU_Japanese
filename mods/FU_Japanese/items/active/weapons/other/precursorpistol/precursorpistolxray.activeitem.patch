@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "固形素材で火を通せ!\n^yellow;敵と地平を暴く^reset;"
+      "value": "固体を貫通して撃てる！\n^yellow;敵と地形を明らかにする^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "先行X線銃"
+      "value": "プリカーサーX線銃"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fire through solid materials!\r\n^yellow;Reveal enemies and terrain^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "固体を貫通して撃てる！\n^yellow;敵と地形を明らかにする^reset;"
     }
   ]
 ]

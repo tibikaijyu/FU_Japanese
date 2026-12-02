@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "非常に明るいポータブルプラズマ電源装置。 かっこいいけど実用的。\n^cyan;免疫^reset; : 圧力, 酸素"
+      "value": "プラズマを動力とする、非常に明るい携帯機器。格好よく、実用的。\n^cyan;無効化^reset;：圧力、酸欠"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "プラズマライトパック"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A very bright portable plasma powered device. Cool yet practical.\r\n^cyan;Immune^reset;: Pressure, Oxygen"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "プラズマを動力とする、非常に明るい携帯機器。格好よく、実用的。\n^cyan;無効化^reset;：圧力、酸欠"
     }
   ]
 ]

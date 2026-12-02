@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "虹色のオーブランチャー"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fire destructive balls of energy.\r\n^yellow;Counts as 'Energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "エネルギーの破壊的な球を発射します。\n^yellow;セットボーナスの「エナジー」としてカウントします。^reset;"
+    }
   ]
 ]

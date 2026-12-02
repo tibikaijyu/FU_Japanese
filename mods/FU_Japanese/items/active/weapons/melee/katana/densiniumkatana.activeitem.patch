@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "血漿入りの商品。\n^cyan; 電化 ^reset; に作用します。\n^yellow;8 ヒットコンボ^reset;"
+      "value": "プラズマをまとった逸品。\n^cyan;帯電を付与^reset;\n^yellow;8ヒットコンボ^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "カタナデンシニウム"
+      "value": "デンシニウムの刀"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Plasma-laced goodness.\r\n^cyan;Inflicts Electrified^reset;\r\n^yellow;8 hit combo^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "プラズマをまとった逸品。\n^cyan;帯電を付与^reset;\n^yellow;8ヒットコンボ^reset;"
     }
   ]
 ]

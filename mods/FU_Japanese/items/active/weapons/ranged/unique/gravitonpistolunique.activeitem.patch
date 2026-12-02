@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "有名な改造グラビトンピストルの思考は永遠に失われました。\n^yellow;凍結の原因^reset;\n^green;強力なノックバック^reset;"
+      "value": "永遠に失われたと思われていた、有名な改造グラビトンピストル。\n^yellow;凍結を付与^reset;\n^green;強力なノックバック^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^#ffdb31;スーザン^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A famous modified Graviton pistol thought lost forever.\r\n^yellow;Causes Freeze^reset;\r\n^green;Powerful knockback^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "永遠に失われたと思われていた、有名な改造グラビトンピストル。\n^yellow;凍結を付与^reset;\n^green;強力なノックバック^reset;"
     }
   ]
 ]

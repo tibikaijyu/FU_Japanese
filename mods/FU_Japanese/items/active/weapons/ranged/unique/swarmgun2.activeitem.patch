@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Thrice as many bugs. 敵はただそれを愛します!\n^cyan; 刺し傷、バイオオイズ、弱体化を引き起こす ^reset;"
+      "value": "虫の数は3倍。敵もきっと大喜びだ！\n^cyan;虫刺され、バイオウーズ、弱体化を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "Mutaswarmエジェクタ"
+      "value": "ミュータスウォーム・エジェクター"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Thrice as many bugs. The enemy will just love it!\r\n^cyan;Causes stings, bio-ooze and weakening^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "虫の数は3倍。敵もきっと大喜びだ！\n^cyan;虫刺され、バイオウーズ、弱体化を付与^reset;"
     }
   ]
 ]

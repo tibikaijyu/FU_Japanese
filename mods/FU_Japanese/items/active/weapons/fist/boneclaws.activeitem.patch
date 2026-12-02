@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "骨爪"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Kinda strange choice of weapon... but hey, it's sharp.\r\n^cyan;Floran^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "変な武器の選び方を... でも鋭利だ\n^cyan;フローラン^reset;"
+    }
   ]
 ]

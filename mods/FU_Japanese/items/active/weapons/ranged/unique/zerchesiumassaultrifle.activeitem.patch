@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "敵を氷の上に置きなさい。\n^cyan;グレネードランチャー^reset;"
+      "value": "敵を氷漬けにしてやれ。\n^cyan;グレネードランチャー^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ザルチウムアサルトライフル"
+      "value": "ゼルケシウムのアサルトライフル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Put your enemies on ice.\r\n^cyan;Grenade Launcher^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "敵を氷漬けにしてやれ。\n^cyan;グレネードランチャー^reset;"
     }
   ]
 ]

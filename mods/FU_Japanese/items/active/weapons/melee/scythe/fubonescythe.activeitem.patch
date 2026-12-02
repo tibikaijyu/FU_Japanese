@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ギザギザで残酷なエッジ。 フレンドリーではないが、悪い。\n^cyan;フローラン^reset;"
+      "value": "残忍なギザギザの刃。愛想はないが、最高にイカしている。\n^cyan;フローラン^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ボーン・サイス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A jagged and cruel edge. Not friendly, but bad-assed.\r\n^cyan;Floran^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "残忍なギザギザの刃。愛想はないが、最高にイカしている。\n^cyan;フローラン^reset;"
     }
   ]
 ]

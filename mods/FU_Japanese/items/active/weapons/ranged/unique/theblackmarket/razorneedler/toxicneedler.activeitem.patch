@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "あなたの敵に入るためにちょうど痛む恐ろしい毒有毒なバーブ。\n^yellow; 毒を与える ^reset;"
+      "value": "敵に突き刺さるのを待ちわびる、猛毒のとげ。\n^yellow;毒を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^#5aff00; 毒性針 ^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Horribly poisonous barbs just aching to enter your foes.\r\n^yellow;Inflicts Poisoned^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "敵に突き刺さるのを待ちわびる、猛毒のとげ。\n^yellow;毒を付与^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^cyan;ヘッドランプ3^reset;\n^orange;ボーナス設定^reset;:\n^yellow;^reset; ^cyan;重力正規化^reset;\n^yellow;^reset; 採掘レーザー:戦闘被害x^green;3.4^reset;\n^yellow;^reset; ^cyan;免疫^reset;:燃焼、原毒、圧力、酸素、ガス、氷のスリップ、重力雨。"
+      "value": "^cyan;ヘッドランプ3^reset;\n^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;重力正規化^reset;\n^yellow;^reset; 採掘レーザー: 戦闘ダメージ x^green;3.4^reset;\n^yellow;^reset; ^cyan;無効化^reset;:炎上、プロト毒、圧力、酸欠、ガス、氷上の滑り、重力雨"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ワープ鉱山ヘルム"
+      "value": "ワープ採掘者の兜"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Headlamp 3^reset;\r\n^orange;Set Bonuses^reset;:\r\n^yellow;^reset; ^cyan;Gravity Normalization^reset;\r\n^yellow;^reset; Mining Laser: Combat Damage x^green;3.4^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Burning, Proto-Poison, Pressure, Oxygen, Gas, Ice Slip, Grav-Rain"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;ヘッドランプ3^reset;\n^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;重力正規化^reset;\n^yellow;^reset; 採掘レーザー: 戦闘ダメージ x^green;3.4^reset;\n^yellow;^reset; ^cyan;無効化^reset;:炎上、プロト毒、圧力、酸欠、ガス、氷上の滑り、重力雨"
     }
   ]
 ]

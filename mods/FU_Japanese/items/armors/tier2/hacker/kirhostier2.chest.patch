@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;25^reset;% エネルギー再生\n^yellow;^reset;ストライカー:+^green;1^reset;%クリティカル率\n^yellow;^reset; ^cyan;免疫^reset;ガス"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;25^reset;% エネルギー回復\n^yellow;^reset;ストライカー:+^green;1^reset;%クリティカル率\n^yellow;^reset; ^cyan;免疫^reset;ガス"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ハッカーオーバーコート"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;25^reset;% Energy Regen\r\n^yellow;^reset; Striker: +^green;1^reset;% Crit Chance\r\n^yellow;^reset; ^cyan;Immune^reset;: Gas"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;25^reset;% エネルギー回復\n^yellow;^reset;ストライカー:+^green;1^reset;%クリティカル率\n^yellow;^reset; ^cyan;免疫^reset;ガス"
     }
   ]
 ]

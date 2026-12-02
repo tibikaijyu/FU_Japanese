@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "積み上げられたトライアングリウムピラミッドを剣の刃に形作る。 思ったよりも効果的です。\n^cyan;放射能爆発シャード^reset;"
+      "value": "トライアングリウムのピラミッドを積み重ね、剣の刃にしたもの。思うよりも効果的。\n^cyan;放射性の爆発する破片を発射^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "三角剣"
+      "value": "トライアングリウムのブロードソード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Stacked Trianglium Pyramids shaped into a sword blade. More effective than you think.\r\n^cyan;Shoots radioactive exploding shards^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "トライアングリウムのピラミッドを積み重ね、剣の刃にしたもの。思うよりも効果的。\n^cyan;放射性の爆発する破片を発射^reset;"
     }
   ]
 ]

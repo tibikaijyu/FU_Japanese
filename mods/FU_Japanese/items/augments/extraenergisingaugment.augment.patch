@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "エネルギーx^green;1.25^reset;\nエネルギーブロック時間x^green;0.85^reset;\n^yellow; 大きなエネルギー再生ブースト^reset;"
+      "value": "エネルギー x^green;1.25^reset;\nエネルギー回復停止時間 x^green;0.85^reset;\n^yellow;エネルギー再生を大幅に強化^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "エネルギー拡張"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Energy x^green;1.25^reset;\r\nEnergy Block Time x^green;0.85^reset;\r\n^yellow;Large energy regen boost^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "エネルギー x^green;1.25^reset;\nエネルギー回復停止時間 x^green;0.85^reset;\n^yellow;エネルギー再生を大幅に強化^reset;"
     }
   ]
 ]

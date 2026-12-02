@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "上品で致命的な武器。\n^green; 毒を与える ^reset;"
+      "value": "上品で致命的な武器。\n^green;毒を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "金海"
+      "value": "ゴールド・シー・サイオン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A classy and deadly-looking weapon.\r\n^green;Inflicts Poisoned^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "上品で致命的な武器。\n^green;毒を付与^reset;"
     }
   ]
 ]

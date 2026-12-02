@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "これは... 切り刻まれたモンスター・ハンドか? すごい!\n^cyan;出血の原因^reset;"
+      "value": "これは……切り落としたモンスターの手か？ 最高！\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ムタクロー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Are these... severed monster hands? AWESOME!\r\n^cyan;Inflicts Bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "これは……切り落としたモンスターの手か？ 最高！\n^cyan;出血を付与^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/crew/role/field",
-      "value": "医学コンバット"
+      "value": "戦闘医療"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/crew/role/name",
-      "value": "医学教育"
+      "value": "訓練を受けた衛生兵"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/combatBenefit/default/default/0",
-      "value": "あなたは癒しを使えるように見えます!"
+      "value": "回復が必要そうだね！"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/combatBenefit/default/default/2",
-      "value": "私は戦闘医です - 助けましょう!"
+      "value": "私は戦闘衛生兵だ。手を貸すよ！"
     }
   ],
   [
@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/combatBenefit/default/default/3",
-      "value": "私の助けを借りてもらえそうです!"
+      "value": "私の助けが必要そうだね！"
     }
   ],
   [
@@ -92,7 +92,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/combatBenefit/floran/default/0",
-      "value": "フローランは助ける事を大事にしている!"
+      "value": "フローラン、役に立つ物、持ってる！"
     }
   ],
   [
@@ -116,7 +116,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/combatBenefit/floran/default/2",
-      "value": "フローランは助ける事を嫌う!"
+      "value": "フローラン、役に立つ物、持ってる！"
     }
   ],
   [
@@ -128,7 +128,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/combatBenefit/glitch/default/0",
-      "value": "早く! お手伝いします!"
+      "value": "意欲。お手伝いできますよ！"
     }
   ],
   [
@@ -140,7 +140,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/combatBenefit/glitch/default/1",
-      "value": "興奮した。 おそらく、癒しでできるでしょうか?"
+      "value": "興奮。回復しておいたほうがよさそうですね？"
     }
   ],
   [
@@ -200,7 +200,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/fieldBenefit/default/default/2",
-      "value": "癒しを気にしないみたいね。 ここだ!"
+      "value": "回復してもらってもよさそうね。ほら！"
     }
   ],
   [
@@ -236,7 +236,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/fieldBenefit/floran/default/1",
-      "value": "フロランは医学者だ! フローランを信頼しよう!"
+      "value": "フローラン、衛生兵！ フローラン信じろ！"
     }
   ],
   [
@@ -260,7 +260,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/fieldBenefit/glitch/default/0",
-      "value": "心配。 あなたは癒しでできるように見えます!"
+      "value": "心配。回復が必要そうですね！"
     }
   ],
   [
@@ -272,7 +272,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/fieldBenefit/glitch/default/1",
-      "value": "気遣い。 おそらく、癒しでできるでしょうか?"
+      "value": "気遣い。回復しておいたほうがよさそうですね？"
     }
   ],
   [
@@ -284,7 +284,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/fieldBenefit/glitch/default/2",
-      "value": "役に立つ。 あなたはもっと良い体型を保てるようですね。 助けてあげよう!"
+      "value": "助力。具合がよくなさそうですね。お手伝いします！"
     }
   ],
   [

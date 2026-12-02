@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "敵にそれほど短く感じない。\n^cyan;ハンティング武器^reset;"
+      "value": "敵にとっては、それほど短く感じられない。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "デュラ鋼製ショートスピア"
+      "value": "デュラスチールの短槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Doesn't feel so short to enemies.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "敵にとっては、それほど短く感じられない。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

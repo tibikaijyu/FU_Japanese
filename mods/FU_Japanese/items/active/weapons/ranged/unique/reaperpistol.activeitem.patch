@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "あなたの敵を少し速く死ぬのを助けるための凍った暗い物質。\n^yellow; 非常に速く正確なラウンド^reset;"
+      "value": "敵が少しでも早く死ねるよう、凍てつく暗黒物質を。\n^yellow;極めて速く、正確な弾^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Tk-4ユークリッド"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Frosty dark matter to help your foes die a bit faster.\r\n^yellow;Extremely fast, accurate rounds^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "敵が少しでも早く死ねるよう、凍てつく暗黒物質を。\n^yellow;極めて速く、正確な弾^reset;"
     }
   ]
 ]

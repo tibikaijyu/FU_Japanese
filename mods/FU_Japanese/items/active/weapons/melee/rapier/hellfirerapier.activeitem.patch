@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "憎しみと火で明るく燃える。\n^cyan;火傷の原因^reset;"
+      "value": "憎しみと炎で明るく燃える。\n^cyan;炎上を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ヘルファイアラピエ"
+      "value": "ヘルファイアレイピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Brightly burns with hatred and fire.\r\n^cyan;Causes Burning^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "憎しみと炎で明るく燃える。\n^cyan;炎上を付与^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; ^cyan;低重力^reset;\n^yellow;^reset; ^cyan;免疫^reset;毒、膿、バイオオオゼ"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;低重力^reset;\n^yellow;^reset; ^cyan;無効化^reset;毒、膿、バイオウーズ"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "レッチェルの胸当て"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; ^cyan;Low Gravity^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Poisoned, Pus, Bio-Ooze"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;低重力^reset;\n^yellow;^reset; ^cyan;無効化^reset;毒、膿、バイオウーズ"
     }
   ]
 ]

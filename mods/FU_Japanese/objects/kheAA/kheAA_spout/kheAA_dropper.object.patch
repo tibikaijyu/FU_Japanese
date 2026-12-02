@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "アイテムドロッパー"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Drops Items into the world.\r\n^blue;Input^white;1^blue;: ^white;On/Off Switch^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "アイテムを世界に落とします。\n^blue;入力^white;1^blue;: ^white;スイッチのオン/オフ^reset;"
+    }
   ]
 ]

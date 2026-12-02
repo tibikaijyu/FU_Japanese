@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "倒れた伝説の刃。\n^cyan;カリジンガスの影響^reset;"
+      "value": "倒れし伝説の刃。\n^cyan;暗黒ガスを付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "クリノコフ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Blade of a fallen legend.\r\n^cyan;Inflicts Caliginous Gas^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "倒れし伝説の刃。\n^cyan;暗黒ガスを付与^reset;"
     }
   ]
 ]

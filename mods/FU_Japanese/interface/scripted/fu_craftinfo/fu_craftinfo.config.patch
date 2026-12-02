@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/gui/recipeList/children/empty/value",
-      "value": "^cyan; 材料を選択する ^reset; すると ^cyan; が入力か出力かを選択します。^reset;\n\n利用可能な変換は、ここにリストされます。"
+      "value": "^cyan;素材を選択^reset;し、^cyan;入力か出力かを指定してください。^reset;\n\n利用できる変換をここに表示します。"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/gui/recipeList/children/nostations/value",
-      "value": "^orange; 近くに適切なラボステーションはありません。^reset;\n\n一つ以上の範囲を配置するか、この表示パネルを移動します。"
+      "value": "^orange;近くに対応する研究設備がありません。^reset;\n\n範囲内に一つ以上設置するか、この表示パネルを移動してください。"
     }
   ],
   [
@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/gui/recipeList/children/recipes/schema/listTemplate/text/value",
-      "value": "おっと。 このクラフトステーションでこのアイテムのバギーレシピ。"
+      "value": "おっと。この製作設備には、このアイテムの不具合のあるレシピがあるようです……"
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/gui/windowtitle/subtitle",
-      "value": "  手が利かない人や迷子になった人好奇心に満ち溢れた人"
+      "value": "  製作が苦手な人、道に迷った人、そして……好奇心旺盛な人へ"
     }
   ],
   [

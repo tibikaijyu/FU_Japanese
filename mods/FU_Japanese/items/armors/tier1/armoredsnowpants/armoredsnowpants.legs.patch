@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "雪はこれらの子犬を遅くしません。\n+^green;15^reset;% 氷抵抗\n^cyan;免疫:雪、氷、雪^reset;"
+      "value": "雪ごときで、こいつの足は鈍らない。\n氷耐性+^green;15^reset;%\n^cyan;無効化：雪、氷、シャーベット状の雪^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "雪ズボンの補強"
+      "value": "補強スノーパンツ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Snow won't slow these puppies down.\r\n+^green;15^reset;% Ice Resist\r\n^cyan;Immune: Snow, Ice and Slush^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "雪ごときで、こいつの足は鈍らない。\n氷耐性+^green;15^reset;%\n^cyan;無効化：雪、氷、シャーベット状の雪^reset;"
     }
   ]
 ]

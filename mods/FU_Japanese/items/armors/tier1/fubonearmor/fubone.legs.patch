@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; 健康 x ^green;1.05^reset; 、秋の被害 x ^green;0.85^reset;^reset; 。\n^yellow;^reset; ロングソードまたは軸:損傷x ^green;1.15^reset;\n^yellow;^reset; ^cyan;林水^reset;健康 x^green;1.05^reset;被害x^green;1.05^reset;, +^green;5^reset;% フィス。 レジスト ^reset;"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 体力 x^green;1.05^reset;、落下ダメージ x^green;0.85^reset;^reset;\n^yellow;^reset; 長剣または斧: ダメージ x^green;1.15^reset;\n^yellow;^reset; ^cyan;緑豊か/森林^reset;: 体力 x^green;1.05^reset;、ダメージ x^green;1.05^reset;、物理耐性+^green;5^reset;%^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "骨脚"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Health x^green;1.05^reset;, Fall Damage x^green;0.85^reset;^reset;\r\n^yellow;^reset; Longsword or Axe: Damage x^green;1.15^reset;\r\n^yellow;^reset; ^cyan;Lush/Forest^reset;: Health x^green;1.05^reset;, Damage x^green;1.05^reset;, +^green;5^reset;% Phys. Resist^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 体力 x^green;1.05^reset;、落下ダメージ x^green;0.85^reset;^reset;\n^yellow;^reset; 長剣または斧: ダメージ x^green;1.15^reset;\n^yellow;^reset; ^cyan;緑豊か/森林^reset;: 体力 x^green;1.05^reset;、ダメージ x^green;1.05^reset;、物理耐性+^green;5^reset;%^reset;"
     }
   ]
 ]

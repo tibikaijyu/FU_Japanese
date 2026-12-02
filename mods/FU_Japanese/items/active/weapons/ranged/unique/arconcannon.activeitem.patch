@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "前腕に取り付けられます。 プラズマが爆発する。\n^yellow;「プラズマ」に数えられるボーナス数^reset;"
+      "value": "前腕に装着する。プラズマを連続発射する。\n^yellow;セットボーナスでは「プラズマ」として扱われる^reset;"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "前腕に取り付けられます。 プラズマが爆発する。\n^yellow;「プラズマ」に数えられるボーナス数^reset;"
+      "value": "前腕に装着する。プラズマを連続発射する。\n^yellow;セットボーナスでは「プラズマ」として扱われる^reset;"
     }
   ],
   [
@@ -45,6 +45,30 @@
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
       "value": "アーコン・ブラスター MkII"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Attaches to the forearm. Fires plasma bursts.\r\n^yellow;Counts as 'plasma' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "前腕に装着する。プラズマを連続発射する。\n^yellow;セットボーナスでは「プラズマ」として扱われる^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "Attaches to the forearm. Fires plasma bursts.\r\n^yellow;Counts as 'plasma' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "前腕に装着する。プラズマを連続発射する。\n^yellow;セットボーナスでは「プラズマ」として扱われる^reset;"
     }
   ]
 ]

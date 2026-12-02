@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^cyan;すべての技術で効率を向上。^reset;\nエネルギーx^green;1.15^reset;\n^orange;機動力II^reset;"
+      "value": "^cyan;すべてのテックの効率が向上^reset;\nエネルギーx^green;1.15^reset;\n^orange;モビリティII^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ジェネシスコイル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Improved efficiency with all techs^reset;\r\nEnergy x^green;1.15^reset;\r\n^orange;Mobility II^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;すべてのテックの効率が向上^reset;\nエネルギーx^green;1.15^reset;\n^orange;モビリティII^reset;"
     }
   ]
 ]

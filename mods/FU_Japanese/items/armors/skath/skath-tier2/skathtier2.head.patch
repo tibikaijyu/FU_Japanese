@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; 攻撃ライフル/短剣:損傷x ^green;1.13^reset;"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; アサルトライフル/片手剣: ダメージ x^green;1.13^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ボグウォーカーヘルム"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Assault Rifle/Shortsword: Damage x^green;1.13^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; アサルトライフル/片手剣: ダメージ x^green;1.13^reset;"
     }
   ]
 ]

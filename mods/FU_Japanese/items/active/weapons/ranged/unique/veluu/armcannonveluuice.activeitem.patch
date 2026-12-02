@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "前腕に取り付けられます。 氷の爆風を発射する。\n^cyan;フリーズ - 敵を燃やす^reset;"
+      "value": "前腕に装着する。氷の弾を発射。\n^cyan;敵にフロストバーンを付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ベラルーシの巨人"
+      "value": "ヴェルーイシュ・ギガント"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Attaches to the forearm. Fires ice blasts.\r\n^cyan;Freeze-burns enemies^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "前腕に装着する。氷の弾を発射。\n^cyan;敵にフロストバーンを付与^reset;"
     }
   ]
 ]

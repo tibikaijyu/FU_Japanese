@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "すごく楽しい。\n^cyan; 本当に暑い。^reset;"
+      "value": "焼け付くほど楽しい。\n^cyan;本当に熱い。^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "シンダー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Scorchingly fun.\r\n^cyan;Really hot.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "焼け付くほど楽しい。\n^cyan;本当に熱い。^reset;"
     }
   ]
 ]

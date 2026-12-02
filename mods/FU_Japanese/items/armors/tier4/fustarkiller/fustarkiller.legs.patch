@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset;日光:パワー/ディフェンス/エネルギー/ヘルスx^green;1.25^reset;\n^yellow;^reset; ^cyan;免疫^reset;圧力、泥、スライムスティック、アイススリップ、スノースロー、酸素。"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 日光下: 攻撃力/防御力/エネルギー/体力 x^green;1.25^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 圧力、泥、スライムの粘着、氷上の滑り、雪による減速、酸欠"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "スター・キラー・ローブス"
+      "value": "スターキラーのローブ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Sunlight: Power/Defense/Energy/Health x^green;1.25^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Pressure, Mud, Slime Stick, Ice Slip, Snow Slow, Oxygen"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 日光下: 攻撃力/防御力/エネルギー/体力 x^green;1.25^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 圧力、泥、スライムの粘着、氷上の滑り、雪による減速、酸欠"
     }
   ]
 ]

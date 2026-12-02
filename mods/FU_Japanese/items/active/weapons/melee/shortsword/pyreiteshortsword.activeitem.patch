@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "火と運命を捨てる\n^cyan;ナパーム^reset;"
+      "value": "炎と破滅を叩きつけろ\n^cyan;ナパームを付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ピライト短刀"
+      "value": "パイライトの短剣"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Lash out with fire and doom\r\n^cyan;Inflicts Napalm^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "炎と破滅を叩きつけろ\n^cyan;ナパームを付与^reset;"
     }
   ]
 ]

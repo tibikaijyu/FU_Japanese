@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "家に帰らせてください\nゲーム機が恋しくて\nさらに他の兵士たちは\nセンパーフィ。"
+      "value": "家へ帰らせてくれ\n疲れたし、ゲーム機が恋しい\nそれに、他の兵士が本当にうるさい\nセンパー・ファイ。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "USCM 人事ログ #99999"
+      "value": "USCM隊員日誌 #99999"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/title",
-      "value": "USCM 人事ログ #99999"
+      "value": "USCM隊員日誌 #99999"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "Please let me go home\r\nI'm tired and I miss my games consoles\r\nPlus the other soldiers are really annoying\r\nSemper fi."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "家へ帰らせてくれ\n疲れたし、ゲーム機が恋しい\nそれに、他の兵士が本当にうるさい\nセンパー・ファイ。"
     }
   ]
 ]

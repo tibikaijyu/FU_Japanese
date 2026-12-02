@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "海の生物を殺すのに最適です。 まあ、どんな人生でも、本当に。\n^cyan;ハンティング武器^reset;"
+      "value": "海の生き物を殺すのに最適。いや、実際はどんな生き物にも。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "マリナーのスピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Perfect for murdering sea life. Well, any life, really.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "海の生き物を殺すのに最適。いや、実際はどんな生き物にも。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

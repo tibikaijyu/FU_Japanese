@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ブロックを自動的にマイニングします。 ^yellow;パフォーマンスに影響を与えます。^reset;\n^blue;IN ^white;1^blue;: ^white;ON/OFFスイッチ\n^blue;IN ^white;2^blue;:^white;Mineの背景\n^red;OUT: ^white;ネットワークに^reset;。\n幅: ^green;24^reset;, 深さ: ^green;36^reset;\n速度:^green;1^reset;。\n強度: ^green;8^reset;。"
+      "value": "ブロックを自動で採掘する。 ^yellow;動作のパフォーマンスに影響することがある。^reset;\n^blue;入力^white;1^blue;: ^white;オン/オフ切替\n^blue;入力^white;2^blue;: ^white;背景を採掘\n^red;出力: ^white;ネットワークへ^reset;\n幅: ^green;24^reset;, 深さ: ^green;36^reset;\n速度: ^green;1^reset;\n採掘強度: ^green;8^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "銅製石膏"
+      "value": "銅の採石機"
     }
   ]
 ]

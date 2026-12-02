@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "スリムで危険なスタイリングの宇宙力。\n^cyan;放射線熱傷 ^reset;"
+      "value": "スリムで危険なスタイリングの宇宙力。\n^cyan;放射線熱傷を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ラピエの前身"
+      "value": "プリカーサーのレイピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Cosmic power in slim, dangerous styling.\r\n^cyan;Inflicts Rad-Burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "スリムで危険なスタイリングの宇宙力。\n^cyan;放射線熱傷を付与^reset;"
     }
   ]
 ]

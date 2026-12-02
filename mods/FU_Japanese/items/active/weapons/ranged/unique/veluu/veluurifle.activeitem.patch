@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ヴェルーイッシュの中で人気の狙撃手オプション。\n^cyan;ハンティング武器^reset;"
+      "value": "ヴェルーイシュに人気の狙撃用武器。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ベラルーシライフル"
+      "value": "ヴェルーイシュのライフル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A popular sniper option among Vel'uuish.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ヴェルーイシュに人気の狙撃用武器。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

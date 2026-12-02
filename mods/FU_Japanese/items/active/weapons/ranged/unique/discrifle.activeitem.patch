@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/altAbility/name",
-      "value": "かみそり"
+      "value": "レイザーディスク"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "異常な時間のための珍しい武器。\n^yellow;ディスクをリバウンドする火災^reset;\n^green;トラップを設定する^reset;"
+      "value": "一風変わった時代の、一風変わった武器。\n^yellow;跳ね返るディスクを発射^reset;\n^green;罠を設置^reset;"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "もっとディシィ。\n^yellow;スローな敵^reset;"
+      "value": "さらにディスクらしく。\n^yellow;敵を減速させる^reset;"
     }
   ],
   [
@@ -57,6 +57,30 @@
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
       "value": "^cyan;ディスクライフルMkII^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An unusual weapon for an unusual time.\r\n^yellow;Fires rebounding discs^reset;\r\n^green;Sets traps^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "一風変わった時代の、一風変わった武器。\n^yellow;跳ね返るディスクを発射^reset;\n^green;罠を設置^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "Even more discy.\r\n^yellow;Slows enemies^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "さらにディスクらしく。\n^yellow;敵を減速させる^reset;"
     }
   ]
 ]

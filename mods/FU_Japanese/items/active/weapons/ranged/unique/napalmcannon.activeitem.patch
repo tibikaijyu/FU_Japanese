@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "大工ショーで室内で発射するものは、決してありません。\n^yellow;焼失する影響^reset;"
+      "value": "大工ショーで室内で発射するものは、決してありません。\n^yellow;炎上を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ナパームランチャー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Not the sort of thing you fire indoors at a carpentry show.\r\n^yellow;Inflicts burning^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "大工ショーで室内で発射するものは、決してありません。\n^yellow;炎上を付与^reset;"
     }
   ]
 ]

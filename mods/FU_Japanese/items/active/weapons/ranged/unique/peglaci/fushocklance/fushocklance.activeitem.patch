@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "びっくりするほど致命的です\n^yellow;破壊的副射撃^reset;\n^cyan;一次発火は二次的な物理的損傷を^reset;"
+      "value": "電撃的な殺傷力。\n^yellow;破壊的な副射撃^reset;\n^cyan;主射撃には追加の物理ダメージがある^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ショックランス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Shockingly deadly.\r\n^yellow;Destructive Alt-Fire^reset;\r\n^cyan;Primary fire does secondary physical damage^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "電撃的な殺傷力。\n^yellow;破壊的な副射撃^reset;\n^cyan;主射撃には追加の物理ダメージがある^reset;"
     }
   ]
 ]

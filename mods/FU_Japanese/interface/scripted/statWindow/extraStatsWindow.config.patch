@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/defaultTooltip",
-      "value": "その説明のための統計をホバーします。"
+      "value": "能力値にカーソルを合わせると説明が表示されます"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/gui/title/value",
-      "value": "先端統計"
+      "value": "詳細能力値"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/tooltipBoxes/0/tooltip",
-      "value": "最大健康状態"
+      "value": "最大体力"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/tooltipBoxes/10/tooltip",
-      "value": "呼吸再生時間"
+      "value": "呼吸回復時間"
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/tooltipBoxes/12/tooltip",
-      "value": "シールドバッシュプッシュ"
+      "value": "シールドバッシュの押し出す力"
     }
   ],
   [
@@ -116,7 +116,7 @@
     {
       "op": "replace",
       "path": "/tooltipBoxes/15/tooltip",
-      "value": "エネルギーブロックの持続時間"
+      "value": "エネルギー回復停止時間"
     }
   ],
   [
@@ -128,7 +128,7 @@
     {
       "op": "replace",
       "path": "/tooltipBoxes/16/tooltip",
-      "value": "クリティカルチャンス"
+      "value": "クリティカル率"
     }
   ],
   [
@@ -140,7 +140,7 @@
     {
       "op": "replace",
       "path": "/tooltipBoxes/17/tooltip",
-      "value": "飢餓(満腹から数分)"
+      "value": "飢餓まで（満腹からの分数）"
     }
   ],
   [
@@ -152,7 +152,7 @@
     {
       "op": "replace",
       "path": "/tooltipBoxes/18/tooltip",
-      "value": "転倒による転倒被害"
+      "value": "落下ダメージ倍率"
     }
   ],
   [
@@ -176,7 +176,7 @@
     {
       "op": "replace",
       "path": "/tooltipBoxes/2/tooltip",
-      "value": "パワー乗算器"
+      "value": "攻撃力倍率"
     }
   ],
   [
@@ -188,7 +188,7 @@
     {
       "op": "replace",
       "path": "/tooltipBoxes/3/tooltip",
-      "value": "呼吸時間"
+      "value": "呼吸持続時間"
     }
   ],
   [
@@ -212,7 +212,7 @@
     {
       "op": "replace",
       "path": "/tooltipBoxes/5/tooltip",
-      "value": "シールド・バッシュ・チャンス"
+      "value": "シールドバッシュ確率"
     }
   ],
   [
@@ -224,7 +224,7 @@
     {
       "op": "replace",
       "path": "/tooltipBoxes/6/tooltip",
-      "value": "癒しのボーナス"
+      "value": "回復ボーナス"
     }
   ],
   [
@@ -236,7 +236,7 @@
     {
       "op": "replace",
       "path": "/tooltipBoxes/7/tooltip",
-      "value": "健康レーゲン"
+      "value": "体力回復"
     }
   ],
   [
@@ -260,7 +260,7 @@
     {
       "op": "replace",
       "path": "/tooltipBoxes/9/tooltip",
-      "value": "クリット乗算器"
+      "value": "クリティカル倍率"
     }
   ]
 ]

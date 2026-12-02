@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "毒針の嵐で敵を焼き破ります。\n^yellow;毒、^cyan;フローラン^reset;"
+      "value": "毒針の嵐で敵をなぎ倒せ。\n^yellow;毒を付与、^cyan;フローラン^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ソーン・スリンガー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Blaze through foes with a storm of poisoned needles.\r\n^yellow;Inflicts poison, ^cyan;Floran^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "毒針の嵐で敵をなぎ倒せ。\n^yellow;毒を付与、^cyan;フローラン^reset;"
     }
   ]
 ]

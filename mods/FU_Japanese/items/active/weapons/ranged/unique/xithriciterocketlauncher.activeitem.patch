@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "時空の織物を反動させる優れた破壊。\n^cyan;コスミックブラスト^reset;"
+      "value": "時空の構造をゆがめる、圧倒的な破壊力。\n^cyan;宇宙のエネルギー弾^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ロケット発射装置"
+      "value": "ジスリサイト・ロケットランチャー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Superior devastation that warps the fabric of spacetime.\r\n^cyan;Cosmic blasts^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "時空の構造をゆがめる、圧倒的な破壊力。\n^cyan;宇宙のエネルギー弾^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; ^cyan;トローリング^reset;: 13%\n^yellow;^reset; ^cyan;デュアルトロルフィストストライカー^reset;被害x^green;2^reset;, ^cyan;ゴーストリー・ミアスマ^reset;\n^yellow;^reset; +^green;1^reset;% 健康レーゲン(X)^green;10^reset; 内部に当たらないと 10でも ^red;食物を水に流す^reset;)\n^yellow;^reset; ^cyan;エルキウスゴースト保護^reset;\n^yellow;^reset; ^red;狂気に弱い^reset;, -^red;100^reset;% カリスマ"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;トローリング^reset;: 13%\n^yellow;^reset; ^cyan;トロルフィストストライカーの二刀流^reset;: ダメージ x^green;2^reset;、^cyan;幽霊の瘴気^reset;\n^yellow;^reset; 体力再生+^green;1^reset;%（10秒間被弾していなければx^green;10^reset;、ただし^red;満腹度を消費^reset;）\n^yellow;^reset; ^cyan;エルキウスゴーストからの保護^reset;\n^yellow;^reset; ^red;狂気に弱い^reset;、カリスマ-^red;100^reset;%"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "トロールキングレッグス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; ^cyan;Trolling^reset;: 13%\r\n^yellow;^reset; ^cyan;Dual Trollfist Striker^reset;: Damage x^green;2^reset;, ^cyan;Ghostly Miasma^reset;\r\n^yellow;^reset; +^green;1^reset;% Health Regen (x^green;10^reset; if not hit within 10s, but ^red;Drains Food^reset;)\r\n^yellow;^reset; ^cyan;Erchius Ghost Protection^reset;\r\n^yellow;^reset; ^red;Vulnerable to Insanity^reset;, -^red;100^reset;% Charisma"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;トローリング^reset;: 13%\n^yellow;^reset; ^cyan;トロルフィストストライカーの二刀流^reset;: ダメージ x^green;2^reset;、^cyan;幽霊の瘴気^reset;\n^yellow;^reset; 体力再生+^green;1^reset;%（10秒間被弾していなければx^green;10^reset;、ただし^red;満腹度を消費^reset;）\n^yellow;^reset; ^cyan;エルキウスゴーストからの保護^reset;\n^yellow;^reset; ^red;狂気に弱い^reset;、カリスマ-^red;100^reset;%"
     }
   ]
 ]

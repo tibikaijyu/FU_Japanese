@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "スノーゴーグル"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "This will protect your eyes in blizzards.\r\n+^green;8^reset;% Ice Resist"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "これは、ブリザードであなたの目を保護します。\n+^green;8^reset;% 氷抵抗"
+    }
   ]
 ]

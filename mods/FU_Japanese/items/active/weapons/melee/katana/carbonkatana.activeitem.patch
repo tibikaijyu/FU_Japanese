@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "致命的な縁が深く切ります。\n^cyan;出血を引き起こす^reset;\n^yellow;6 ヒットコンボ^reset;"
+      "value": "殺傷力の高い刃が、敵を深く切り裂く。\n^cyan;出血を付与^reset;\n^yellow;6ヒットコンボ^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "炭素カタナ"
+      "value": "カーボンの刀"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A lethal edge cuts foes deep.\r\n^cyan;Inflicts bleeding^reset;\r\n^yellow;6 hit combo^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "殺傷力の高い刃が、敵を深く切り裂く。\n^cyan;出血を付与^reset;\n^yellow;6ヒットコンボ^reset;"
     }
   ]
 ]

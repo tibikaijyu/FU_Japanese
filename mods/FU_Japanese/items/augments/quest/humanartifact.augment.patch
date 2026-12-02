@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "+^green;20^reset;%弾薬マスター。\nマックス・フード X^green;1.5^reset;,+^green;20^reset;% カリスマ\n+^green;2^reset;%クリティカル チャンス\n+^green;15^reset;% ショットガンマスター^reset;"
+      "value": "弾薬習熟度+^green;20^reset;%\n満腹度の上限 x^green;1.5^reset;、カリスマ+^green;20^reset;%\nクリティカル率+^green;2^reset;%\nショットガン習熟度+^green;15^reset;%^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^cyan;故障したマスターマニピュレータ^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "+^green;20^reset;% Ammo Mastery\r\nMax Food x^green;1.5^reset;,+^green;20^reset;% Charisma\r\n+^green;2^reset;% Crit Chance\r\n+^green;15^reset;% Shotgun Mastery^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "弾薬習熟度+^green;20^reset;%\n満腹度の上限 x^green;1.5^reset;、カリスマ+^green;20^reset;%\nクリティカル率+^green;2^reset;%\nショットガン習熟度+^green;15^reset;%^reset;"
     }
   ]
 ]

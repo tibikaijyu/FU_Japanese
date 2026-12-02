@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "科学を身につけることは、物事を殺すのに役立つ!\n^cyan;設定されたボーナスのエネルギーとしてカウントします。^reset;"
+      "value": "科学を活用すれば、敵を倒すのに役立つ！ やった！\n^cyan;セットボーナスではエネルギーとして扱われる^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "粒子ラピッド"
+      "value": "粒子レイピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Harnessing science helps kill things! yay!\r\n^cyan;counts as Energy for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "科学を活用すれば、敵を倒すのに役立つ！ やった！\n^cyan;セットボーナスではエネルギーとして扱われる^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "敵を殺すのではなく、敵を傷つけなさい。\n^yellow;出血を引き起こす^reset;\n^cyan; 狩猟武器。^reset;"
+      "value": "ただ殺すだけでなく、敵を串刺しにしよう。\n^yellow;出血を付与^reset;\n^cyan;狩猟武器。^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ベス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Impale your enemies, rather than just killing them.\r\n^yellow;Inflicts bleeding^reset;\r\n^cyan;Hunting weapon.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ただ殺すだけでなく、敵を串刺しにしよう。\n^yellow;出血を付与^reset;\n^cyan;狩猟武器。^reset;"
     }
   ]
 ]

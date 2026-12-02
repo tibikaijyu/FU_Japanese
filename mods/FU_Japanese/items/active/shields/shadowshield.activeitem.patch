@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^green;+3防御^reset;\n^cyan;免疫:酸^reset;"
+      "value": "^green;+3 防御力^reset;\n^cyan;免疫:酸^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "シャドウシールド"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^green;+3 Defense^reset;\r\n^cyan;Immune: Acid^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^green;+3 防御力^reset;\n^cyan;免疫:酸^reset;"
     }
   ]
 ]

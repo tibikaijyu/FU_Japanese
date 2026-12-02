@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "乱射銃"
+      "value": "ブリーチガン"
     }
   ],
   [
@@ -45,6 +45,30 @@
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
       "value": "^cyan;ブリーチリッパー^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A unique plasma phase weapon specially designed for breaching hulls.\r\n^yellow;Burns targets^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "船体への侵入用に特別に設計されたユニークなプラズマフェーズ武器。\n^yellow;ターゲットを焼く^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "A unique plasma phase weapon specially designed for breaching hulls.\r\n^yellow;Burns targets^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "船体への侵入用に特別に設計されたユニークなプラズマフェーズ武器。\n^yellow;ターゲットを焼く^reset;"
     }
   ]
 ]

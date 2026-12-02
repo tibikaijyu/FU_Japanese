@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "アイテムネットワークで使用するコンテナをマークします。 オブジェクト配置ポイントの近くに配置します。\n^blue;入力: ^white;アイテムネットワーク ^reset;\n^red;出力: ^white;アイテムネットワーク ^reset;\n^red;低出力: ^white;アイテムネットワーク^reset;\n^red;上部出力: ^white;部分・完全充填^reset;"
+      "value": "アイテムネットワークで使用するコンテナをマークします。オブジェクト配置ポイントの近くに配置します。\n^blue;入力: ^white;アイテムネットワーク^reset;\n^red;出力: ^white;アイテムネットワーク^reset;\n^red;下部出力: ^white;アイテムネットワーク^reset;\n^red;上部出力: ^white;一部充填/満杯^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "貯蔵橋V2"
+      "value": "ストレージブリッジV2"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Marks containers for use by an item network. Place near object placement point.\r\n^blue;Input: ^white;item network^reset;\n^red;Output: ^white;item network^reset;\r\n^red;Lower output: ^white;item network^reset;\n^red;Upper outputs: ^white;Partial/Complete Fill^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "アイテムネットワークで使用するコンテナをマークします。オブジェクト配置ポイントの近くに配置します。\n^blue;入力: ^white;アイテムネットワーク^reset;\n^red;出力: ^white;アイテムネットワーク^reset;\n^red;下部出力: ^white;アイテムネットワーク^reset;\n^red;上部出力: ^white;一部充填/満杯^reset;"
     }
   ]
 ]

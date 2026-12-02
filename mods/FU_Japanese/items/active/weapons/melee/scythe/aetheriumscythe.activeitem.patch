@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "伝説的な死のディーラー。\n^cyan;副射撃 を消火する ^reset;"
+      "value": "伝説の殺戮兵器。\n^cyan;殲滅的な副射撃^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "アテロームサイス"
+      "value": "エーテリウムの大鎌"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "毒は舌です。"
+      "value": "汝の舌よ、毒を帯びよ。"
     }
   ],
   [
@@ -44,7 +44,19 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "アテロームスタースラッシャー"
+      "value": "エーテリウム・スタースラッシャー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Legendary death-dealer.\r\n^cyan;Eradicating Alt-Fire^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "伝説の殺戮兵器。\n^cyan;殲滅的な副射撃^reset;"
     }
   ]
 ]

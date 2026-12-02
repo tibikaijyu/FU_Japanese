@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "木製。 鋭くないが、バガーのように痛む。\n^yellow;3 ヒットコンボ^reset;"
+      "value": "木製。切れ味はないが、それでもひどく痛い。\n^yellow;3ヒットコンボ^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "カタナの実践"
+      "value": "練習用の刀"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Made of wood. Not sharp, but will still hurt like a bugger.\r\n^yellow;3 hit combo^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "木製。切れ味はないが、それでもひどく痛い。\n^yellow;3ヒットコンボ^reset;"
     }
   ]
 ]

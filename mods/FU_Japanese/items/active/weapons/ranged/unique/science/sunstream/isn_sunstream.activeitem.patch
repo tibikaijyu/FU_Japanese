@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "あなたの手に太陽。 真に致命的で、ユニークです。\n^yellow; ホーミングアルト^reset;\n^green;弾頭発射体^reset;"
+      "value": "太陽をその手に。実に危険で、ユニークだ。\n^yellow;副射撃は追尾弾^reset;\n^green;跳ね返る弾^reset;"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "さらに強力でブーム。\n^yellow; ホーミングアルト^reset;\n^green;弾頭発射体^reset;"
+      "value": "さらに強力で、さらに爆発的。\n^yellow;副射撃は追尾弾^reset;\n^green;跳ね返る弾^reset;"
     }
   ],
   [
@@ -44,7 +44,31 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "^cyan;特異性^reset; ^yellow;^reset;"
+      "value": "^cyan;特異点^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The sun, in your hands. Truly deadly, and unique.\r\n^yellow;Homing alt^reset;\r\n^green;Bouncing projectiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "太陽をその手に。実に危険で、ユニークだ。\n^yellow;副射撃は追尾弾^reset;\n^green;跳ね返る弾^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "Even more powerful and boomy.\r\n^yellow;Homing alt^reset;\r\n^green;Bouncing projectiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "さらに強力で、さらに爆発的。\n^yellow;副射撃は追尾弾^reset;\n^green;跳ね返る弾^reset;"
     }
   ]
 ]

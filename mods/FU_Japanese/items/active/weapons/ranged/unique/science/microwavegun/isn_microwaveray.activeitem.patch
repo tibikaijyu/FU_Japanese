@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "吹き出す音の波を放つ!\n^yellow;大丈夫だと思います^reset;\n^green; _ 気に入るかもしれません?^reset;"
+      "value": "見た目も格好いい音波を放つ！\n^yellow;まあ、悪くないかな^reset;\n^green;気に入るかも？^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ソニックキャノン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fires waves of sound that look spiffy!\r\n^yellow;It's okay I guess^reset;\r\n^green;You might like it?^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "見た目も格好いい音波を放つ！\n^yellow;まあ、悪くないかな^reset;\n^green;気に入るかも？^reset;"
     }
   ]
 ]

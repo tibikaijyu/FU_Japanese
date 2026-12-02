@@ -118,7 +118,7 @@ function build(directory, config, parameters, level, seed)
 			config.tooltipFields.damageKindImage = "/interface/elements/"..elementalType..".png"
 		end
 		if config.primaryAbility then
-			config.tooltipFields.primaryAbilityTitleLabel = "通常："
+			config.tooltipFields.primaryAbilityTitleLabel = "メイン："
 			config.tooltipFields.primaryAbilityLabel = config.primaryAbility.name or "不明"
 		end
 		if config.altAbility then

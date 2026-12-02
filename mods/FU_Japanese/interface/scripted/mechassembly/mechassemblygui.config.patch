@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/drainFormat",
-      "value": "燃料利用: %.02f/s"
+      "value": "燃料消費: %.02f/s"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/fuelBonusFormat",
-      "value": "^#e43774;燃料Eff^reset;:%.02f"
+      "value": "^#e43774;燃料効率^reset; : %.02f"
     }
   ],
   [
@@ -104,7 +104,7 @@
     {
       "op": "replace",
       "path": "/healthFormat",
-      "value": "健康 %d"
+      "value": "体力：%d"
     }
   ],
   [

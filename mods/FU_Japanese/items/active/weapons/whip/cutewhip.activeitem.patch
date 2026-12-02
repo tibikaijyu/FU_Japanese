@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "虹色のムチ"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Wonderfully, colorfully dangerous.\r\n^yellow;Counts as 'energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "不思議なことに、カラフルに危険です。\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;"
+    }
   ]
 ]

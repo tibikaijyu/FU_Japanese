@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "死の縁、紫色の脅威でいっぱい。\n^cyan; 電化 ^reset; に作用します。\n^cyan;ハンティング武器^reset;"
+      "value": "紫の脅威に満ちた、殺傷力の高い刃。\n^cyan;帯電を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "デシニウム短スピア"
+      "value": "デンシニウムの短槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Deadly edge, full of purple menace.\r\n^cyan;Inflicts Electrified^reset;\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "紫の脅威に満ちた、殺傷力の高い刃。\n^cyan;帯電を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

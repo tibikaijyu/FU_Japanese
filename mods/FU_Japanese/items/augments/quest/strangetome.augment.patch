@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/augment/displayName",
-      "value": "^#ffcd00;黄色で王^reset;"
+      "value": "^#ffcd00;黄衣の王^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "エネルギーx^green;1.6^reset;\n^red;-20% ^reset;耐宇宙性\n^red;-20% ^reset;シャドウレジスタンス\n^red;-20% ^reset;精神保護"
+      "value": "エネルギーx^green;1.6^reset;\n^red;-20% ^reset;宇宙 耐性\n^red;-20% ^reset;闇 耐性\n^red;-20% ^reset;精神保護"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "^#ffcd00;黄色で王^reset;"
+      "value": "^#ffcd00;黄衣の王^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Energy x^green;1.6^reset;\r\n^red;-20% ^reset;Cosmic Resistance\r\n^red;-20% ^reset;Shadow Resistance\r\n^red;-20% ^reset;Mental Protection"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "エネルギーx^green;1.6^reset;\n^red;-20% ^reset;宇宙 耐性\n^red;-20% ^reset;闇 耐性\n^red;-20% ^reset;精神保護"
     }
   ]
 ]

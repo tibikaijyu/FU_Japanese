@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^#a5ff00; 神を切ることができる鋭い縁。^reset;\n^cyan;ハンティング武器^reset;"
+      "value": "^#a5ff00;神をも斬り裂く、研ぎ澄まされた刃。^reset;\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "^#a5ff00; 長老のスピア ^reset;"
+      "value": "^#a5ff00;旧きものの槍^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^#a5ff00;A sharpened edge that could cut a god.^reset;\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^#a5ff00;神をも斬り裂く、研ぎ澄まされた刃。^reset;\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

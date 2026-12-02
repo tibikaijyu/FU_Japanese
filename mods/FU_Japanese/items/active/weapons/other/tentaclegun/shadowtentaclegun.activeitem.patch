@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "この作成は制御されたシャドウスレッドを発射します。 すごい。\n^cyan;デバッフィングデバッフィング。 年長者・バイオ^reset;\n^green;アルトファイア敵を倒す^reset;"
+      "value": "制御された影の糸を放つ、奇妙な代物。\n^cyan;敵を弱体化するデバフ。旧きもの／バイオ兵器^reset;\n^green;副射撃で敵に「破滅」をもたらす^reset;"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "シャドウランチ"
+      "value": "シャドウラーチ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "This creation fires controlled shadow threads. Weird.\r\n^cyan;Debilitating debuffs. Elder/Bio^reset;\r\n^green;alt-fire Dooms enemies^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "制御された影の糸を放つ、奇妙な代物。\n^cyan;敵を弱体化するデバフ。旧きもの／バイオ兵器^reset;\n^green;副射撃で敵に「破滅」をもたらす^reset;"
     }
   ]
 ]

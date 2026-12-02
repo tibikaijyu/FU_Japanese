@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "磨き上げられた赤外線エッジは、これをかなり...反応性にします。\n^cyan;放射線熱傷 ^reset;"
+      "value": "研ぎ澄ましたイラジウムの刃で、実に……よく反応する。\n^cyan;放射線熱傷を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ロングソード"
+      "value": "イラジウムのロングソード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A honed irradium edge makes this rather...reactive.\r\n^cyan;Inflicts Rad-Burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "研ぎ澄ましたイラジウムの刃で、実に……よく反応する。\n^cyan;放射線熱傷を付与^reset;"
     }
   ]
 ]

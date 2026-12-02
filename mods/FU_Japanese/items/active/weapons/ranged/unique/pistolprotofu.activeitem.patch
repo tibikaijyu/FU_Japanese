@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "プロトサイトリボルバー"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fires high-caliber rounds.\r\n^yellow;High damage rounds.^reset;\r\n^green;Counts as 'energy' for set bonus.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "高口径弾を発射する。\n^yellow; 高いダメージラウンド。^reset;\n^green; 設定ボーナスの「エネルギー」としてカウントします。^reset;"
+    }
   ]
 ]

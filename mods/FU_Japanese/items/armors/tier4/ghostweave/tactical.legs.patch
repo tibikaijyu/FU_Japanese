@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset;体力 x ^green;1.05^reset;\n^yellow;^reset;(マシン) ピストル : ダメージ x ^green;1.25^reset;\n^yellow;^reset; ^cyan;20^reset;% 以下のボーナス防御の機会 33% 健康"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 体力 x^green;1.05^reset;\n^yellow;^reset; ピストル/マシンピストル: ダメージ x^green;1.25^reset;\n^yellow;^reset; ^cyan;20^reset;%の確率で防御力上昇（体力33%未満）"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ゴースト織りパンツ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Health x^green;1.05^reset;\r\n^yellow;^reset; (Machine) Pistol: Damage x^green;1.25^reset;\r\n^yellow;^reset; ^cyan;20^reset;% chance for bonus defense below 33% Health"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 体力 x^green;1.05^reset;\n^yellow;^reset; ピストル/マシンピストル: ダメージ x^green;1.25^reset;\n^yellow;^reset; ^cyan;20^reset;%の確率で防御力上昇（体力33%未満）"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;25^reset;% シールドレゲン・シールドスタミナ^reset;, +^green;20^reset;% シールドバッシュ\n^yellow;^reset;メイス:損傷x ^green;1.15^reset;\n^yellow;^reset;シールド:+^green;25^reset;%ノックバック抵抗"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;25^reset;% シールド再生・シールドスタミナ^reset;, +^green;20^reset;% シールドバッシュ\n^yellow;^reset; メイス: ダメージ x^green;1.15^reset;\n^yellow;^reset; シールド: +^green;25^reset;% ノックバック 耐性"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ガーディアン・バイザー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;25^reset;% Shield Regen/Shield Stamina^reset;, +^green;20^reset;% Shield Bash\r\n^yellow;^reset; Mace: Damage x^green;1.15^reset;\r\n^yellow;^reset; Shield: +^green;25^reset;% Knockback Resistance"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;25^reset;% シールド再生・シールドスタミナ^reset;, +^green;20^reset;% シールドバッシュ\n^yellow;^reset; メイス: ダメージ x^green;1.15^reset;\n^yellow;^reset; シールド: +^green;25^reset;% ノックバック 耐性"
     }
   ]
 ]

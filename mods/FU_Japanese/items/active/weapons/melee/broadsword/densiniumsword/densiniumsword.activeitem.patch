@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "強力で超高密度な刃。\n^cyan; 電化 ^reset; に作用します。"
+      "value": "強力で超高密度な刃。\n^cyan;帯電を付与^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "デンシニウムブロードソード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A powerful, super-dense blade.\r\n^cyan;Inflicts Electrified^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "強力で超高密度な刃。\n^cyan;帯電を付与^reset;"
     }
   ]
 ]

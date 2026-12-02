@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "強力な火傷兵器。\n^yellow;Burn^reset;"
+      "value": "強力な焼夷武器。\n^yellow;炎上を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ファーレンハイト 451"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A potent incendiary weapon.\r\n^yellow;Inflicts Burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "強力な焼夷武器。\n^yellow;炎上を付与^reset;"
     }
   ]
 ]

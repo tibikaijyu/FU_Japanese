@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "死んだ動物。 どうしたの?\n+^green;10^reset;% 毒抵抗性\n^cyan;Hunting Meow^reset;"
+      "value": "死んだ動物。どうかしてるのか？\n毒耐性+^green;10^reset;%\n^cyan;不気味なニャー^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "死んだ動物"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A dead animal. What's wrong with you?\r\n+^green;10^reset;% Poison Resist\r\n^cyan;Haunting Meow^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "死んだ動物。どうかしてるのか？\n毒耐性+^green;10^reset;%\n^cyan;不気味なニャー^reset;"
     }
   ]
 ]

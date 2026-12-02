@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; ^cyan;ジェネシベリー^reset;\n^yellow;^reset; ^cyan;生命力^reset;: 10%\n^yellow;^reset; ^cyan;不死の解決^reset;: 5%\n^yellow;^reset;生物兵器:損傷x^green;1.15^reset;\n^yellow;^reset; ^cyan;免疫^reset;プラス、酸素"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;ジェネシベリー^reset;\n^yellow;^reset; ^cyan;生命力^reset;: 10%\n^yellow;^reset; ^cyan;不滅の決意^reset;: 5%\n^yellow;^reset;生体武器: ダメージ x^green;1.15^reset;\n^yellow;^reset; ^cyan;無効化^reset;膿、酸欠"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "異形の肉の胴体"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; ^cyan;Genesiberry^reset;\r\n^yellow;^reset; ^cyan;Vital Power^reset;: 10%\r\n^yellow;^reset; ^cyan;Immortal Resolve^reset;: 5%\r\n^yellow;^reset; Bio-Weapon: Damage x^green;1.15^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Pus, Oxygen"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;ジェネシベリー^reset;\n^yellow;^reset; ^cyan;生命力^reset;: 10%\n^yellow;^reset; ^cyan;不滅の決意^reset;: 5%\n^yellow;^reset;生体武器: ダメージ x^green;1.15^reset;\n^yellow;^reset; ^cyan;無効化^reset;膿、酸欠"
     }
   ]
 ]

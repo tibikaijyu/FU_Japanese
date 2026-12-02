@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^cyan;免疫^reset;ほとんどの地形効果に。\n^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;10^reset;% 速さ\n^yellow;^reset;アサルト/狙撃ライフル : ダメージx ^cyan;1.15^reset;, +^green;2^reset;%クリティカルチャンス\n^yellow;^reset; ^cyan;免疫^reset;:中程度の放射線、放射線燃焼"
+      "value": "ほとんどの地形効果を^cyan;無効化^reset;。\n^orange;セットボーナス^reset;:\n^yellow;^reset; 移動速度+^green;10^reset;%\n^yellow;^reset; アサルト/狙撃ライフル: ダメージ x^cyan;1.15^reset;、クリティカル率+^green;2^reset;%\n^yellow;^reset; ^cyan;無効化^reset;: 中程度の放射線、放射線熱傷"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "エリートレコンレッグス"
+      "value": "エリート偵察脚装備"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Immune^reset; to most terrain effects.\r\n^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;10^reset;% Speed\r\n^yellow;^reset; Assault/Sniper Rifle: Damage x^cyan;1.15^reset;, +^green;2^reset;% Crit Chance\r\n^yellow;^reset; ^cyan;Immune^reset;: Moderate Radiation, Radiation Burn"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ほとんどの地形効果を^cyan;無効化^reset;。\n^orange;セットボーナス^reset;:\n^yellow;^reset; 移動速度+^green;10^reset;%\n^yellow;^reset; アサルト/狙撃ライフル: ダメージ x^cyan;1.15^reset;、クリティカル率+^green;2^reset;%\n^yellow;^reset; ^cyan;無効化^reset;: 中程度の放射線、放射線熱傷"
     }
   ]
 ]

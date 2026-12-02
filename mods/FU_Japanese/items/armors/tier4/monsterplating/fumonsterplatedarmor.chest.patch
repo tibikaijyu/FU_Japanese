@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; 弓/クロスボウ: ダメージx^green;1.15^reset;, +^green;5^reset;% クリティカルチャンス\n^yellow;^reset; ^cyan;免疫^reset;:酸、タール、蜂の刺し木、ジャングル/泥のスロー。"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 弓/クロスボウ: ダメージx^green;1.15^reset;, +^green;5^reset;% クリティカルチャンス\n^yellow;^reset; ^cyan;無効化^reset;:酸、タール、ハチ刺され、ジャングル/泥による減速。"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "モンスタープレートチェストガード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Bow/Crossbow: Damage x^green;1.15^reset;, +^green;5^reset;% Crit Chance\r\n^yellow;^reset; ^cyan;Immune^reset;: Acid, Tar, Bee Stings, Jungle/Mud Slows"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 弓/クロスボウ: ダメージx^green;1.15^reset;, +^green;5^reset;% クリティカルチャンス\n^yellow;^reset; ^cyan;無効化^reset;:酸、タール、ハチ刺され、ジャングル/泥による減速。"
     }
   ]
 ]

@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "狙撃手のための最高の長距離オプション。\n^yellow; 電化 ^reset; に作用します。\n^cyan; 素晴らしい群衆制御^reset;"
+      "value": "狙撃手にとって至高の長射程武器。\n^yellow;帯電を付与^reset;\n^cyan;優れた集団制圧力^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "テスラガン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A supreme long-ranged option for snipers.\r\n^yellow;Inflicts Electrified^reset;\r\n^cyan;Amazing crowd control^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "狙撃手にとって至高の長射程武器。\n^yellow;帯電を付与^reset;\n^cyan;優れた集団制圧力^reset;"
     }
   ]
 ]

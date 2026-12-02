@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "神経毒を点在する毒成分。\n^cyan;範囲で非致死性^reset;。"
+      "value": "神経毒を塗った毒針。\n^cyan;遠距離では非致死性^reset;。"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^#5aff00;麻酔ピストル^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Poisonous barbs tipped with neurotoxin.\r\n^cyan;Non-lethal at range^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "神経毒を塗った毒針。\n^cyan;遠距離では非致死性^reset;。"
     }
   ]
 ]

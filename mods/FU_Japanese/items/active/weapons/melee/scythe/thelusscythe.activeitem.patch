@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ギザギザでキチン質のカーブした肉のビーパー。\n^cyan;狩りの武器としてのカウント^reset;"
+      "value": "ギザギザしたキチン質の曲刃が、肉を刈り取る。\n^cyan;狩猟武器として扱われる^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ルシアン・サイス"
+      "value": "テルシアンの大鎌"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A jagged and chitinous curved reaper of flesh.\r\n^cyan;Counts as Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ギザギザしたキチン質の曲刃が、肉を刈り取る。\n^cyan;狩猟武器として扱われる^reset;"
     }
   ]
 ]

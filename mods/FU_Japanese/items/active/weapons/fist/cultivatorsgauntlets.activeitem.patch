@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "いいえ、完全にバランスが取れていないのです。\n^yellow; 焼却、毒、電化、防御、影に作用します。^reset;"
+      "value": "いや、完璧なバランスではない。\n^yellow;炎上・毒・帯電・防御力低下・闇を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "無限拳"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "No, they are not perfectly balanced.\r\n^yellow;Inflicts burn, poisoned, electrified, defense reduction and shadow.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "いや、完璧なバランスではない。\n^yellow;炎上・毒・帯電・防御力低下・闇を付与^reset;"
     }
   ]
 ]

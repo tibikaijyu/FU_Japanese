@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "不整形毒なら、ピストル。\n^yellow;弾頭発射体^reset;"
+      "value": "型破りだが、役に立つ拳銃。\n^yellow;跳ね返る弾^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "プロトタイプピストル"
+      "value": "プロトピストル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A useful, if unorthodox, pistol.\r\n^yellow;Bouncing projectiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "型破りだが、役に立つ拳銃。\n^yellow;跳ね返る弾^reset;"
     }
   ]
 ]

@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "フェナロックスナイフ"
+      "value": "フェネロックスナイフ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Strange shape, but actually quite useful.\r\n^cyan;Hunting Weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "奇妙な形ですが、実際には非常に便利です。\n^cyan;ハンティング武器^reset;"
     }
   ]
 ]

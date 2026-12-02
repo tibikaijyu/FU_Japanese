@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/altAbility/name",
-      "value": "赤爆風"
+      "value": "放射線ブラスト"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "あなた自身の部分から作られる。 頑丈で危険です。\n^cyan;ハンティング武器^reset;"
+      "value": "自分の体の一部から作られている。頑丈で危険だ。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "^white;バイオスパイク^reset; ^cyan;^reset;"
+      "value": "^white;バイオスピア^reset; ^cyan;^reset;"
     }
   ],
   [
@@ -56,7 +56,19 @@
     {
       "op": "replace",
       "path": "/upgradeParameters2/shortdescription",
-      "value": "^white;無田-^reset; ^#d472ff;^reset;"
+      "value": "^white;ミュータスピア^reset; ^#d472ff;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Made from your own parts. Sturdy and dangerous.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "自分の体の一部から作られている。頑丈で危険だ。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

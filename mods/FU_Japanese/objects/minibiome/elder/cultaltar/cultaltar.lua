@@ -132,7 +132,7 @@ function setDesc()
 	else
 		tooltipString=tooltipString.."red"
 	end
-	tooltipString=tooltipString..";"..tenantNumber.." ^white;（産出倍率：^"
+	tooltipString=tooltipString..";"..tenantNumber.." ^white;(産出倍率：^"
 
 	local tenantModRounded=util.round(tenantNumberModifier,2)
 	if tenantNumberModifier>1 then

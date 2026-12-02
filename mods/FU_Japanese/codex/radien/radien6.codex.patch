@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "シー人種は、私たちのような有機歴史家に歴史を漏らす気はないようですが、放棄された領土への遠征は、残されたテキストに基づいて探索し、推定することができます。 黒鉛を固めたマウンドで埋め尽くされた大きな放棄された都市には、いくつか言及されているように見える珍しい日記が残っていました。"
+      "value": "シーは、我々のような有機生命の歴史家へ、自らの歴史を明かしたがらないらしい。だが、放棄された領域へ遠征すれば、残された文献から、調査や推測はできる。固まった黒鉛の山で埋め尽くされた、ある大きな廃都には、奇妙な日誌が残っていた。そこには、どうやら、"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/contentPages/1",
-      "value": "シーや他の「実体」を餌にしていた巨大な地下モンスターのようなものです 動物の唯一の特徴は、地球から来たプラティベロドンに似た頭だった。 同誌によると、何千ものわらのような舌を使って、獲物から放射能エネルギーを直接飲み出しました。"
+      "value": "シーや、他の「存在」とされるものを食べる、巨大な地底の怪物について書かれていた。下手な略画もあったが、見分けられる特徴は、地球のプラティベロドンに、どこか似た頭だけだった。日誌によると、何千本ものストロー状の舌で、獲物から放射性のエネルギーを直接吸い取るという。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/contentPages/2",
-      "value": "また、黒鉛を固めたマウンドの背後にある犯人である可能性もある。 もちろん、黒鉛のマウンドは化石化されたシー祖先である可能性があります。 シーの構造を理解する方法を学んだら、それはおそらくわかります...そして、彼らはこの点で役に立ちません。"
+      "value": "固まった黒鉛の山も、その怪物の仕業かもしれない。もちろん、シーの祖先が化石になった可能性もある。シーの体の構造を、どう理解すればよいか分かれば、恐らく答えは出るだろう……だが、この点で、彼らは協力的ではない。"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/longContentPages/0",
-      "value": "シー人種は、私たちのような有機歴史家に歴史を漏らす気はないようですが、放棄された領土への遠征は、残されたテキストに基づいて探索し、推定することができます。 黒鉛の塊で埋め尽くされた大きな放棄された都市には、シーや他の「実体」を餌とする巨大な地下モンスターのようなものに言及する珍しい日記が残されている。\n動物の唯一の特徴は、地球から来たプラティベロドンに似た頭だった。 同誌によると、何千ものわらのような舌を使って、獲物から放射能エネルギーを直接飲み出しました。\nまた、黒鉛を固めたマウンドの背後にある犯人である可能性もある。 もちろん、黒鉛のマウンドは化石化されたシー祖先である可能性があります。 シーの構造を理解する方法を学んだら、それはおそらくわかります...そして、彼らはこの点で役に立ちません。"
+      "value": "シーは、我々のような有機生命の歴史家へ、自らの歴史を明かしたがらないらしい。だが、放棄された領域へ遠征すれば、残された文献から、調査や推測はできる。固まった黒鉛の山で埋め尽くされた、ある大きな廃都には、奇妙な日誌が残っていた。そこには、どうやら、シーや、他の「存在」とされるものを食べる、巨大な地底の怪物について書かれていた。\n下手な略画もあったが、見分けられる特徴は、地球のプラティベロドンに、どこか似た頭だけだった。日誌によると、何千本ものストロー状の舌で、獲物から放射性のエネルギーを直接吸い取るという。\n固まった黒鉛の山も、その怪物の仕業かもしれない。もちろん、シーの祖先が化石になった可能性もある。シーの体の構造を、どう理解すればよいか分かれば、恐らく答えは出るだろう……だが、この点で、彼らは協力的ではない。"
     }
   ],
   [
@@ -69,6 +69,18 @@
       "op": "replace",
       "path": "/title",
       "value": "どこから来たの?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/longContentPages/0",
+      "value": "Although the X'i race seems unwilling to divulge their history to organic historians such as us, expeditions into abandoned territory allow us to explore and estimate based on texts left behind. One large abandoned city filled to the brim with mounds of solidified graphite had an unusual journal left behind that appears to mention some sort of enormous underground monster that fed on X'i and other supposed 'entities'.\r\nThere was a poor sketch of it, and the only recognizable feature of the animal was a head somehow resembling a Platybelodons from Earth. According to the journal, it used thousands of strawlike tongues to drink the radioactive energy straight out of its prey.\r\nIt may also be the culprit behind the mounds of solidified graphite. Of course, there is always the possibility that the graphite mounds are fossilized X'i ancestors. We'll likely know, once we learn how to comprehend the structure of the X'i...and they aren't helpful in this regard."
+    },
+    {
+      "op": "replace",
+      "path": "/longContentPages/0",
+      "value": "シーは、我々のような有機生命の歴史家へ、自らの歴史を明かしたがらないらしい。だが、放棄された領域へ遠征すれば、残された文献から、調査や推測はできる。固まった黒鉛の山で埋め尽くされた、ある大きな廃都には、奇妙な日誌が残っていた。そこには、どうやら、シーや、他の「存在」とされるものを食べる、巨大な地底の怪物について書かれていた。\n下手な略画もあったが、見分けられる特徴は、地球のプラティベロドンに、どこか似た頭だけだった。日誌によると、何千本ものストロー状の舌で、獲物から放射性のエネルギーを直接吸い取るという。\n固まった黒鉛の山も、その怪物の仕業かもしれない。もちろん、シーの祖先が化石になった可能性もある。シーの体の構造を、どう理解すればよいか分かれば、恐らく答えは出るだろう……だが、この点で、彼らは協力的ではない。"
     }
   ]
 ]

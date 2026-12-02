@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "プリズムピストル"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Prism-powered shots decimate the enemy.\r\n^yellow;Counts as 'energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "プリズムを動力とするショットが敵を撃退する。\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;"
+    }
   ]
 ]

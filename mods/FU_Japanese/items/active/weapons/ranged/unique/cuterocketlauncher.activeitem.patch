@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "プリズムロケットランチャー"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Multicolored blasts of joy!\r\n^yellow;Counts as 'energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "色とりどりの喜び!\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;"
+    }
   ]
 ]

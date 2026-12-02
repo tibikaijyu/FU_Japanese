@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; 短剣:+^green;20^reset;/^green;40^reset;% 犯罪被害\n^yellow;^reset; ^cyan;免疫^reset;雪、雪、氷、極寒"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 短剣:+^green;20^reset;/^green;40^reset;% クリティカルダメージ\n^yellow;^reset; ^cyan;無効化^reset;: 雪, シャーベット状の雪, 氷, 極度の低温"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ウルフコート"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Daggers: +^green;20^reset;/^green;40^reset;% Crit Damage\r\n^yellow;^reset; ^cyan;Immune^reset;: Snow, Slush, Ice, Extreme Cold"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 短剣:+^green;20^reset;/^green;40^reset;% クリティカルダメージ\n^yellow;^reset; ^cyan;無効化^reset;: 雪, シャーベット状の雪, 氷, 極度の低温"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "電気針は共有する価値があります。 恥ずかしがらないで。\n^yellow;電化状態に影響を及ぼす^reset;"
+      "value": "電気針は共有する価値があります。 恥ずかしがらないで。\n^yellow;帯電状態を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^cyan;ショックニードラー^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Electric needles are worth sharing. Don't be shy.\r\n^yellow;Inflicts electrified status^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "電気針は共有する価値があります。 恥ずかしがらないで。\n^yellow;帯電状態を付与^reset;"
     }
   ]
 ]

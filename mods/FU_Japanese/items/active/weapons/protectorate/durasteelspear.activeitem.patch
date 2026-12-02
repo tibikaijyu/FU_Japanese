@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "デュラスチールのスピア。 最高級です。\n^cyan;ハンティング武器^reset;"
+      "value": "デュラスチールの槍。最高級の一つ。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "デュラ鋼製スピア"
+      "value": "デュラスチールの槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A durasteel spear. Among the finest.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "デュラスチールの槍。最高級の一つ。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

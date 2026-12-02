@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "プラズマ製のダガーを充電。 ハンディ、それ。\n^cyan;焼成現象^reset;"
+      "value": "電荷を帯びた、プラズマをまとった短剣。便利な代物だ。\n^cyan;炎上を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "折れナイフ"
+      "value": "ブリーチナイフ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Charged plasma-laced dagger. Handy, that.\r\n^cyan;Inflicts Burning^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "電荷を帯びた、プラズマをまとった短剣。便利な代物だ。\n^cyan;炎上を付与^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/activationText",
-      "value": "<playerName>\n\nミツバチが不足していた宇宙のクルシブルがあることに気付き、ミツバチに置き換えました。\n\n訳ケビン\n\n\nP.S. 死にたい人へ。"
+      "value": "<playerName>へ\n\n君の宇宙のるつぼにはハチが足りなかったので、ハチに取り替えておいた。\n\nケビンより\n\n\n追伸: 楽しく死ねるといいね :)"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "宇宙のるつぼ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/activationText",
+      "value": "To <playerName>\r\n\nI noticed you had a Cosmic Crucible that was lacking bees, so I replaced it with bees.\r\n\nFrom Kevin\r\n\r\n\r\nP.S. I hope you have fun dying :)"
+    },
+    {
+      "op": "replace",
+      "path": "/activationText",
+      "value": "<playerName>へ\n\n君の宇宙のるつぼにはハチが足りなかったので、ハチに取り替えておいた。\n\nケビンより\n\n\n追伸: 楽しく死ねるといいね :)"
     }
   ]
 ]

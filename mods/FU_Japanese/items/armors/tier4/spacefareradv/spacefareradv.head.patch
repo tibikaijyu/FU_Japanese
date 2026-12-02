@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^cyan;ヘッドランプ2^reset;\n^orange;ボーナス設定^reset;:\n^yellow;^reset; ^cyan;重力正規化^reset;\n^yellow;^reset; 採掘レーザー:戦闘被害x^green;2.4^reset;\n^yellow;^reset; +^cyan;50^reset;% 防衛技術効率\n^yellow;^reset; ^cyan;免疫^reset;:燃焼、原毒、圧力、ガス、アイススリップ、酸素。"
+      "value": "^cyan;ヘッドランプ2^reset;\n^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;重力正規化^reset;\n^yellow;^reset; 採掘レーザー: 戦闘ダメージ x^green;2.4^reset;\n^yellow;^reset; +^cyan;50^reset;% 防御テック効率\n^yellow;^reset; ^cyan;無効化^reset;:炎上、プロト毒、圧力、ガス、氷上の滑り、酸欠"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "スペースファーラーmk2 ヘルム"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Headlamp 2^reset;\r\n^orange;Set Bonuses^reset;:\r\n^yellow;^reset; ^cyan;Gravity Normalization^reset;\r\n^yellow;^reset; Mining Laser: Combat Damage x^green;2.4^reset;\r\n^yellow;^reset; +^cyan;50^reset;% Defense Tech Efficiency\r\n^yellow;^reset; ^cyan;Immune^reset;: Burning, Proto-Poison, Pressure, Gas, Ice Slip, Oxygen"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;ヘッドランプ2^reset;\n^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;重力正規化^reset;\n^yellow;^reset; 採掘レーザー: 戦闘ダメージ x^green;2.4^reset;\n^yellow;^reset; +^cyan;50^reset;% 防御テック効率\n^yellow;^reset; ^cyan;無効化^reset;:炎上、プロト毒、圧力、ガス、氷上の滑り、酸欠"
     }
   ]
 ]

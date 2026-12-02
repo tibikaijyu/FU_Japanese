@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "マグネット方式の乱暴な武器。\n^yellow;領域損傷^reset;\n^yellow;ハンティング武器^reset;"
+      "value": "磁力を利用した、恐ろしく効果的な武器。\n^yellow;範囲ダメージ^reset;\n^yellow;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ガス機関銃"
+      "value": "ガウス機関銃"
     }
   ],
   [
@@ -32,7 +32,31 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "オーバークロックされたコンデンサはガウス力学を極端に利用する。\n^yellow;領域損傷^reset;\n^yellow;ハンティング武器^reset;"
+      "value": "オーバークロックしたコンデンサで、ガウスの原理を極限まで活用する。\n^yellow;範囲ダメージ^reset;\n^yellow;狩猟武器^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Brutally effective magnet-based weaponry.\r\n^yellow;Area damage^reset;\r\n^yellow;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "磁力を利用した、恐ろしく効果的な武器。\n^yellow;範囲ダメージ^reset;\n^yellow;狩猟武器^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "Overclocked capacitors take Gaussian mechanics to the extreme.\r\n^yellow;Area damage^reset;\r\n^yellow;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "オーバークロックしたコンデンサで、ガウスの原理を極限まで活用する。\n^yellow;範囲ダメージ^reset;\n^yellow;狩猟武器^reset;"
     }
   ]
 ]

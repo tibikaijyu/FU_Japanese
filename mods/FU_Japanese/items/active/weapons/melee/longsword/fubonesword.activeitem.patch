@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "骨ロングソード"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hellishly creepy. Devilishly stylish.\r\n^cyan;Floran^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ひどいほど不気味だ。 邪悪なほどスタイリッシュ。\n^cyan;フローラン^reset;"
+    }
   ]
 ]

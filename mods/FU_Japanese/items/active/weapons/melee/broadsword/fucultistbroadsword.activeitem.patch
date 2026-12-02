@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "炭素から鍛造する。\n^cyan;出血を引き起こす^reset;"
+      "value": "炭素から鍛造する。\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "文化大剣"
+      "value": "教団員のブロードソード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Forged from carbon.\r\n^cyan;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "炭素から鍛造する。\n^cyan;出血を付与^reset;"
     }
   ]
 ]

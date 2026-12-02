@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^cyan;ヘッドランプ^reset;\n^orange;ボーナス設定^reset;:\n^yellow;^reset; 採掘レーザー:戦闘被害x^green;2^reset;\n^yellow;^reset; +^green;350^reset;酸素\n^yellow;^reset; +^green;50^reset;% 防衛技術効率\n^cyan;免疫^reset; : 燃焼、原毒、ガス"
+      "value": "^cyan;ヘッドランプ^reset;\n^orange;セットボーナス^reset;:\n^yellow;^reset; 採掘レーザー: 戦闘ダメージ x^green;2^reset;\n^yellow;^reset; 酸素+^green;350^reset;秒\n^yellow;^reset; 防御テックの効率+^green;50^reset;%\n^cyan;無効化^reset;: 炎上、プロト毒、ガス"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "スペースファーラー・ヘルム"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Headlamp^reset;\r\n^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Mining Laser: Combat Damage x^green;2^reset;\r\n^yellow;^reset; +^green;350^reset;s Oxygen\r\n^yellow;^reset; +^green;50^reset;% Defense Tech Efficiency\r\n^cyan;Immune^reset;: Burning, Proto-Poison, Gas"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;ヘッドランプ^reset;\n^orange;セットボーナス^reset;:\n^yellow;^reset; 採掘レーザー: 戦闘ダメージ x^green;2^reset;\n^yellow;^reset; 酸素+^green;350^reset;秒\n^yellow;^reset; 防御テックの効率+^green;50^reset;%\n^cyan;無効化^reset;: 炎上、プロト毒、ガス"
     }
   ]
 ]

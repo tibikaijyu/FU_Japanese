@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "ドルイドスタッフ"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Can ^yellow;slow^reset;, ^blue;electrify^reset; and ^green;poison^reset; foes.\r\n^cyan;Floran^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "敵を^yellow;鈍足^reset;・^blue;感電^reset;・^green;毒^reset;状態にできる。\n^cyan;フローラン^reset;"
+    }
   ]
 ]

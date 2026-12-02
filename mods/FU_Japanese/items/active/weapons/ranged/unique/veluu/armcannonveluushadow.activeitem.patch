@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "前腕に取り付けられます。 シャドーブラストを発射する。\n^cyan;抵抗を下げます。^reset;"
+      "value": "前腕に装着する。影の弾を発射。\n^cyan;敵の耐性を低下させる。^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ベラルーシ・ウンブラム"
+      "value": "ヴェルーイシュ・ウンブラム"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Attaches to the forearm. Fires shadow blasts.\r\n^cyan;Lowers foes resistances.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "前腕に装着する。影の弾を発射。\n^cyan;敵の耐性を低下させる。^reset;"
     }
   ]
 ]

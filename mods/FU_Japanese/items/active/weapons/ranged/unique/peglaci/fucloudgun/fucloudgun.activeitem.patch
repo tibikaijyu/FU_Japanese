@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "爆発するガスの雲を発射する。\n^yellow; 非常に大きい^reset;\n^green; 大量爆薬場 ^reset;"
+      "value": "爆発するガス雲を撃つ。\n^yellow;極めて大きな音^reset;\n^green;非常に広い爆発範囲^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ブーム大砲"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fires clouds of exploding gas.\r\n^yellow;Extremely loud^reset;\r\n^green;Massive explosive area^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "爆発するガス雲を撃つ。\n^yellow;極めて大きな音^reset;\n^green;非常に広い爆発範囲^reset;"
     }
   ]
 ]

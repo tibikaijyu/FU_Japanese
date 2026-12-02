@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n拳/斧: ダメージ x^green;1.25^reset;"
+      "value": "^orange;セットボーナス^reset;:\n拳/斧: ダメージ x^green;1.25^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "スレイヤーブーツ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\nFist/Axe: Damage x^green;1.25^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n拳/斧: ダメージ x^green;1.25^reset;"
     }
   ]
 ]

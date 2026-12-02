@@ -34,5 +34,17 @@
       "path": "/shortdescription",
       "value": "脳抽出器"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Extracts a targets brain at the moment of death.\r\n^cyan;Collects Brains from enemies^reset;\r\n^yellow;Counts as Bio-Weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "死の瞬間にターゲットの脳を抽出します。\n^cyan;敵から脳を集める^reset;\n^yellow;バイオウェポンとしてのカウント^reset;"
+    }
   ]
 ]

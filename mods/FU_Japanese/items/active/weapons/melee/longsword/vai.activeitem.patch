@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ダイヤモンドのように輝き、ガラスのようにカットします。\n^cyan;カリジンガスの影響^reset;"
+      "value": "ダイヤモンドのように輝き、ガラスのように鋭く切れる。\n^cyan;暗黒ガスを付与^reset;"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "^cyan;ダルバ^reset; ^yellow;^reset;"
+      "value": "^cyan;ダラヴァイ^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Glistens like diamond, cuts like glass.\r\n^cyan;Inflicts Caliginous Gas^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ダイヤモンドのように輝き、ガラスのように鋭く切れる。\n^cyan;暗黒ガスを付与^reset;"
     }
   ]
 ]

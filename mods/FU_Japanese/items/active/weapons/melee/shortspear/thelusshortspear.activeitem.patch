@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "キチン層死。\n^cyan;ハンティング武器^reset;"
+      "value": "キチン質の層でできた死の道具。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ルシアン・ショートスピア"
+      "value": "テルシアンの短槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Chitin-layered death.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "キチン質の層でできた死の道具。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

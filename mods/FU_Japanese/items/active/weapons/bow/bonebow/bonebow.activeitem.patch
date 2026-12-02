@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "原始的な骨弓で、ほとんど硬く描きにくい。\n^cyan;フローラン^reset;"
+      "value": "硬過ぎて引くのもやっとな、原始的な骨の弓。\n^cyan;フローラン^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "骨弓"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A primitive bone bow, almost too stiff to draw.\r\n^cyan;Floran^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "硬過ぎて引くのもやっとな、原始的な骨の弓。\n^cyan;フローラン^reset;"
     }
   ]
 ]

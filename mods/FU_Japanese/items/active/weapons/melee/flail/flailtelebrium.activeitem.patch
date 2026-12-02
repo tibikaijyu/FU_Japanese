@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "テレブリアムでレース。 かわいいね。\n^cyan;ブロックを破る^reset;\n^yellow; 毒を与える ^reset;"
+      "value": "テレブリアムが織り込まれている。きれいだ。\n^cyan;ブロックを破壊^reset;\n^yellow;毒を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "テレブリアムストライカー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Laced with telebrium. Pretty.\r\n^cyan;Breaks blocks^reset;\r\n^yellow;Inflicts Poisoned^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "テレブリアムが織り込まれている。きれいだ。\n^cyan;ブロックを破壊^reset;\n^yellow;毒を付与^reset;"
     }
   ]
 ]

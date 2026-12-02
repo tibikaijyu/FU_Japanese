@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "冷たく冷やした金属。 肉の味が大好き。\n^cyan;凍結に影響を及ぼす^reset;\n^cyan;ハンティング武器^reset;"
+      "value": "冷たく冷やした金属。 肉の味が大好き。\n^cyan;凍結を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "イソゲンランス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Chillingly cold metal. Loves the taste of flesh.\r\n^cyan;Inflicts Freezing^reset;\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "冷たく冷やした金属。 肉の味が大好き。\n^cyan;凍結を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

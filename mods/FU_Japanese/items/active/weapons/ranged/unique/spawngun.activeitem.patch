@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "トゲムシランチャー"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Why fire bullets when you can fire living creatures?\r\n^yellow;Spawns Spike-bugs^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "生物を発射できるのに、なぜ弾丸を発射するのか?\n^yellow;スパイク虫を産む^reset;"
+    }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "弾丸を凝縮した。 信じられないほど痛い。\n^yellow;溶融作用^reset;"
+      "value": "凝縮したマグマの弾丸を発射する。信じられないほど痛い。\n^yellow;融解を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ヘルライザー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fires condensed magma bullets. Incredibly painful.\r\n^yellow;Inflicts melting^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "凝縮したマグマの弾丸を発射する。信じられないほど痛い。\n^yellow;融解を付与^reset;"
     }
   ]
 ]

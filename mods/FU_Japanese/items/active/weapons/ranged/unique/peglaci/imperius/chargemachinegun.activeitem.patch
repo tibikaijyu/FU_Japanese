@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "非常に強力です\n^yellow;副射撃は敵を遅らせる^reset;\n^green;持続火災^reset;\n^red; - 遅くする^reset;"
+      "value": "並外れて強力。\n^yellow;副射撃で敵の動きを遅くする^reset;\n^green;+連続射撃^reset;\n^red;-移動速度低下^reset;"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "帝国ミニガン"
+      "value": "インペリウス・ミニガン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Exceptionally powerful.\r\n^yellow;Alt-Fire slows enemies^reset;\r\n^green;+Sustained Fire^reset;\r\n^red;-Slowed^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "並外れて強力。\n^yellow;副射撃で敵の動きを遅くする^reset;\n^green;+連続射撃^reset;\n^red;-移動速度低下^reset;"
     }
   ]
 ]

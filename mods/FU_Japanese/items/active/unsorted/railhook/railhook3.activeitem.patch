@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "前身の鉄道フック"
+      "value": "先駆者のレールフック"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A tool of the ancients, blisteringly fast.\r\n\r\nSlow down with ^orange;Shift+Click^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "古代の道具で、ものすごい速さです。\n\n^orange;シフト+クリック^reset;で遅くする。"
     }
   ]
 ]

@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/floranDescription",
-      "value": "トリガーされると、このスイッチはスイッチされた ss 状態に残ります。"
+      "value": "いったん切り替えると、その状態を保つスイッチ。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/glitchDescription",
-      "value": "ニュートラル 一度トリガーされると、このスイッチはスイッチされた状態に残ります。"
+      "value": "平静。いったん作動させると、このスイッチは切り替わった状態を保つ。"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "小型永続化スイッチ"
+      "value": "小型状態保持スイッチ"
     }
   ]
 ]

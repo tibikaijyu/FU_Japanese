@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "暗殺。 スタイル付き。\n^cyan;マイナーな脆弱性に影響を及ぼす^reset;"
+      "value": "華麗なる暗殺。\n^cyan;軽度の脆弱を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "アテロームパンヤル"
+      "value": "エーテリウム・プニャル"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "死はあなたの影です。"
+      "value": "死が、汝の影とならんことを。"
     }
   ],
   [
@@ -44,7 +44,19 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "アテローム・ゴッドキラー"
+      "value": "エーテリウム・ゴッドキラー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Assassination. With style.\r\n^cyan;Inflicts Minor Vulnerability^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "華麗なる暗殺。\n^cyan;軽度の脆弱を付与^reset;"
     }
   ]
 ]

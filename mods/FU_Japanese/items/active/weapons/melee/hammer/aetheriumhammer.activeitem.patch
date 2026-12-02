@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "彼らを宇宙力で叩きなさい。\n^yellow;気絶^reset;と適用する^cyan;マイナー脆弱性^reset;。"
+      "value": "宇宙の力で叩きつけろ。\n^yellow;気絶^reset;させ、^cyan;軽度の脆弱^reset;を付与する。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "エーテルハマー"
+      "value": "エーテリウムハンマー"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "報復は名前です。"
+      "value": "汝の名は報復なり。"
     }
   ],
   [
@@ -44,7 +44,19 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "エーテルデーモン層"
+      "value": "エーテリウム・デーモンスレイヤー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Slam them with cosmic force.\r\n^yellow;Stun^reset; and apply ^cyan;Minor Vulnerability^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "宇宙の力で叩きつけろ。\n^yellow;気絶^reset;させ、^cyan;軽度の脆弱^reset;を付与する。"
     }
   ]
 ]

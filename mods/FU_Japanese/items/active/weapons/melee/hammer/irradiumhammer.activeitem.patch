@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "炭素とイラジウムから鍛造します。 かなり危険だ。\n^cyan;放射線熱傷 ^reset;"
+      "value": "炭素とイラジウムを鍛えて作られた。かなり危険。\n^cyan;放射線熱傷を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "イラジウムハンマー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Forged from carbon and irradium. Quite dangerous.\r\n^cyan;Inflicts Rad-Burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "炭素とイラジウムを鍛えて作られた。かなり危険。\n^cyan;放射線熱傷を付与^reset;"
     }
   ]
 ]

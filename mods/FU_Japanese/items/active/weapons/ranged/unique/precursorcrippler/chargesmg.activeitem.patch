@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "古代的で恐ろしく致命的なサイドアーム。\n^yellow;放射線燃焼に影響を及ぼす^reset;"
+      "value": "古代的で恐ろしく致命的なサイドアーム。\n^yellow;放射線熱傷を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "前駆体"
+      "value": "プリカーサー・リーヴァー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An ancient and terribly deadly sidearm.\r\n^yellow;Inflicts radiation burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "古代的で恐ろしく致命的なサイドアーム。\n^yellow;放射線熱傷を付与^reset;"
     }
   ]
 ]

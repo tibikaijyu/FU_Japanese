@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; ^#3c3c00;輝き^reset;\n^yellow;^reset; +^green;0.6^reset;% 健康レーゲン\n^yellow;^reset; ワンド/杖/棒術棍: ダメージ x ^green;1.25^reset;"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^#3c3c00;発光^reset;\n^yellow;^reset; +^green;0.6^reset;% 体力再生\n^yellow;^reset; ワンド/スタッフ/棒術杖: ダメージ x^green;1.25^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "預言者胸部"
+      "value": "預言者の胸当て"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; ^#3c3c00;Glow^reset;\r\n^yellow;^reset; +^green;0.6^reset;% Health Regen\r\n^yellow;^reset; Wand/Staff/Quarterstaff: Damage x^green;1.25^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^#3c3c00;発光^reset;\n^yellow;^reset; +^green;0.6^reset;% 体力再生\n^yellow;^reset; ワンド/スタッフ/棒術杖: ダメージ x^green;1.25^reset;"
     }
   ]
 ]

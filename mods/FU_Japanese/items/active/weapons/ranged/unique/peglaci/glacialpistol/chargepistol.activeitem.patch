@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "氷火薬"
+      "value": "氷河のピストル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Eject super-cold fun at enemies.\r\n^yellow;Charge increases damage^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "敵に超寒い楽しみを放出する。\n^yellow;チャージはダメージを増加させます。^reset;"
     }
   ]
 ]

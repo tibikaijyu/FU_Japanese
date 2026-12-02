@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "乱暴な長距離ライフル。\n^yellow;出血を引き起こす^reset;"
+      "value": "強烈な威力を持つ長射程ライフル。\n^yellow;出血を付与^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ファーサイト XR-20"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Brutal long ranged rifle.\r\n^yellow;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "強烈な威力を持つ長射程ライフル。\n^yellow;出血を付与^reset;"
     }
   ]
 ]

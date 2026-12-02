@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "鳥に微笑みかけよう!\n^cyan;電化・バウンシーな影響^reset;"
+      "value": "ほら、にっこり笑って！\n^cyan;帯電と跳ね返りを付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "トリチウム軸"
+      "value": "トリタニウムの斧"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Smile for the birdy!\r\n^cyan;Inflicts Electrified and Bouncy^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ほら、にっこり笑って！\n^cyan;帯電と跳ね返りを付与^reset;"
     }
   ]
 ]

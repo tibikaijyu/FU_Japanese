@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "巨大なエネルギー狙撃ライフル。 大きな影響。\n^yellow;AoE 否定的プライマリ^reset;"
+      "value": "巨大なエネルギー狙撃銃。強烈な衝撃。\n^yellow;主射撃は範囲制圧用^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "司会者"
+      "value": "扇動者"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "巨大なエネルギー狙撃ライフル。 大きな影響。\n^yellow;AoE 否定的プライマリ^reset;"
+      "value": "巨大なエネルギー狙撃銃。強烈な衝撃。\n^yellow;主射撃は範囲制圧用^reset;"
     }
   ],
   [
@@ -45,6 +45,30 @@
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
       "value": "^cyan;パラディン^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A massive energy sniper rifle. Big impact.\r\n^yellow;AoE Denial Primary^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "巨大なエネルギー狙撃銃。強烈な衝撃。\n^yellow;主射撃は範囲制圧用^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "A massive energy sniper rifle. Big impact.\r\n^yellow;AoE Denial Primary^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "巨大なエネルギー狙撃銃。強烈な衝撃。\n^yellow;主射撃は範囲制圧用^reset;"
     }
   ]
 ]

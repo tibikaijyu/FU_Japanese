@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "不可能です ハチミツを武器に。\n通常のストライクは、^red;物理的な損傷^reset;とインフリクト^red;ビーストリング^reset;と^orange;バーニング^reset;。"
+      "value": "あり得ない。ハチミツを武器にした。\n通常攻撃は^red;物理ダメージ^reset;を与え、^red;ハチ刺され^reset;と^orange;炎上^reset;を付与する。"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ゴールデンハニーブレード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Impossible. Weaponized honey.\r\nNormal Strikes deal ^red;Physical Damage^reset; and inflict ^red;Bee Stings^reset; and ^orange;Burning^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "あり得ない。ハチミツを武器にした。\n通常攻撃は^red;物理ダメージ^reset;を与え、^red;ハチ刺され^reset;と^orange;炎上^reset;を付与する。"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "あらゆる種類のジャンクから作られています。\n^cyan;ハンティング武器^reset;"
+      "value": "あらゆる種類のジャンクから作られています。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ジャンク・スピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Made from all sorts of junk.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "あらゆる種類のジャンクから作られています。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

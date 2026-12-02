@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/gui/expandButton3Label/value",
-      "value": "図鑑"
+      "value": "コーデックス"
     }
   ],
   [
@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/gui/expandButton6Label/value",
-      "value": "メック装備"
+      "value": "メカ装備"
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/gui/expandButton7Label/value",
-      "value": "メック燃料"
+      "value": "メカ燃料"
     }
   ],
   [
@@ -116,7 +116,7 @@
     {
       "op": "replace",
       "path": "/gui/immunitiesLabel/value",
-      "value": "状態異常耐性"
+      "value": "無効化"
     }
   ],
   [
@@ -176,7 +176,7 @@
     {
       "op": "replace",
       "path": "/statuses/beestingImmunity/name",
-      "value": "^#ffae00;ビーシング"
+      "value": "^#ffae00;ハチ刺され"
     }
   ],
   [
@@ -188,7 +188,7 @@
     {
       "op": "replace",
       "path": "/statuses/biomecoldImmunity/name",
-      "value": "^#4BF3FD; 適度な寒さ。"
+      "value": "^#4BF3FD;中程度の寒さ"
     }
   ],
   [
@@ -212,7 +212,7 @@
     {
       "op": "replace",
       "path": "/statuses/biomeheatImmunity/name",
-      "value": "^#FDBE4B; 熱を和らげます。"
+      "value": "^#FDBE4B;中程度の暑さ"
     }
   ],
   [
@@ -284,7 +284,7 @@
     {
       "op": "replace",
       "path": "/statuses/electricStatusImmunity/name",
-      "value": "^#FFE149;ショック"
+      "value": "^#FFE149;感電"
     }
   ],
   [
@@ -332,7 +332,7 @@
     {
       "op": "replace",
       "path": "/statuses/ffextremeradiationImmunity/name",
-      "value": "^yellow;極端放射線"
+      "value": "^yellow;極度の放射線"
     }
   ],
   [
@@ -404,7 +404,7 @@
     {
       "op": "replace",
       "path": "/statuses/honeyslowImmunity/name",
-      "value": "^#FFEC84;はちみつが遅い"
+      "value": "^#FFEC84;ハチミツによる減速"
     }
   ],
   [
@@ -416,7 +416,7 @@
     {
       "op": "replace",
       "path": "/statuses/iceStatusImmunity/name",
-      "value": "^#4BF3FD;フリーズします。"
+      "value": "^#4BF3FD;凍結"
     }
   ],
   [
@@ -512,7 +512,7 @@
     {
       "op": "replace",
       "path": "/statuses/protoImmunity/name",
-      "value": "^#78f04f;プロトポゾン"
+      "value": "^#78f04f;プロト毒"
     }
   ],
   [
@@ -536,7 +536,7 @@
     {
       "op": "replace",
       "path": "/statuses/quicksandImmunity/name",
-      "value": "^yellow;クイックサンド。"
+      "value": "^yellow;流砂"
     }
   ],
   [
@@ -548,7 +548,7 @@
     {
       "op": "replace",
       "path": "/statuses/radiationburnImmunity/name",
-      "value": "^yellow;放射線燃焼"
+      "value": "^yellow;放射線熱傷"
     }
   ],
   [
@@ -572,7 +572,7 @@
     {
       "op": "replace",
       "path": "/statuses/shadowImmunity/name",
-      "value": "^#3F2E4D;影の絵"
+      "value": "^#3F2E4D;闇の汚染"
     }
   ],
   [
@@ -584,7 +584,7 @@
     {
       "op": "replace",
       "path": "/statuses/slimeImmunity/name",
-      "value": "^#61D13F; スロー (スライム)"
+      "value": "^#61D13F;減速（スライム）"
     }
   ],
   [
@@ -596,7 +596,7 @@
     {
       "op": "replace",
       "path": "/statuses/slimefrictionImmunity/name",
-      "value": "^#61D13F; スリム化。"
+      "value": "^#61D13F;スライムまみれ"
     }
   ],
   [
@@ -620,7 +620,7 @@
     {
       "op": "replace",
       "path": "/statuses/slushslowImmunity/name",
-      "value": "^#4BF3FD; スラッシュ[タイル]。"
+      "value": "^#4BF3FD;みぞれ[タイル]"
     }
   ],
   [
@@ -656,7 +656,7 @@
     {
       "op": "replace",
       "path": "/statuses/sulphuricImmunity/name",
-      "value": "^#ffd800;Sulph.com。 酸"
+      "value": "^#ffd800;硫酸"
     }
   ],
   [
@@ -680,7 +680,7 @@
     {
       "op": "replace",
       "path": "/statuses/waterbreathProtection/name",
-      "value": "^blue;水死"
+      "value": "^blue;溺水"
     }
   ]
 ]

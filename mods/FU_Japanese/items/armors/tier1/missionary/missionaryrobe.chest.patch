@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;5^reset;% スピードとジャンプ\n^yellow;^reset; +^green;5^reset;% 犯罪被害^reset;\n^yellow;^reset;デュアルフィスト/クォータースタッフ:損傷x^green;1.15^reset;"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 移動速度とジャンプ力+^green;5^reset;%\n^yellow;^reset; クリティカルダメージ+^green;5^reset;%^reset;\n^yellow;^reset; デュアルフィスト/棒術杖: ダメージ x^green;1.15^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "僧のローブ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;5^reset;% Speed and Jump\r\n^yellow;^reset; +^green;5^reset;% Crit Damage^reset;\r\n^yellow;^reset; Dual Fist/Quarterstaff: Damage x^green;1.15^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 移動速度とジャンプ力+^green;5^reset;%\n^yellow;^reset; クリティカルダメージ+^green;5^reset;%^reset;\n^yellow;^reset; デュアルフィスト/棒術杖: ダメージ x^green;1.15^reset;"
     }
   ]
 ]

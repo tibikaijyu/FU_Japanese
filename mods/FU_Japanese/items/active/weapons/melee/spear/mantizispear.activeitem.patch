@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "伝説の戦争兵器。\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;\n^cyan;ハンティング武器^reset;"
+      "value": "伝説の戦争兵器。\n^yellow;セットボーナスでは「エネルギー」武器として扱われる^reset;\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "マンティジライトスピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A legendary weapon of war.\r\n^yellow;Counts as 'energy' for set bonuses^reset;\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "伝説の戦争兵器。\n^yellow;セットボーナスでは「エネルギー」武器として扱われる^reset;\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

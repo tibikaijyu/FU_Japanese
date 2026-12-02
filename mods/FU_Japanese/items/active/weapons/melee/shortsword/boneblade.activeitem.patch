@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "大まかに言う。 わずかな出血を引き起こす。\n^cyan;フローラン^reset;"
+      "value": "粗く削り出してある。軽い出血を引き起こす。\n^cyan;フローラン^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "骨剣"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Roughly-hewn. Causes slight bleeding.\r\n^cyan;Floran^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "粗く削り出してある。軽い出血を引き起こす。\n^cyan;フローラン^reset;"
     }
   ]
 ]

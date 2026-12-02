@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "アテロームビジラント"
+      "value": "エーテリウム・ヴィジラント"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Powerful, focused blasts of raw cosmic energy.\r\n^cyan;Energy weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "強力な、生の宇宙エネルギーの集中爆風。\n^cyan; エネルギー兵器 ^reset; 。"
     }
   ]
 ]

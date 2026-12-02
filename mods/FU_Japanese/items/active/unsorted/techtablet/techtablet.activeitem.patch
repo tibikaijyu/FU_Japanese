@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "テックタブレット"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Primary^reset;: Tech Crafting\r\n^yellow;Secondary^reset;: Tech Console\r\n^green;Shift^reset;: Research Menu"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;通常操作^reset;：テック製作\n^yellow;副操作^reset;：テックコンソール\n^green;Shift^reset;：研究メニュー"
+    }
   ]
 ]

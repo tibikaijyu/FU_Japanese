@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; ^cyan;免疫^reset;スタン、電気、砂嵐\n^yellow;^reset;ランス/(短い)槍/狙撃 ^reset;:損傷x ^green;1.25^reset;\n^yellow;^reset;ボウ^reset;:+^green;3^reset;%クリティカルチャンス、ダメージx ^green;1.2^reset;、 -^green;6^reset;エネルギーショットごとに、+^green;15^reset;%描画速度。"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;無効化^reset;: 気絶、電気、砂嵐\n^yellow;^reset; ランス/（短）槍/狙撃銃^reset;: ダメージ x^green;1.25^reset;\n^yellow;^reset; 弓^reset;: クリティカル率+^green;3^reset;%、ダメージ x^green;1.2^reset;、1射あたりの消費エネルギー-^green;6^reset;、弓を引く速度+^green;15^reset;%"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "リムワーダーの帽子"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; ^cyan;Immune^reset;: Stun, Electricity, Sandstorms\r\n^yellow;^reset; Lance/(Short)Spear/Sniper^reset;: Damage x^green;1.25^reset;\r\n^yellow;^reset; Bow^reset;: +^green;3^reset;% Crit Chance, Damage x^green;1.2^reset;, -^green;6^reset; Energy Per Shot, +^green;15^reset;% Draw Speed"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;無効化^reset;: 気絶、電気、砂嵐\n^yellow;^reset; ランス/（短）槍/狙撃銃^reset;: ダメージ x^green;1.25^reset;\n^yellow;^reset; 弓^reset;: クリティカル率+^green;3^reset;%、ダメージ x^green;1.2^reset;、1射あたりの消費エネルギー-^green;6^reset;、弓を引く速度+^green;15^reset;%"
     }
   ]
 ]

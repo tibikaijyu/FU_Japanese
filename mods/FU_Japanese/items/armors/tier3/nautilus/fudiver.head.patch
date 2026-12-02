@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^cyan;水泳ブースト1^reset;、^cyan;ヘッドランプ2^reset;\n^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;175^reset;エア+^green;50^reset;% 呼吸再生\n^yellow;^reset; 海:被害x^green;1.15^reset;, +^green;5^reset;% 速度、+^green;3^reset;% 犯罪被害\n^yellow;^reset; ^cyan;免疫^reset;酸、毒、ガス"
+      "value": "^cyan;水泳強化1^reset;、^cyan;ヘッドランプ2^reset;\n^orange;セットボーナス^reset;:\n^yellow;^reset; 空気+^green;175^reset;秒、呼吸回復+^green;50^reset;%\n^yellow;^reset; 海洋: ダメージ x^green;1.15^reset;、移動速度+^green;5^reset;%、クリティカルダメージ+^green;3^reset;%\n^yellow;^reset; ^cyan;無効化^reset;: 酸、毒、ガス"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ノーチラスのヘルメット"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Swim Boost 1^reset;, ^cyan;Headlamp 2^reset;\r\n^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;175^reset;s Air, +^green;50^reset;% Breath Regen\r\n^yellow;^reset; Oceans: Damage x^green;1.15^reset;, +^green;5^reset;% Speed, +^green;3^reset;% Crit Damage\r\n^yellow;^reset; ^cyan;Immune^reset;: Acid, Poisoned, Gas"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;水泳強化1^reset;、^cyan;ヘッドランプ2^reset;\n^orange;セットボーナス^reset;:\n^yellow;^reset; 空気+^green;175^reset;秒、呼吸回復+^green;50^reset;%\n^yellow;^reset; 海洋: ダメージ x^green;1.15^reset;、移動速度+^green;5^reset;%、クリティカルダメージ+^green;3^reset;%\n^yellow;^reset; ^cyan;無効化^reset;: 酸、毒、ガス"
     }
   ]
 ]

@@ -237,7 +237,7 @@ function handleTooltip(args)
 	else
 		tenantsString=tenantsString.."^white;"
 	end
-	tenantsString=tenantsString..tenantNumber.." ^white;（産出倍率：x"
+	tenantsString=tenantsString..tenantNumber.." ^white;(産出倍率：x"
 	if tenantNumberModifier>1 then
 		tenantsString=tenantsString.."^green;"
 	elseif tenantNumberModifier==0 then

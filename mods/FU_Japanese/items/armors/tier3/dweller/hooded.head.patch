@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; 採掘レーザー:戦闘被害x^green;2.2^reset;\n^yellow;^reset; ^cyan;免疫^reset;スライム、泥、氷、雪、タール"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 採掘レーザー: 戦闘ダメージ x^green;2.2^reset;\n^yellow;^reset; ^cyan;無効化^reset;: スライム, 泥, 氷, 雪, タール"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ダウラーカウル"
+      "value": "ドウェラーのカウル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Mining Laser: Combat Damage x^green;2.2^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Slime, Mud, Ice, Snow, Tar"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 採掘レーザー: 戦闘ダメージ x^green;2.2^reset;\n^yellow;^reset; ^cyan;無効化^reset;: スライム, 泥, 氷, 雪, タール"
     }
   ]
 ]

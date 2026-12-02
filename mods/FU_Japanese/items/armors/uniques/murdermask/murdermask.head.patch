@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "至る所のキャンプカウンセラーに、愉快で喜びのある ^red;(殺人ではない) ^reset; を届けましょう。\n+^green;5^reset;%クリティカル チャンス\n+^green;20^reset;% フィス。 レジスト\n-^red;20^reset;%電気抵抗"
+      "value": "至る所のキャンプカウンセラーに、愉快で喜びのある ^red;(殺人ではない) ^reset; を届けましょう。\n+^green;5^reset;% クリティカル率\n+^green;20^reset;% 物理耐性\n-^red;20^reset;%電気抵抗"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "フレンドシップマスク"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Brings merriment and joy ^red;(not murder)^reset; to young camp counsellors everywhere.\r\n+^green;5^reset;% Crit Chance\r\n+^green;20^reset;% Phys. Resist\r\n-^red;20^reset;% Electric Resist"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "至る所のキャンプカウンセラーに、愉快で喜びのある ^red;(殺人ではない) ^reset; を届けましょう。\n+^green;5^reset;% クリティカル率\n+^green;20^reset;% 物理耐性\n-^red;20^reset;%電気抵抗"
     }
   ]
 ]

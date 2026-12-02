@@ -35,7 +35,7 @@ function build(directory, config, parameters, level, seed)
 
 	parameters.shortdescription=parameters.shortdescription.."の苗木"
 
-	parameters.description = "^green;葉^reset;："..(foliageName or "不明").."（色相："..math.floor(math.abs(parameters.foliageHueShift or 0))..")\n^orange;幹^reset;："..(stemName or "不明").."（色相："..math.floor(math.abs(parameters.stemHueShift or 0))..")"
+	parameters.description = "^green;葉^reset;："..(foliageName or "不明").." (色相："..math.floor(math.abs(parameters.foliageHueShift or 0))..")\n^orange;幹^reset;："..(stemName or "不明").." (色相："..math.floor(math.abs(parameters.stemHueShift or 0))..")"
 
 	-- end added code
 

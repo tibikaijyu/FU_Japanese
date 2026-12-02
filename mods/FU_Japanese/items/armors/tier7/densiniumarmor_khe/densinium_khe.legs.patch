@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^cyan;免疫^reset;ほとんどのタイル効果に。\n\n^orange; ボーナス^reset;(^orange;Part3^reset;) を設定します。\n^yellow;^reset; ^cyan;免疫^reset;:すべての放射線、極限の熱/冷、毒、酸素、圧力、ガス。"
+      "value": "ほとんどのタイル効果を^cyan;無効化^reset;。\n\n^orange;セットボーナス^reset; (^orange;その3^reset;):\n^yellow;^reset; ^cyan;無効化^reset;: あらゆる放射線、極度の高温/低温、毒、酸欠、圧力、ガス"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "デンシニウムEVAグリーブ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Immune^reset; to most tile effects.\n\r\n^orange;Set Bonuses^reset; (^orange;Part 3^reset;):\r\n^yellow;^reset; ^cyan;Immune^reset;: All Radiation, Extreme Heat/Cold, Poisoned, Oxygen, Pressure, Gas"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ほとんどのタイル効果を^cyan;無効化^reset;。\n\n^orange;セットボーナス^reset; (^orange;その3^reset;):\n^yellow;^reset; ^cyan;無効化^reset;: あらゆる放射線、極度の高温/低温、毒、酸欠、圧力、ガス"
     }
   ]
 ]

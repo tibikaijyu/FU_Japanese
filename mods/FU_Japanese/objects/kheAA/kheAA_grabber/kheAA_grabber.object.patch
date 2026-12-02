@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "基本。 世界からアイテムをつかむ。 範囲:4。\n^blue;入力: ^white;スイッチのオン/オフ^reset;\n^red;出力: ^white;アイテムネットワーク ^reset;"
+      "value": "基本型グラバー。ワールド内のアイテムを拾い集める。範囲: 4。\n^blue;入力: ^white;オン/オフ切替^reset;\n^red;出力: ^white;アイテムネットワーク^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "第五章1"
+      "value": "グラバー v1"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Basic Grabber. Grabs items from the world. Range: 4.\r\n^blue;Input: ^white;On/Off Switch^reset;\r\n^red;Output: ^white;item network^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "基本型グラバー。ワールド内のアイテムを拾い集める。範囲: 4。\n^blue;入力: ^white;オン/オフ切替^reset;\n^red;出力: ^white;アイテムネットワーク^reset;"
     }
   ]
 ]

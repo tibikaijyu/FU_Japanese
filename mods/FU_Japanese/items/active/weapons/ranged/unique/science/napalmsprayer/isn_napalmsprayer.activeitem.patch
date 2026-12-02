@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "危険なナパームの巨大な痛風。 子供から離れなさい。\n^yellow;焼失する影響^reset;"
+      "value": "危険なナパームを大量に噴射する。子供の手の届かない所に置くこと。\n^yellow;炎上を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "教会破裂"
+      "value": "スコーチバースト"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Huge gouts of dangerous napalm. Keep away from children.\r\n^yellow;Inflicts burning^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "危険なナパームを大量に噴射する。子供の手の届かない所に置くこと。\n^yellow;炎上を付与^reset;"
     }
   ]
 ]

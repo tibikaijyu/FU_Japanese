@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^yellow;+10^reset;% シー 球根再生率 (シー 球根再生率)30%)\n^orange;ボーナス設定^reset;:\n^yellow;^reset; 被害x^green;1.05^reset;, +^green;5^reset;% 速さ\n^yellow;^reset;シー武器:健康x^green;1.15^reset;\n^yellow;^reset;緑豊かな地/森林 バイオーム: エネルギーx ^green;1.05^reset;。 +^green;5^reset;%ノックバック抵抗"
+      "value": "^yellow;+10^reset;% X'iの球根による回復速度 (30%)\n^orange;セットボーナス^reset;:\n^yellow;^reset; ダメージ x^green;1.05^reset;, +^green;5^reset;% 移動速度\n^yellow;^reset; X'iの武器：体力 x^green;1.15^reset;\n^yellow;^reset; 緑豊かな地/森林バイオーム：エネルギー x^green;1.05^reset;. +^green;5^reset;% ノックバック耐性"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "シアンの革の兜"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^yellow;+10^reset;% X'i Bulb Regen Rate (30%)\r\n^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Damage x^green;1.05^reset;, +^green;5^reset;% Speed\r\n^yellow;^reset; X'i weapons: Health x^green;1.15^reset;\r\n^yellow;^reset; Lush/Forest biomes: Energy x^green;1.05^reset;. +^green;5^reset;% Knockback Resist"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^yellow;+10^reset;% X'iの球根による回復速度 (30%)\n^orange;セットボーナス^reset;:\n^yellow;^reset; ダメージ x^green;1.05^reset;, +^green;5^reset;% 移動速度\n^yellow;^reset; X'iの武器：体力 x^green;1.15^reset;\n^yellow;^reset; 緑豊かな地/森林バイオーム：エネルギー x^green;1.05^reset;. +^green;5^reset;% ノックバック耐性"
     }
   ]
 ]

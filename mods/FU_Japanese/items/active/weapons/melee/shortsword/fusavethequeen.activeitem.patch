@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ピンク、しかし、くしゃみはない。\n^green; 毒を与える ^reset;\n^red;蜂の巣に作用する^reset;"
+      "value": "ピンク色だが、軟弱ではない。\n^green;毒を付与^reset;\n^red;ハチ刺されを付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "クイーンズガード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Pink, but not wimpy.\r\n^green;Inflicts Poisoned^reset;\r\n^red;Inflicts Bee Stings^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ピンク色だが、軟弱ではない。\n^green;毒を付与^reset;\n^red;ハチ刺されを付与^reset;"
     }
   ]
 ]

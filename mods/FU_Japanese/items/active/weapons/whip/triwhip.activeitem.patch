@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "トライアングリウムの破片は、ホイップに重力をかけた。 聞かないで、ただちに。\n^cyan;放射能爆発シャード^reset;"
+      "value": "トライアングリウムの破片を重力で集めて鞭にしたもの。理屈は聞くな、ただ振るえ。\n^cyan;放射性の爆発する破片を発射^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "三角ホイップ"
+      "value": "トライアングリウムの鞭"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Trianglium shards gravitated into a whip. Don't ask, just whip.\r\n^cyan;Shoots radioactive exploding shards^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "トライアングリウムの破片を重力で集めて鞭にしたもの。理屈は聞くな、ただ振るえ。\n^cyan;放射性の爆発する破片を発射^reset;"
     }
   ]
 ]

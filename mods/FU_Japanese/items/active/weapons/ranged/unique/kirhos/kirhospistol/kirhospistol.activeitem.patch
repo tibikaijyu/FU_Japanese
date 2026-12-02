@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "低容量、高出力エネルギーサイドアーム。\n^cyan;ハンティングとエネルギー武器^reset;"
+      "value": "低容量・高威力のエネルギー拳銃。\n^cyan;狩猟・エネルギー武器^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "キルホシブラスター"
+      "value": "キルホスブラスター"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "完璧。\n^cyan; 狩猟とエネルギー武器^reset;\n^yellow;+1Projectile^reset;"
+      "value": "完璧。\n^cyan;狩猟・エネルギー武器^reset;\n^yellow;発射弾数+1^reset;"
     }
   ],
   [
@@ -45,6 +45,30 @@
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
       "value": "^cyan;キルホス・ブラスター II^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A low-capacity, high power energy sidearm.\r\n^cyan;Hunting and Energy weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "低容量・高威力のエネルギー拳銃。\n^cyan;狩猟・エネルギー武器^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "Perfection.\r\n^cyan;Hunting and Energy Weapon^reset;\r\n^yellow;+1 projectile^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "完璧。\n^cyan;狩猟・エネルギー武器^reset;\n^yellow;発射弾数+1^reset;"
     }
   ]
 ]

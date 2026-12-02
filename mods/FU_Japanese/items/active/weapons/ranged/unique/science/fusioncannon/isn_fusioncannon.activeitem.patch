@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "超重核融合ロケット発射機。\n^yellow; 大きな半径 ^reset;\n^green;瓦の破壊^reset;"
+      "value": "超重量級の核融合ロケットランチャー。\n^yellow;非常に広い効果半径^reset;\n^green;地形ブロックを破壊^reset;"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "発射速度とノックバックを向上。^reset;"
+      "value": "弾速とノックバックが増加。^reset;"
     }
   ],
   [
@@ -44,7 +44,19 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "^cyan;爆風^reset; ^yellow;^reset;"
+      "value": "^cyan;ブラストマーク^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A super-heavy fusion rocket launcher.\r\n^yellow;Huge radius^reset;\r\n^green;Destroys tiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "超重量級の核融合ロケットランチャー。\n^yellow;非常に広い効果半径^reset;\n^green;地形ブロックを破壊^reset;"
     }
   ]
 ]

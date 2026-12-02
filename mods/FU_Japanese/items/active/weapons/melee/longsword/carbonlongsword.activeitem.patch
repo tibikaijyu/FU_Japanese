@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "重炭素ロングソード。\n^cyan;出血を引き起こす^reset;"
+      "value": "重いカーボンの長剣。\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "炭素ロングソード"
+      "value": "カーボンの長剣"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A heavy carbon longsword.\r\n^cyan;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "重いカーボンの長剣。\n^cyan;出血を付与^reset;"
     }
   ]
 ]

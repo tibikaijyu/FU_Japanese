@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "+^green;5^reset;% 癒しの強さ\n^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;10^reset;% 速さ\n^yellow;^reset; +^green;5^reset;% ライフリーチ\n^yellow;^reset;短剣/ムチ/ストライカー:+^green;4^reset;%クリティカル率, +^green;5^reset;%Life 吸収"
+      "value": "回復強度+^green;5^reset;%\n^orange;セットボーナス^reset;:\n^yellow;^reset; 移動速度+^green;10^reset;%\n^yellow;^reset; ライフ吸収+^green;5^reset;%\n^yellow;^reset; 短剣/ムチ/ストライカー: クリティカル率+^green;4^reset;%、ライフ吸収+^green;5^reset;%"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "サンギンブーツ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "+^green;5^reset;% Healing Strength\r\n^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;10^reset;% Speed\r\n^yellow;^reset; +^green;5^reset;% Life Leech\r\n^yellow;^reset; Dagger/Whip/Striker: +^green;4^reset;% Crit Chance, +^green;5^reset;% Life Leech"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "回復強度+^green;5^reset;%\n^orange;セットボーナス^reset;:\n^yellow;^reset; 移動速度+^green;10^reset;%\n^yellow;^reset; ライフ吸収+^green;5^reset;%\n^yellow;^reset; 短剣/ムチ/ストライカー: クリティカル率+^green;4^reset;%、ライフ吸収+^green;5^reset;%"
     }
   ]
 ]

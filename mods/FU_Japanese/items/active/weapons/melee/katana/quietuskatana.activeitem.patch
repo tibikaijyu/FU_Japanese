@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "真っ赤。\n^yellow;6 ヒットコンボ^reset;"
+      "value": "不安を誘うほど赤い。\n^yellow;6ヒットコンボ^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "クワイタスの刀"
+      "value": "クワイエタスの刀"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Unsettlingly red.\r\n^yellow;6 hit combo^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "不安を誘うほど赤い。\n^yellow;6ヒットコンボ^reset;"
     }
   ]
 ]

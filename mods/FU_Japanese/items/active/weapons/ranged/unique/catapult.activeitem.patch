@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/altAbility/name",
-      "value": "毒子猫の発育"
+      "value": "毒子猫ブラスト"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ネコパルト"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Reliably shoots cats.\r\n^cyan;Explosive cats^reset;\r\n^yellow;Multiple damage types^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "確実に猫を撃つ。\n^cyan;爆発猫^reset;\n^yellow;複数の損傷タイプ^reset;"
     }
   ]
 ]

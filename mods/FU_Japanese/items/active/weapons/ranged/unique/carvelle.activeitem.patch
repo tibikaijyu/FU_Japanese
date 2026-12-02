@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "カーベル狙撃ライフル"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A powerful sniper rifle.\r\n^yellow;Homing bullet^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "強力な狙撃ライフル。\n^yellow;ホーミング弾丸^reset;"
+    }
   ]
 ]

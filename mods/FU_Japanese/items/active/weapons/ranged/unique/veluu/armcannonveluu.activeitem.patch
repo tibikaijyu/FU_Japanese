@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "前腕に取り付けられます。 電気発火。\n^yellow;セットボーナスの「エレクトリック」にカウント^reset;"
+      "value": "前腕に装着する。電撃弾を発射。\n^yellow;セットボーナスでは「電気」として扱われる^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ベルギー暴動銃"
+      "value": "ヴェルーイシュのライオットガン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Attaches to the forearm. Fires electric blasts.\r\n^yellow;Counts as 'electric' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "前腕に装着する。電撃弾を発射。\n^yellow;セットボーナスでは「電気」として扱われる^reset;"
     }
   ]
 ]

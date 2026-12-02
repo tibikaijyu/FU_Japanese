@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "あなたのペットは毒のオーラを得る!\n^green;+20%^reset; 耐毒性"
+      "value": "あなたのペットは毒のオーラを得る!\n^green;+20%^reset; 毒 耐性"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "毒オーラの首輪 I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Your pet gets a poison aura!\r\n^green;+20%^reset; Poison Resistance"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "あなたのペットは毒のオーラを得る!\n^green;+20%^reset; 毒 耐性"
     }
   ]
 ]

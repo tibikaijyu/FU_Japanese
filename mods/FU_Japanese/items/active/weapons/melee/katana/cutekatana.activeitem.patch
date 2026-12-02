@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "致命的な完璧に栄光。\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;\n^yellow;6 - コンボヒット!^reset;"
+      "value": "殺傷力を極めるまで研ぎ澄まされた。\n^yellow;セットボーナスでは「エネルギー」として扱われる^reset;\n^yellow;6ヒットコンボ！^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "虹色の刀"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Honed to deadly perfection.\r\n^yellow;Counts as 'energy' for set bonuses^reset;\r\n^yellow;6-hit combo!^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "殺傷力を極めるまで研ぎ澄まされた。\n^yellow;セットボーナスでは「エネルギー」として扱われる^reset;\n^yellow;6ヒットコンボ！^reset;"
     }
   ]
 ]

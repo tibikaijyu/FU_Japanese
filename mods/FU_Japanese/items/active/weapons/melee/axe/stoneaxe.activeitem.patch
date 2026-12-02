@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "早期の肉と隠れた集まりに最適です。\n^cyan;フローラン^reset;"
+      "value": "序盤に肉や皮を集めるのに最適。\n^cyan;フローラン^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "原始軸"
+      "value": "原始的な斧"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Great for early meat and hide gathering.\r\n^cyan;Floran^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "序盤に肉や皮を集めるのに最適。\n^cyan;フローラン^reset;"
     }
   ]
 ]

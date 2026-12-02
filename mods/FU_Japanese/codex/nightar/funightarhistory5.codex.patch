@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "火の周りに集まって\n\n物語をお話しします\n\n彼女が権力を握った日\n\n私たちの人生は\n\n\nこんな暗闇が来る前は\n\n苦しみの終わりはなく\n\n強大な女王さま\n\n\n彼女から隠れることはない\n\n彼女はすべてを見る\n\n鉄拳の規則\n\n彼女は母長者ですから\n\n\n彼女はあなたの心を食べるでしょう\n\n\n聞いたことがありますが \n\n目にかかれば溶けるということです\n\n指を突き出して燃えるような液体火を\n\n\n一言も言わなければ、彼女の呪文に\n\n素手で切り裂いて\n\n彼女の鐘に向かって行進しながら\n"
+      "value": "さあ、火を囲んで集まれ\n\n皆に物語を聞かせよう\n\n彼女が権力を握った日\n\n我らの暮らしは永遠に変わった\n\n\nこれほどの闇は、かつて一度も見たことがない\n\n苦しみに終わりはない\n\n強大なる我らの女王を、皆でたたえよ\n\n\n彼女からは隠れられない\n\n彼女はすべてを見ている\n\n鉄の拳で支配する\n\n分かるだろう、彼女こそマトリアーク\n\n\n彼女はお前の心臓を食らう\n\n\nこんな話を聞いたことがある\n\n彼女はその目でお前を溶かすという\n\nその指先からは、燃えさかる液体の炎が噴き出す\n\n\n一言もないまま、お前は彼女の魔力に囚われ\n\n素手で自分の体を引き裂く\n\n彼女の鐘の音に合わせて行進しながら\n"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/contentPages/1",
-      "value": "上空には上昇はありません\n\n彼女はすべてをdrれさせる\n\n自由は存在しません\n\n抵抗はできません\n\n\n女主人\n\n\n遠くへは行きません\n\n\n彼女は悪夢を生みだす\n\n一番ひねられたのは\n\n死ぬことを望んでも\n\n彼女は"
+      "value": "そこから抜け出すことはできない\n\n彼女はすべてを沈める\n\n自由は存在しない\n\nお前は逆らえない\n\n\nマトリアーク\n\n\nお前は遠くへ行けない\n\n\nああ、彼女は悪夢を現実にする\n\nこの上なくおぞましく、ねじ曲がったものを\n\nお前が死なせてくれと懇願すると\n\n彼女は賛美する"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ナイトアー・マトリアーチに関する詩"
+      "value": "ナイターのマトリアークについての詩"
     }
   ],
   [
@@ -44,7 +44,31 @@
     {
       "op": "replace",
       "path": "/title",
-      "value": "女主人"
+      "value": "マトリアーク"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "Come gather around the fire\n\r\nI'll tell you all a tale\n\r\nThe day she came to power\n\r\nOur lives forever changed\n\r\n\r\nNever before a darkness like this have we seen\n\r\nNo end to suffering\n\r\nAll hail our mighty queen\n\r\n\r\nThere's no hiding from her\n\r\nShe sees everything\n\r\nRules with the iron fist\n\r\nYou know she is the matriarch\n\r\n\r\nShe'll eat your heart\n\r\n\r\nI've heard it said \n\r\nThat she can melt you with her eyes\n\r\nAnd out her fingers spits a burning liquid fire\n\r\n\r\nWithout a single word you'll fall under her spell\n\r\nAnd rip yourself apart with your bare hands\n\r\nWhile marching to her bell\n"
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "さあ、火を囲んで集まれ\n\n皆に物語を聞かせよう\n\n彼女が権力を握った日\n\n我らの暮らしは永遠に変わった\n\n\nこれほどの闇は、かつて一度も見たことがない\n\n苦しみに終わりはない\n\n強大なる我らの女王を、皆でたたえよ\n\n\n彼女からは隠れられない\n\n彼女はすべてを見ている\n\n鉄の拳で支配する\n\n分かるだろう、彼女こそマトリアーク\n\n\n彼女はお前の心臓を食らう\n\n\nこんな話を聞いたことがある\n\n彼女はその目でお前を溶かすという\n\nその指先からは、燃えさかる液体の炎が噴き出す\n\n\n一言もないまま、お前は彼女の魔力に囚われ\n\n素手で自分の体を引き裂く\n\n彼女の鐘の音に合わせて行進しながら\n"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/1",
+      "value": "There's no rising above\n\r\nShe drowns everything\n\r\nFreedom doesn't exist\n\r\nYou can't resist\n\r\n\r\nThe matriarch\n\r\n\r\nYou won't get far\n\r\n\r\nOh, she brings nightmares to life\n\r\nThe foulmost twisted kind\n\r\nAnd when you beg to die\n\r\nShe glorifies"
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/1",
+      "value": "そこから抜け出すことはできない\n\n彼女はすべてを沈める\n\n自由は存在しない\n\nお前は逆らえない\n\n\nマトリアーク\n\n\nお前は遠くへ行けない\n\n\nああ、彼女は悪夢を現実にする\n\nこの上なくおぞましく、ねじ曲がったものを\n\nお前が死なせてくれと懇願すると\n\n彼女は賛美する"
     }
   ]
 ]

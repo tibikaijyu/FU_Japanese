@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "Tk-4 ケテル"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A devastating dark matter sidearm.\r\n^yellow;Extremely fast rounds^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "壊滅的なダークマターサイドアーム。\n^yellow;非常に速いラウンド^reset;"
+    }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "エイヴィア人の学者カーン・ホロベックが\n富裕層の中には、世俗的な所有物で埋葬されることが一般的です。 私はいつもこれを奇妙な練習発見しましたが、それは他の多くの種が同じことをするのを透過します。 歴史家として、私は時々ユニークなアイテムを封印するのは残念ですが、私はまた、あなたの大切なものを余生に持ち込むことができるというロマン主義を見ます。"
+      "value": "アヴィアンの学者カーン・ホロウビーク著\n富裕なアヴィアンの一部が、この世の財産とともに葬られるのは、よくあることだ。私はいつも奇妙な慣習だと感じていたが、他の多くの種族も同じことをするらしい。時には唯一無二の品まで封じてしまうのは、歴史家として惜しい。だが、大切な物を来世へ持っていけるという浪漫も、分かるのだ。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "学者の仕事"
+      "value": "学者の著作"
     }
   ],
   [
@@ -45,6 +45,18 @@
       "op": "replace",
       "path": "/title",
       "value": "アヴィアンの伝統"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "by K'arn Hollowbeak, Avian scholar\r\nIt is common for some of the richest Avians to be buried with their worldly possessions. I have always found this a strange practise, but it transpires that many other species do the same. As a historian, it seems a shame to me to seal away sometimes-unique items, but I do also see the romanticism in being able to take your treasured things into the afterlife."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "アヴィアンの学者カーン・ホロウビーク著\n富裕なアヴィアンの一部が、この世の財産とともに葬られるのは、よくあることだ。私はいつも奇妙な慣習だと感じていたが、他の多くの種族も同じことをするらしい。時には唯一無二の品まで封じてしまうのは、歴史家として惜しい。だが、大切な物を来世へ持っていけるという浪漫も、分かるのだ。"
     }
   ]
 ]

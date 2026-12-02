@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "きのこ刃"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fungus, somehow turned into a weapon.\r\n^cyan;Floran^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ファンガスは、なんとか武器に変わった。\n^cyan;フローラン^reset;"
+    }
   ]
 ]

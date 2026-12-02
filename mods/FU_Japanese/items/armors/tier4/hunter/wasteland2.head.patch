@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset;エネルギーx ^green;1.1^reset;\n^yellow;^reset; ロケット・グレネード・ランチャー : ダメージx^green;1.2^reset;, +^green;6^reset;% 犯罪被害"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; エネルギー x^green;1.1^reset;\n^yellow;^reset; ロケット・グレネード・ランチャー : ダメージx^green;1.2^reset;, +^green;6^reset;% クリティカルダメージ"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ハンターズ・マスク"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Energy x^green;1.1^reset;\r\n^yellow;^reset; Rocket/Grenade Launcher: Damage x^green;1.2^reset;, +^green;6^reset;% Crit Damage"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; エネルギー x^green;1.1^reset;\n^yellow;^reset; ロケット・グレネード・ランチャー : ダメージx^green;1.2^reset;, +^green;6^reset;% クリティカルダメージ"
     }
   ]
 ]

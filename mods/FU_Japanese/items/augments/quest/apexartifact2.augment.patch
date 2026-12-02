@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^green;+10%^reset;氷と毒抵抗\nエネルギーx^green;1.15^reset;\n^orange;機動力II^reset;"
+      "value": "^green;+10%^reset;氷と毒抵抗\nエネルギーx^green;1.15^reset;\n^orange;モビリティII^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ジェネシスコイル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^green;+10%^reset; Ice and Poison Resist\r\nEnergy x^green;1.15^reset;\r\n^orange;Mobility II^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^green;+10%^reset;氷と毒抵抗\nエネルギーx^green;1.15^reset;\n^orange;モビリティII^reset;"
     }
   ]
 ]

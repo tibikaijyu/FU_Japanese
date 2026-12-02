@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "トロルフィストストストライカー"
+      "value": "トロルフィストストライカー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "What is this?\r\n^cyan;Breaks blocks.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "これは何?\n^cyan; ブロックを壊します。^reset;"
     }
   ]
 ]

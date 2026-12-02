@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "骨が砕け、色に飢えています。\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;"
+      "value": "骨を砕き、彩ることに飢えている。\n^yellow;セットボーナスでは「エネルギー」として扱われる^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "プリズムメイス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hungry for bones to smash and color.\r\n^yellow;Counts as 'energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "骨を砕き、彩ることに飢えている。\n^yellow;セットボーナスでは「エネルギー」として扱われる^reset;"
     }
   ]
 ]

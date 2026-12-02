@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/apexDescription",
-      "value": "いつも気をつけて。"
+      "value": "常に見張っている。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/avianDescription",
-      "value": "モンスターは飛べないかぎり、チャンスを逃さない。"
+      "value": "飛べるモンスターでなければ、まったく勝ち目がない。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ベース損傷: 12、 ^orange;AoE ^reset;\n火率:3\nショット当たりのエネルギー: 45\n範囲:ロング"
+      "value": "基礎ダメージ: 12、^orange;範囲攻撃^reset;\n発射レート: 3\n一発あたりのエネルギー: 45\n射程: 長距離"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/glitchDescription",
-      "value": "慎重。 弟の警戒を乱さないようにしなさい。"
+      "value": "用心。兄弟の警戒の邪魔をしてはならない。"
     }
   ],
   [
@@ -92,7 +92,7 @@
     {
       "op": "replace",
       "path": "/novakidDescription",
-      "value": "これは確かにいくつかの損傷を行うことができるように見えます!"
+      "value": "こいつは、かなりのダメージを与えられそうだな！"
     }
   ],
   [
@@ -117,6 +117,18 @@
       "op": "replace",
       "path": "/subtitle",
       "value": "自動基地防衛"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Base Damage: 12, ^orange;AoE^reset;\r\nFire Rate: 3\r\nEnergy per Shot: 45\r\nRange: Long"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "基礎ダメージ: 12、^orange;範囲攻撃^reset;\n発射レート: 3\n一発あたりのエネルギー: 45\n射程: 長距離"
     }
   ]
 ]

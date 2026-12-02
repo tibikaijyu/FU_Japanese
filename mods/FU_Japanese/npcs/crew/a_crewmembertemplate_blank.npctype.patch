@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/crew/role/name",
-      "value": "テンプレート作成者"
+      "value": "テンプレートのクルー"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/combatBenefit/default/default/0",
-      "value": "ミッドコンバット・バッフを適用するとこうなります。"
+      "value": "戦闘中に強化効果を与えるとき、私はこの台詞を言います。"
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/respawned/default/default/0",
-      "value": "そこでまた死にます。 良いことに私は今生きています!"
+      "value": "また死んじゃった。今は生きててよかった！"
     }
   ],
   [
@@ -92,7 +92,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/roleDescription/default/default/0",
-      "value": "私は構成されていないクルーメイトです。 採用された時の言葉ですので、こちらに味のテキストを入れてください。"
+      "value": "私はまだ設定されていないクルーです。役割をお待ちしています。これは採用されたときの台詞なので、ここに雰囲気を出す文章を入れてください。"
     }
   ],
   [
@@ -104,7 +104,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/unfollow/default/default/0",
-      "value": "私に船に泊まって欲しいの? 寂しくない?"
+      "value": "私に船に残ってほしいの？ 寂しくならない？"
     }
   ]
 ]

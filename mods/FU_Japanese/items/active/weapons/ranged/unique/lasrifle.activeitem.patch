@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "優れた火力。 セクシーな女性。^yellow;高信頼^reset;"
+      "value": "優れた火力。色気のある光沢。^yellow;高い信頼性^reset;"
     }
   ],
   [
@@ -45,6 +45,18 @@
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
       "value": "レーザーカービン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The most popular weapon in the galaxy.\r\n^yellow;Reliable^reset;\r\n^yellow;Counts as 'Energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "銀河で最も人気の武器。\n^yellow;高信頼^reset;\n^yellow;セットボーナスの「エナジー」としてカウントします。^reset;"
     }
   ]
 ]

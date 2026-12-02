@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "なんてこと。 星でできています\n^cyan;マイナーな脆弱性に影響を及ぼす^reset;\n^cyan;ハンティング武器^reset;"
+      "value": "なんてこと。 星でできています\n^cyan;軽度の脆弱を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "宇宙のすす"
+      "value": "コズミックの槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Oh my god. It's made of stars...\r\n^cyan;Inflicts Minor Vulnerability^reset;\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "なんてこと。 星でできています\n^cyan;軽度の脆弱を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

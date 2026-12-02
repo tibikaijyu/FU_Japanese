@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "空中損傷x^green;1.15^reset;\n+^green;10^reset;% 走行速度\n+^green;10^reset;%ジャンプの高さ"
+      "value": "空中ダメージ x^green;1.15^reset;\n走行速度+^green;10^reset;%\nジャンプの高さ+^green;10^reset;%"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "クルエクスの車輪"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Mid-Air Damage x^green;1.15^reset;\r\n+^green;10^reset;% Run Speed\r\n+^green;10^reset;% Jump Height"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "空中ダメージ x^green;1.15^reset;\n走行速度+^green;10^reset;%\nジャンプの高さ+^green;10^reset;%"
     }
   ]
 ]

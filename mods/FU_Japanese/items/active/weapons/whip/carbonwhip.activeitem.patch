@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "きめ細かなカーボン繊維を素材にしたホイップ。\n^cyan;出血を引き起こす^reset;"
+      "value": "細かく織り上げた炭素繊維で作ったムチ。\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "カーボンホイップ"
+      "value": "カーボンのムチ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A whip fashioned from finely woven carbon fibers.\r\n^cyan;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "細かく織り上げた炭素繊維で作ったムチ。\n^cyan;出血を付与^reset;"
     }
   ]
 ]

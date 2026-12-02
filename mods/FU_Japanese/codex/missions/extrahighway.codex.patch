@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "(ポスターは、他の言語から翻訳されていないようです。センターは、白いボディースーツを着て大きなサングラスをかけている金髪の男性に焦点を当てています。彼の横には、不条理なほど長い髪の忍者がいて、青い羽を持つ若い女性がいます。)\n\n八人のガーディアンズが先進都市の平和を回復する"
+      "value": "(別の言語から、下手に翻訳されたらしいポスターだ。中央には、白いボディスーツに大きなサングラスを着けた、金髪の男がいる。その両脇には、ばかげて長い髪の忍者と、青い羽毛の翼を持つ若い女性。)\n\n八人のガーディアン 先進都市の平和を取り戻すため戦います"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/contentPages/1",
-      "value": "「テクノシティは、遠くの都市のような先進技術で満たされた都市です。 誰もがこの素晴らしい、高度に進んだ都市で暮らしたいと思っていました。\n\nちょうどその時、街の指導者は怒って、全土で大惨事を起こし始めました。 彼は強力なバイオミュータントと強力な技術戦士を創造し、強化された人間の彼の軍隊と協力して、リーダーは彼の混乱を街中に広げます。"
+      "value": "「テクノシティ、遠い未来から来た都市のように見えるほど先進技術でいっぱいの都市。誰もが、この素晴らしく高度に進んだ都市の下に住みたかった。\n\n「その時、都市の指導者が狂い、至る所で大混乱を起こし始めた。強いバイオミュータントと、強力な技術の戦士を造り、強化人間の軍隊と手を組んで、指導者は街じゅうへ混乱を広げます。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/contentPages/2",
-      "value": "混乱の真っただ中に、一人の男がそれに対して立ち上がった。 エリートユニット「破壊」を統括する若き指揮官がテクノシティの守護役を務める。 彼の八人の守護者の助けを借りて、 \"破壊\"ユニットはリーダーと戦います。\n\n「テクノシティの運命への戦いが始まります......」"
+      "value": "「混乱の真っ最中、一人の男が立ち上がった。テクノシティの守護者として働く精鋭部隊「SMASH」を指揮する、若き司令官。八人のガーディアンの助けを借り、「SMASH」部隊は指導者と戦争する。\n\n「テクノシティの運命を賭けた戦いが始まる……」"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "難解なアーケードゲームの古い広告。"
+      "value": "あまり知られていないアーケードゲームの、古い広告。"
     }
   ],
   [
@@ -57,6 +57,42 @@
       "op": "replace",
       "path": "/title",
       "value": "(ペンギンハイウェイ)ガーディアンズ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "(The poster appears to have been poorly translated from some other language. The center is focused on a blond man in a white bodysuit and wearing large sunglasses. Flanking him are a ninja with absurdly long hair, and a young woman with blue-feathered wings.)\r\n\r\nEIGHT GUARDIANS FIGHTS TO REGAIN PEACE OF THEIR ADVANCE CITY"
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "(別の言語から、下手に翻訳されたらしいポスターだ。中央には、白いボディスーツに大きなサングラスを着けた、金髪の男がいる。その両脇には、ばかげて長い髪の忍者と、青い羽毛の翼を持つ若い女性。)\n\n八人のガーディアン 先進都市の平和を取り戻すため戦います"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/1",
+      "value": "'Techno City, a city filled with advance technologies that it looks like a city from the distant future. Everyone wanted to live under this wonderful, highly advance city.\r\n\r\n'Just then, the leader of the city became mad and started to wreck havoc all across. He created strong biomutants and powerful technological warriors, teamed up with his army of enhanced humans, the leader spreads his chaos all over the city."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/1",
+      "value": "「テクノシティ、遠い未来から来た都市のように見えるほど先進技術でいっぱいの都市。誰もが、この素晴らしく高度に進んだ都市の下に住みたかった。\n\n「その時、都市の指導者が狂い、至る所で大混乱を起こし始めた。強いバイオミュータントと、強力な技術の戦士を造り、強化人間の軍隊と手を組んで、指導者は街じゅうへ混乱を広げます。"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/2",
+      "value": "'In the midst of all the chaos, one man rose up against it. A young commander that controls 'SMASH', an elite unit functions as guardians of Techno City. With the help of his eight guardians, the 'SMASH' unit wages war with the leader.\r\n\r\n'The battle for the fate of Techno City begins...'"
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/2",
+      "value": "「混乱の真っ最中、一人の男が立ち上がった。テクノシティの守護者として働く精鋭部隊「SMASH」を指揮する、若き司令官。八人のガーディアンの助けを借り、「SMASH」部隊は指導者と戦争する。\n\n「テクノシティの運命を賭けた戦いが始まる……」"
     }
   ]
 ]

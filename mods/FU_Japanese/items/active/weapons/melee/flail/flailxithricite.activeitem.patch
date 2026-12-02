@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "宇宙ストライカー"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Charged impact hammer.\r\n^cyan;Breaks blocks^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "充電式インパクトハンマー。\n^cyan;ブロックを破る^reset;"
+    }
   ]
 ]

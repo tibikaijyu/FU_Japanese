@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; 損傷x ^green;0.12^reset;\n^yellow;^reset; 火炎放射器/ロケット発射器:損傷x^green;1.2^reset;"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 落下ダメージ x^green;0.12^reset;\n^yellow;^reset; 火炎放射器/ロケットランチャー: ダメージ x^green;1.2^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "バウンティハンターパンツ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Fall Damage x^green;0.12^reset;\r\n^yellow;^reset; Flamethrower/Rocket Launcher: Damage x^green;1.2^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 落下ダメージ x^green;0.12^reset;\n^yellow;^reset; 火炎放射器/ロケットランチャー: ダメージ x^green;1.2^reset;"
     }
   ]
 ]

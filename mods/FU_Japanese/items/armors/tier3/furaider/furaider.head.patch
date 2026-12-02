@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;12^reset;% 速さ\n^yellow;^reset;マシンピストル:損傷x ^green;1.075^reset;/ ^green;1.15^reset;\n^yellow;^reset;短剣:+^green;25^reset;%クリティカルダメージ"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;12^reset;% 移動速度\n^yellow;^reset; マシンピストル: ダメージ x^green;1.075^reset;/^green;1.15^reset;\n^yellow;^reset; 短剣: +^green;25^reset;% クリティカルダメージ"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "レイダーフード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;12^reset;% Speed\r\n^yellow;^reset; Machine Pistol: Damage x^green;1.075^reset;/^green;1.15^reset;\r\n^yellow;^reset; Dagger: +^green;25^reset;% Crit Damage"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;12^reset;% 移動速度\n^yellow;^reset; マシンピストル: ダメージ x^green;1.075^reset;/^green;1.15^reset;\n^yellow;^reset; 短剣: +^green;25^reset;% クリティカルダメージ"
     }
   ]
 ]

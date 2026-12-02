@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "光り輝く美しい死。\n^cyan;ハンティング武器^reset;"
+      "value": "光り輝く美しい死。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "結晶スピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Shimmering, beautiful death.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "光り輝く美しい死。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

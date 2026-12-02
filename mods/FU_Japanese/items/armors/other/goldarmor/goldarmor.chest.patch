@@ -8,7 +8,19 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset;ストライカー:+^green;5^reset;%クリティカル\n\t\t\t^yellow;^reset; ^green;30^reset;% ノックバック抵抗\n\t\t\t^yellow;^reset; +^green;15^reset;% カリスマ"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset;ストライカー:+^green;5^reset;%クリティカル\n\t\t\t^yellow;^reset; ^green;30^reset;% ノックバック抵抗\n\t\t\t^yellow;^reset; +^green;15^reset;% カリスマ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\n^yellow;^reset; Striker: +^green;5^reset;% Crit\r\n\t\t\t^yellow;^reset; ^green;30^reset;% Knockback Resist\r\n\t\t\t^yellow;^reset; +^green;15^reset;% Charisma"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset;ストライカー:+^green;5^reset;%クリティカル\n\t\t\t^yellow;^reset; ^green;30^reset;% ノックバック抵抗\n\t\t\t^yellow;^reset; +^green;15^reset;% カリスマ"
     }
   ]
 ]

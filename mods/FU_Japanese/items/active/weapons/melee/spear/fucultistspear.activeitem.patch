@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ボーナスアイボールのために友達とそれを共有します。\n^cyan;出血を引き起こす\n^cyan;ハンティング武器^reset;"
+      "value": "友達にも分けてあげれば、おまけの目玉が手に入る。\n^cyan;出血を付与\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "カルティストスピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Share it with friends for bonus eyeballs.\r\n^cyan;Inflicts bleeding\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "友達にも分けてあげれば、おまけの目玉が手に入る。\n^cyan;出血を付与\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

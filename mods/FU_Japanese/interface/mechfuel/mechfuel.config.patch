@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/gui/lblFuelType/value",
-      "value": "現在の燃料型 "
+      "value": "現在の燃料の種類: "
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/gui/windowtitle/subtitle",
-      "value": "  ^#b9b5b2; 機械に動力を供給するためのエルキウス燃料を挿入します。"
+      "value": "  ^#b9b5b2;メカを動かすために、エルキウス燃料を入れてください"
     }
   ],
   [
@@ -235,7 +235,7 @@
         "hAnchor": "mid",
         "vAnchor": "mid",
         "fontSize": 8,
-        "value": "メック",
+        "value": "メック燃料",
         "zlevel": 3,
         "mouseTransparent": true
       }
@@ -328,7 +328,7 @@
         "hAnchor": "mid",
         "vAnchor": "mid",
         "fontSize": 8,
-        "value": "バイオ",
+        "value": "バイオ燃料",
         "zlevel": 3,
         "mouseTransparent": true
       }

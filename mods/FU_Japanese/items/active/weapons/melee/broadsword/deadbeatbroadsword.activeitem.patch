@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "くだらないね。 深く切ります。\n^cyan;出血を引き起こす^reset;"
+      "value": "見た目はぼろい。深く切り込む。\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ジャンククリーバー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Looks crappy. Cuts deep.\r\n^cyan;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "見た目はぼろい。深く切り込む。\n^cyan;出血を付与^reset;"
     }
   ]
 ]

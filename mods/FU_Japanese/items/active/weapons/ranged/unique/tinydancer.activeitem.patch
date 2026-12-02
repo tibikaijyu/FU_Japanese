@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "小さなダンサー"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Teeny tiny, adorable murder devices.\r\n^cyan;Energy^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "小さくてかわいい殺人装置。\n^cyan;エネルギー^reset;"
+    }
   ]
 ]

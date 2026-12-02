@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "伝説のグリッチ騎士のアックスを模したバトルアックス。 簡単にデンシニウムを切るように言われました。\n^cyan;出血を引き起こす^reset;"
+      "value": "伝説のグリッチ騎士の斧を模した戦斧。デンシニウムを、たやすく切れるという。\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "巨匠の陣"
+      "value": "達人の戦斧"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A battleaxe modeled after a legendary Glitch knight's axe. Said to cut densinium with ease.\r\n^cyan;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "伝説のグリッチ騎士の斧を模した戦斧。デンシニウムを、たやすく切れるという。\n^cyan;出血を付与^reset;"
     }
   ]
 ]

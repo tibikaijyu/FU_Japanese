@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "一番敵対する武器。\n^yellow;5 ヒットコンボ^reset;\n^cyan;出血を引き起こす^reset;"
+      "value": "大抵の武器に引けを取らない。\n^yellow;5ヒットコンボ^reset;\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "デュラスチールカタナ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A weapon to rival most.\r\n^yellow;5 hit combo^reset;\r\n^cyan;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "大抵の武器に引けを取らない。\n^yellow;5ヒットコンボ^reset;\n^cyan;出血を付与^reset;"
     }
   ]
 ]

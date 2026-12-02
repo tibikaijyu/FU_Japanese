@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "人気の下通りウェア。\n+^green;10^reset;%クリティカルダメージ"
+      "value": "人気の下通りウェア。\n+^green;10^reset;% クリティカルダメージ"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ブースターシェード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Popular lower-street wear.\r\n+^green;10^reset;% Crit Damage"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "人気の下通りウェア。\n+^green;10^reset;% クリティカルダメージ"
     }
   ]
 ]

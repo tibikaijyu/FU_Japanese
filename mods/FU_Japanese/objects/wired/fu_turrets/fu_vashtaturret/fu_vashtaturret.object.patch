@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ベース損傷:4\n火率:0.4\nショット当たりのエネルギー: 7\n範囲:中央"
+      "value": "基礎ダメージ: 4\n発射レート: 0.4\n一発あたりのエネルギー: 7\n射程: 中距離"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ヴァシタ・タレット"
+      "value": "Vashtaタレット"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/subtitle",
       "value": "自動基地防衛"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Base Damage: 4\r\nFire Rate: 0.4\r\nEnergy per Shot: 7\r\nRange: Mid"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "基礎ダメージ: 4\n発射レート: 0.4\n一発あたりのエネルギー: 7\n射程: 中距離"
     }
   ]
 ]

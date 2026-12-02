@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "敵を突き刺すための巧みに作られた合金製のスパイク。\n^cyan;ハンティング武器^reset;\n^cyan;出血を引き起こす^reset;"
+      "value": "敵を貫くため、熟練の技で作られた合金の槍。\n^cyan;狩猟武器^reset;\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "マスターズ・スピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A masterfully made alloy spear for puncturing enemies.\r\n^cyan;Hunting weapon^reset;\r\n^cyan;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "敵を貫くため、熟練の技で作られた合金の槍。\n^cyan;狩猟武器^reset;\n^cyan;出血を付与^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^#3c3c00;発光^reset;\n^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;0.4^reset;% 健康レーゲン\n^yellow;^reset; ワンド/杖/棒術棍: ダメージ x ^green;1.2^reset;"
+      "value": "^#3c3c00;発光^reset;\n^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;0.4^reset;% 体力再生\n^yellow;^reset; ワンド/スタッフ/棒術杖: ダメージ x^green;1.2^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "光霊"
+      "value": "光の司祭のフード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^#3c3c00;Glow^reset;\r\n^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;0.4^reset;% Health Regen\r\n^yellow;^reset; Wand/Staff/Quarterstaff: Damage x^green;1.2^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^#3c3c00;発光^reset;\n^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;0.4^reset;% 体力再生\n^yellow;^reset; ワンド/スタッフ/棒術杖: ダメージ x^green;1.2^reset;"
     }
   ]
 ]

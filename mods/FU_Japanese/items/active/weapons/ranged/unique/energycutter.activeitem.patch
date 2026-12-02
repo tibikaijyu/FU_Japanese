@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "船体を切り抜けるために作られた。 エネルギー兵器。\n^cyan; 短距離。 スローターゲット。^reset;\n^green;副射撃 は出血、電化 ^reset; を引き起こす"
+      "value": "船体を切断するためのエネルギー武器。\n^cyan;短射程。標的を減速させる。^reset;\n^green;副射撃で出血と帯電を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ブリーチカッター"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Built to cut through hulls. Energy weapon.\r\n^cyan;Short range. Slows target.^reset;\r\n^green;Alt-Fire causes bleed, electrified^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "船体を切断するためのエネルギー武器。\n^cyan;短射程。標的を減速させる。^reset;\n^green;副射撃で出血と帯電を付与^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "毒性イラジウム放射線を注入。 それはあなたの親切です。\n^cyan;放射線熱傷 ^reset;\n^cyan;ハンティング武器^reset;"
+      "value": "有害なイラジウムの放射線を込めたもの。ご親切なことで。\n^cyan;放射線熱傷を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "イラジウムスピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Infused with toxic Irradium radiation. That's kind of you.\r\n^cyan;Inflicts Rad-Burn^reset;\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "有害なイラジウムの放射線を込めたもの。ご親切なことで。\n^cyan;放射線熱傷を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

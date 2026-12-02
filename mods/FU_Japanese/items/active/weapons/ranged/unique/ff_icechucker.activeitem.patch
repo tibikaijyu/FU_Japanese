@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "アイスブラスター"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Be cruel and shoot freezing icicles at enemies.\r\n^yellow;Icy fun!^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "残酷で、凍った氷を敵に撃ちなさい。\n^yellow; 氷の楽しみ!^reset;"
+    }
   ]
 ]

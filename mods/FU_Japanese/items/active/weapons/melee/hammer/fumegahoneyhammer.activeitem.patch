@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ハマー女王"
+      "value": "女王のハンマー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A pure amber hammer fit for the queen.\r\n^cyan;Floran^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "女王にぴったりの純正アンバーハンマー。\n^cyan;フローラン^reset;"
     }
   ]
 ]

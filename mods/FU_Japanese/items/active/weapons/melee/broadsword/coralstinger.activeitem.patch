@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ギザギザでフレンドリーすぎない。\n^cyan; 毒を与える ^reset;"
+      "value": "ギザギザで、お世辞にも友好的とはいえない。\n^cyan;毒を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "サンゴの刺繍"
+      "value": "サンゴのスティングブレード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Jagged and not-too-friendly.\r\n^cyan;Inflicts Poisoned^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ギザギザで、お世辞にも友好的とはいえない。\n^cyan;毒を付与^reset;"
     }
   ]
 ]

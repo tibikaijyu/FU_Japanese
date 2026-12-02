@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "[Equip] 近くのオブジェクトの配置点を検出する。\n[主な]コロニータグを表示します。"
+      "value": "[装備中] 近くのオブジェクトの配置点を検出。\n[通常操作] コロニータグを表示。"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "オブジェクトデータセンサ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "[Equip] Detects placement points of nearby objects.\r\n[Primary] Show Colony Tags."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "[装備中] 近くのオブジェクトの配置点を検出。\n[通常操作] コロニータグを表示。"
     }
   ]
 ]

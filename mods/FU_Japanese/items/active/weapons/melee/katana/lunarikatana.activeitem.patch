@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "シャープムーンクリスタル。 かわいいね。\n^yellow;4 ヒットコンボ^reset;"
+      "value": "鋭く研がれたルナリ結晶。美しい。\n^yellow;4ヒットコンボ^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ルナリ・カタナ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Sharpened lunari crystal. Pretty.\r\n^yellow;4 hit combo^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "鋭く研がれたルナリ結晶。美しい。\n^yellow;4ヒットコンボ^reset;"
     }
   ]
 ]

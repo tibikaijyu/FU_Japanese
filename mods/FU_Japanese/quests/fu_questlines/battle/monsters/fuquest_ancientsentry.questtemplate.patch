@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/turnInDescription",
-      "value": "^orange; 遺物 盾 ^reset; ^orange; 異常な番兵 ^reset; によって運ばれます。"
+      "value": "^orange;レリックシールド^reset;を探す。^orange;アベラント・セントリー^reset;が持っている。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/text",
-      "value": "古代遺跡で^orange;異常な番兵^reset;を見つけて殺します。"
+      "value": "古代遺跡で^orange;アベラント・セントリー^reset;を見つけて倒す。"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/title",
-      "value": "異常な番兵[BOSS]"
+      "value": "アベラント・セントリー [BOSS]"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "有毒な狙撃体験。\n^yellow;害は毒し ^cyan;フローラン^reset;"
+      "value": "毒を伴う狙撃体験。\n^yellow;毒を付与、^cyan;フローラン^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "バーダントライフル"
+      "value": "ヴァーダント・ライフル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A poisonous sniping experience.\r\n^yellow;Inflicts Poisoned, ^cyan;Floran^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "毒を伴う狙撃体験。\n^yellow;毒を付与、^cyan;フローラン^reset;"
     }
   ]
 ]

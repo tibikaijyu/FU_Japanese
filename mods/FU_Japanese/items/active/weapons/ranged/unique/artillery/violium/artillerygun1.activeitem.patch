@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/altAbility/name",
-      "value": "毛皮"
+      "value": "フューリーフィールド"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "壊滅的なミサイル攻撃を呼び出す。 タイルを弾む。\n^cyan;アルトファイアは被害を増加させる^reset;"
+      "value": "壊滅的なミサイル攻撃を要請する。地形ブロックも消し飛ばす。\n^cyan;副射撃でダメージが増加^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "揮発性ミサイルサルボ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Call in a devastating missile strike. Obliterates tiles.\r\n^cyan;Alt-fire increases damage^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "壊滅的なミサイル攻撃を要請する。地形ブロックも消し飛ばす。\n^cyan;副射撃でダメージが増加^reset;"
     }
   ]
 ]

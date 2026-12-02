@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "かなり危険。 触れないでください。\n^cyan; 毒を与える ^reset;"
+      "value": "かなり危険。 触れないでください。\n^cyan;毒を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "サンゴの広剣"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Massively dangerous. Do not touch.\r\n^cyan;Inflicts Poisoned^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "かなり危険。 触れないでください。\n^cyan;毒を付与^reset;"
     }
   ]
 ]

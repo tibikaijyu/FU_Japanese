@@ -1,0 +1,32 @@
+[
+  {
+    "entry_id": "mechfuel_legend",
+    "label_name": "fuJapaneseBioFuel",
+    "asset": "interface/mechfuel/mechfuel.config",
+    "source": "BIO FUEL",
+    "before": "バイオ",
+    "after": "バイオ燃料",
+    "review_scope": "whole_passage",
+    "rationale": "Include FUEL in the legend. Actual installed Japanese font metrics fit the existing cover; preserve all geometry, controls and font settings."
+  },
+  {
+    "entry_id": "mechfuel_legend",
+    "label_name": "fuJapaneseMechFuel",
+    "asset": "interface/mechfuel/mechfuel.config",
+    "source": "MECH FUEL",
+    "before": "メック",
+    "after": "メック燃料",
+    "review_scope": "whole_passage",
+    "rationale": "Include FUEL in the neighboring legend label. The installed Japanese font fits the original 34-pixel cover at font size 8; no geometry or font adjustment is needed."
+  },
+  {
+    "entry_id": "crafting_press",
+    "label_name": null,
+    "asset": "interface/objectcrafting/press.config",
+    "source": "crafting_press",
+    "before": "圧搾",
+    "after": "すりつぶす",
+    "review_scope": "whole_passage",
+    "rationale": "Native press.png/pressover.png say MASH. Translate the crushing action, not inferred PRESS from its filename. Native images and all contexts are pinned in image14-review-checkpoint-r377.json;preserve source guards, blank images, callback, font and geometry."
+  }
+]

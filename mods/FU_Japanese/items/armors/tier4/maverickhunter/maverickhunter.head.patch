@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset;+^green;15^reset;%速度, +^green;15^reset;%ジャンプ\n^yellow;^reset; 武器大砲:損傷x ^green;1.15^reset;"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;15^reset;% 移動速度, +^green;15^reset;% ジャンプ力\n^yellow;^reset; アームキャノン: ダメージ x^green;1.15^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "マベリック眼科インプラント"
+      "value": "イレギュラーの眼部インプラント"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;15^reset;% Speed, +^green;15^reset;% Jump\r\n^yellow;^reset; Arm Cannon: Damage x^green;1.15^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;15^reset;% 移動速度, +^green;15^reset;% ジャンプ力\n^yellow;^reset; アームキャノン: ダメージ x^green;1.15^reset;"
     }
   ]
 ]

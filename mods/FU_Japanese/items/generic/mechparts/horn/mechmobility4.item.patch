@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "機動ユニットIV"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Improves performance of mech Legs and Boosters.\r\n+^green;40%^reset; Mobility"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "メカ脚・ブースターの性能向上。\n+^green;40%^reset;機動力"
+    }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/gui/clearInputs/caption",
-      "value": "クリアな入力"
+      "value": "入力をクリア"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/gui/requestAllButOne/caption",
-      "value": "すべてを要求する-1"
+      "value": "1個残して取り寄せ"
     }
   ],
   [
@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/gui/requestOne/caption",
-      "value": "リクエストX"
+      "value": "X個取り寄せ"
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/gui/scrollArea/children/itemList/schema/listTemplate/itemName/value",
-      "value": "私を置き換える"
+      "value": "置換用テキスト"
     }
   ]
 ]

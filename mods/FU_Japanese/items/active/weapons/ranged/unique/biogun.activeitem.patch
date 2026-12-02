@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "骨形成生物兵器\n^yellow;バイオオイズ効果を発揮します。^reset;\n^green;スタンボール^reset;"
+      "value": "骨でできた生体兵器。\n^yellow;バイオウーズ効果を付与^reset;\n^green;狙いを付けられる気絶弾^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "バイオライフル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Bone-formed biological weapon.\r\n^yellow;Inflicts bio-ooze effect^reset;\r\n^green;Aimable stun-balls^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "骨でできた生体兵器。\n^yellow;バイオウーズ効果を付与^reset;\n^green;狙いを付けられる気絶弾^reset;"
     }
   ]
 ]

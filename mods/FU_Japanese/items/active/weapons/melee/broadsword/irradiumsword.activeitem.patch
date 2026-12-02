@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "イラジウムから鍛造。\n^cyan;放射線熱傷 ^reset;"
+      "value": "イラジウムを鍛えて作られた。\n^cyan;放射線熱傷を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "イラジウムブレード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Forged from irradium.\r\n^cyan;Inflicts Rad-Burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "イラジウムを鍛えて作られた。\n^cyan;放射線熱傷を付与^reset;"
     }
   ]
 ]

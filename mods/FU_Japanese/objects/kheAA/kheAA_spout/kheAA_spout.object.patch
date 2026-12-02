@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "液体を世界に注ぎます。\n^blue; 入力 ^white;1^blue; : ^white; スイッチをオフにします。\n^blue; 入力 ^white;2^blue; : ^white; アイテムネットワーク ^reset; 。"
+      "value": "ワールド内に液体を注ぎ出す。\n^blue;入力^white;1^blue;: ^white;オン/オフ切替\n^blue;入力^white;2^blue;: ^white;アイテムネットワーク^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "発声"
+      "value": "排出口"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Pours Liquids into the world.\r\n^blue;Input^white;1^blue;: ^white;On/Off Switch\r\n^blue;Input^white;2^blue;: ^white;item network^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ワールド内に液体を注ぎ出す。\n^blue;入力^white;1^blue;: ^white;オン/オフ切替\n^blue;入力^white;2^blue;: ^white;アイテムネットワーク^reset;"
     }
   ]
 ]

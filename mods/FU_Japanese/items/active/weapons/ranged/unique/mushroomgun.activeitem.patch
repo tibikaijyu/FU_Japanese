@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "小さな爆発的な仲間がこれを吐き出しました。\n^yellow;エリア - ダメージ武器、^cyan;フローラン^reset;^reset;"
+      "value": "小さくて爆発する仲間たちが、これから飛び出す。\n^yellow;範囲ダメージ武器、^cyan;フローラン^reset;^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "菌類銃"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Tiny little explosive buddies spew out of this thing.\r\n^yellow;Area-Damage weapon, ^cyan;Floran^reset;^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "小さくて爆発する仲間たちが、これから飛び出す。\n^yellow;範囲ダメージ武器、^cyan;フローラン^reset;^reset;"
     }
   ]
 ]

@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "廃止"
+      "value": "オブリテレーター"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Definitely not office-safe.\r\n^cyan;Reduces defenses of target^reset;\r\n^#e43774;Energy^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "オフィスセーフではない。\n^cyan;ターゲットの防御を減らす^reset;\n^#e43774;エネルギー^reset;"
     }
   ]
 ]

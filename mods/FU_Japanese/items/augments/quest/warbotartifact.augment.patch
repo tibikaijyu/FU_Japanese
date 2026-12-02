@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/augment/displayName",
-      "value": "チップをターゲットにする"
+      "value": "照準チップ"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^green;+3%^reset;クリティカル チャンス\n^green;+20%^reset;クリティカルダメージ"
+      "value": "^green;+3%^reset; クリティカル率\n^green;+20%^reset; クリティカルダメージ"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ハイパーターゲティングチップ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^green;+3%^reset; Crit Chance\r\n^green;+20%^reset; Crit Damage"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^green;+3%^reset; クリティカル率\n^green;+20%^reset; クリティカルダメージ"
     }
   ]
 ]

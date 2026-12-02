@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "霊としての幽霊。\n^cyan;カリジンガスの影響^reset;"
+      "value": "亡霊のように不気味。\n^cyan;暗黒ガスを付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ファンタズムグレートブレード"
+      "value": "幻影の大剣"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ghostly as a spirit.\r\n^cyan;Inflicts Caliginous Gas^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "亡霊のように不気味。\n^cyan;暗黒ガスを付与^reset;"
     }
   ]
 ]

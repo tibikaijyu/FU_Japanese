@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "これが、キネティックライフル技術の頂点です。\n^yellow;極限火率^reset;"
+      "value": "運動エネルギー式ライフル技術の頂点。\n^yellow;極めて高い連射速度^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "粉砕機"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "This is the pinnacle of kinetic rifle technology.\r\n^yellow;Extreme Fire Rate^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "運動エネルギー式ライフル技術の頂点。\n^yellow;極めて高い連射速度^reset;"
     }
   ]
 ]

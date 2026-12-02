@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "凍えるような死の冷静な感触。\n^cyan;凍結に影響を及ぼす^reset;"
+      "value": "凍てつく死の、冷ややかな感触。\n^cyan;凍結を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "いそげん羽根"
+      "value": "アイソジェン・ルインブレード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The chilling touch of frosty death.\r\n^cyan;Inflicts Freezing^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "凍てつく死の、冷ややかな感触。\n^cyan;凍結を付与^reset;"
     }
   ]
 ]

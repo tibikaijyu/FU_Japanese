@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "前腕に取り付けられます。 火が燃え盛る。\n^yellow;「火炎放射器」と「マシンピストル」をセットボーナスとしてカウント^reset;"
+      "value": "前腕に装着する。焼夷弾を発射。\n^yellow;セットボーナスでは「火炎放射器」と「マシンピストル」として扱われる^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "^orange; 武器大砲(発射)^reset;"
+      "value": "^orange;アームキャノン（炎）^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Attaches to the forearm. Fires incendiary blasts.\r\n^yellow;Counts as 'flamethrower' and 'machinepistol' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "前腕に装着する。焼夷弾を発射。\n^yellow;セットボーナスでは「火炎放射器」と「マシンピストル」として扱われる^reset;"
     }
   ]
 ]

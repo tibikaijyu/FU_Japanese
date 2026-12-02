@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "最近、フローランの集団でスパイをしていたときに、驚くべき発見がもたらされました。 フローラン戦士の列が並んでいた十分正常だった彼らが破壊した武器ではなかった一つには武器の配列があったいくつかの技術レベルは想定よりも高い"
+      "value": "最近、フローランの集団を偵察していて、恐ろしい発見をした。戦士たちが一列に並ぶのは普通の光景だった。異常なのは、手にした武器だ。まず、武器の種類が、想定されるより数段階も高い技術水準だった。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/contentPages/1",
-      "value": "二番目は、より厳しい認識でした:武器は彼らの強力な太ももによって操作されていた。 一つは通常のディスク給電機銃のようで、アコーディオンポンプ装置によって作動していた。 二つ目は威圧的で銃撃戦の様相を呈し"
+      "value": "そして、さらに恐ろしい事実は、武器が強靱な太ももで操作されていたことだ。一つは普通の円盤式弾倉の機関銃に見え、蛇腹のポンプ装置で作動していた。二つ目は、さらに威圧的で、散弾の"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/contentPages/2",
-      "value": "シェルが膨らんでカカシの標的にペイロード全体を散乱させるまで もっとも恐ろしかったのが大砲だった。 丸いショットしか撮れなかったとしても、まるで空気のようにトウモロコシ畑全体を切り抜けました。"
+      "value": "薬莢のような形をしていた。それが膨らみ、ついには大きな破裂音とともに、中身をすべてカカシの標的へ飛ばした。だが、最も恐ろしいのは大砲だった。球形の砲弾しか撃たないにしても、トウモロコシ畑全体を、まるで空気のように貫いたのだ。"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/contentPages/3",
-      "value": "偵察船に退却することは決して静かではなく、彼らの兵器テストの音が鳴り響き、空気を揺さぶり、そして私の存在を揺さぶる。 ジャングル小屋を無事に視界から出ていったのは、私が駐車スペースを空けていたクリアリングにたどり着いた時で、駐車スペースの選択がひどい間違いであることが明らかになったからです。 暴走した砲弾でくぼんでしっかりと破滅させました\n彼女のシステムのいくつかは損傷した軌道エンジンはほとんど危機的だった 私はこの惑星から逃げるときに、私のBitching Bettyユニットから発砲警告が鳴ります。 だが、シャトルは損傷がひどく、のろのろとした回避しかできない。船に命中しないでくれと、声に出して祈る。犠牲装甲は、既にひしゃげた、とてつもなく高価な塊になっていた。"
+      "value": "偵察船へ退く間も、静かではいられなかった。兵器試験の音が鳴り響き、空気も、私という存在さえも震わせていた。ジャングルの小屋が無事に視界から消え、シャトルを止めた空き地へ着いて初めて、駐機場所の選択が大間違いだったと分かった。私のシャトルは、流れ砲弾でへこみ、ひどく破壊され、\n複数の系統が損傷し、軌道用エンジンは特に致命傷に近かった。この呪われた惑星を逃れる間も、Bitching Bettyユニットが飛来弾の警告を鳴らした。だが、損傷がひどく、のろのろした回避しかできない。命中しないでくれと声に出して祈る。犠牲装甲は、すでにひしゃげた、とてつもなく高価な塊になっていた。"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/contentPages/4",
-      "value": "突然、ふくらはぎ! 船の底にくさびていた砲弾が重力の力を与え、少しの重さを解放した。 今、茶色のジャンプスーツが要る。 CentCommがこの新しい狂った種類の武器を調査する意志があることを、私は願うしかない。"
+      "value": "突然、機体ががくんと揺れた！ 船底に食い込んでいた砲弾が重力に負けて落ち、少し軽くなったのだ。もう、茶色のジャンプスーツが必要だ。中央司令部が、この新しい狂気の兵器を調べてくれることを祈るしかない……。"
     }
   ],
   [
@@ -81,6 +81,18 @@
       "op": "replace",
       "path": "/title",
       "value": "フローラン兵器の研究"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/3",
+      "value": "Retreating to my scout ship wasn't going to be a quiet thing for sure, the sound of their weapon tests ringing out, rocking the air, and shaking my very being. Leaving their jungle huts safely out of my sight, it was only upon reaching the clearing where I had parked my shuttle that it now became clear that my choice of parking spot was a dire mistake. My personal shuttle, dented and firmly smashed up by runaway cannonballs,\r\nseveral of her systems damaged, the orbital engines nearly critically so. As I flee this planet of the damned, projectile warnings ring out from my Bitching Betty unit. But my shuttle is too damaged for anything but the laziest of evasions, I pray aloud that my ship won't be struck; the ablative plating already having been crumpled into a very expensive ball."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/3",
+      "value": "偵察船へ退く間も、静かではいられなかった。兵器試験の音が鳴り響き、空気も、私という存在さえも震わせていた。ジャングルの小屋が無事に視界から消え、シャトルを止めた空き地へ着いて初めて、駐機場所の選択が大間違いだったと分かった。私のシャトルは、流れ砲弾でへこみ、ひどく破壊され、\n複数の系統が損傷し、軌道用エンジンは特に致命傷に近かった。この呪われた惑星を逃れる間も、Bitching Bettyユニットが飛来弾の警告を鳴らした。だが、損傷がひどく、のろのろした回避しかできない。命中しないでくれと声に出して祈る。犠牲装甲は、すでにひしゃげた、とてつもなく高価な塊になっていた。"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "規則的で危険。\n^cyan;+10%気絶^reset;"
+      "value": "威厳があり、危険だ。\n^cyan;気絶+10%^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ゴールデンモール"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Regal and dangerous.\r\n^cyan;+10% Stun^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "威厳があり、危険だ。\n^cyan;気絶+10%^reset;"
     }
   ]
 ]

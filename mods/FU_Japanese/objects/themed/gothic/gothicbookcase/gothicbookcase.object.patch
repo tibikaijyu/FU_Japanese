@@ -8,7 +8,19 @@
     {
       "op": "replace",
       "path": "/slimepersonDescription",
-      "value": " 「あやうく明日を望んでいましたが、あやうく借りようともしなかったのです。\n私の本から悲しみを克服し、失われたレノアへの悲しみを...」"
+      "value": " 「明日を切に待ち望み、書物に求めた慰めも、むなしかった。\n失ったレノアへの、この悲しみを鎮めるための慰めを…」"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/slimepersonDescription",
+      "value": " \"Eagerly I wished the morrow;—vainly I had sought to borrow\r\nFrom my books surcease of sorrow—sorrow for the lost Lenore...\""
+    },
+    {
+      "op": "replace",
+      "path": "/slimepersonDescription",
+      "value": " 「明日を切に待ち望み、書物に求めた慰めも、むなしかった。\n失ったレノアへの、この悲しみを鎮めるための慰めを…」"
     }
   ]
 ]

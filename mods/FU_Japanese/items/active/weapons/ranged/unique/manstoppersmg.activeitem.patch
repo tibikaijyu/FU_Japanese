@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "クラシックの後にスタイルがスマート弾薬で更新されます。\n^cyan;ホーミング弾丸^reset;"
+      "value": "古典的な外観にスマート弾薬を組み合わせ、現代化した。\n^cyan;追尾弾^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "BK12 男のストッパー"
+      "value": "BK12マンストッパー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Styled after the classics but updated with smart ammo.\r\n^cyan;Homing bullets^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "古典的な外観にスマート弾薬を組み合わせ、現代化した。\n^cyan;追尾弾^reset;"
     }
   ]
 ]

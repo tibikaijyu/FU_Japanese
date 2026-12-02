@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "寒い、殺人ツールを計算します。\n^cyan;ハンティング武器^reset;"
+      "value": "冷酷で計算高い、殺しの道具。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ザルチウムショートスピア"
+      "value": "ゼルケシウムのショートスピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Cold, calculating murder tool.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "冷酷で計算高い、殺しの道具。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

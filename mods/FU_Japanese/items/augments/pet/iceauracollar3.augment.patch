@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/collar/displayName",
-      "value": "アイスアウラIII"
+      "value": "氷オーラIII"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "あなたのペットは氷のオーラをゲット!\n^green;+60%^reset; 耐氷性"
+      "value": "あなたのペットは氷のオーラをゲット!\n^green;+60%^reset; 氷 耐性"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "アイスアウラカラーIII"
+      "value": "氷オーラの首輪III"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Your pet gets a ice aura!\r\n^green;+60%^reset; Ice Resistance"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "あなたのペットは氷のオーラをゲット!\n^green;+60%^reset; 氷 耐性"
     }
   ]
 ]

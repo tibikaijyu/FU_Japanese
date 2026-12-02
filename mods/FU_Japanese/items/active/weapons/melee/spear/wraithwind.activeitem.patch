@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "様々な金属をまぶした特別に設計されたスピア。\n^cyan; 毒を与える ^reset; 。\n^cyan; 狩猟武器^reset;。"
+      "value": "様々な金属をまぶした特別に設計されたスピア。\n^cyan;毒を付与^reset;.\n^cyan;狩猟武器^reset;."
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "レイスヴェールの槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A specially designed spear laced with various metals.\r\n^cyan;Inflicts Poisoned^reset;.\r\n^cyan;Hunting weapon^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "様々な金属をまぶした特別に設計されたスピア。\n^cyan;毒を付与^reset;.\n^cyan;狩猟武器^reset;."
     }
   ]
 ]

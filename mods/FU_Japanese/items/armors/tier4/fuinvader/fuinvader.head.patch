@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; ^cyan;ゆっくりと落ちる^reset;\n^yellow;^reset; 損傷x ^green;0.75^reset;\n^yellow;^reset; マグノルブ/エネルギー:損傷x^green;1.2^reset; そして+^green;5^reset;% クリティカルチャンス\n^yellow;^reset; ^cyan;免疫^reset;:原毒"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;ゆっくりと落ちる^reset;\n^yellow;^reset; 落下ダメージ x^green;0.75^reset;\n^yellow;^reset; マグノーブ/エネルギー: ダメージ x^green;1.2^reset; および +^green;5^reset;% クリティカル率\n^yellow;^reset; ^cyan;無効化^reset;:プロト毒"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "インベーダーバイザー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; ^cyan;Slowfall^reset;\r\n^yellow;^reset; Fall Damage x^green;0.75^reset;\r\n^yellow;^reset; Magnorbs/Energy: Damage x^green;1.2^reset; and +^green;5^reset;% Crit Chance\r\n^yellow;^reset; ^cyan;Immune^reset;: Proto-Poison"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;ゆっくりと落ちる^reset;\n^yellow;^reset; 落下ダメージ x^green;0.75^reset;\n^yellow;^reset; マグノーブ/エネルギー: ダメージ x^green;1.2^reset; および +^green;5^reset;% クリティカル率\n^yellow;^reset; ^cyan;無効化^reset;:プロト毒"
     }
   ]
 ]

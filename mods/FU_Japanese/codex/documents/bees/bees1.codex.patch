@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "トライコーダーにある 強化 文書 ビューアー を使用して、このコーデックスを表示します。"
+      "value": "トライコーダーの拡張古文書ビューアーを使って、この古文書を読んでください。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/longContentPages/0",
-      "value": "^orange;ゲノム^reset;\n\n六進体に似た数字と文字で構成される文字列で、F (F) の代わりに Z (Z) に移動します。0-35 代わりに 0-15 | 0-1295 代わりに 0-255 二つの文字を持つ\n\nゲノムは、各二つの文字がステータスの値を保持する(stats * 2の数)文字から構成されます。 そのようなペアはそれぞれ遺伝子と呼ばれます。 stat から string への変換方法が異なりますが、一般的なアイデアは次のとおりです。\n\n値 * 100-> char (0= 00, 12.95= ZZ, 2= 5J)\n\n以下は、統計とそのゲノムの例です。\n\nベース生産: 3 ドローンの靭性: 1 ドローンの繁殖率: 1 クイーンの繁殖率: 5 クイーンの寿命: 3 変異の機会: 1 ( 100 のうち)。\n\n最終ゲノム 030101050301HZ\n\n\n\n^orange;能力値^reset;\n\n-亜型:与えられた品種内でのミツバチの系統。 これらは通常、異なる生産出力または動作を持つ。\n- ベース生産: 100% のリソース生産は、他の修飾子を除けば効率が上がります。\n- ドローンのタフネス: 異なる女王、王妃の欠如、競争の戦いなど、ドローンが彼らを殺そうとする何かにどれだけ抵抗するか。\n- ドローンの繁殖率:ベースドローンの繁殖率。\n-クイーンブリーダーレート:ベースクイーンブリーダーレート。\n-女王の寿命:女王が死ぬ前に蜂の繁殖のダニの数(1295まで)。\n-突然変異の機会:突然変異が起こる可能性があります。 各増分 (math.floor(100/1295* 100*n)* 0.01) でジャンプします。 (例: '00': 0|'01': 0.07|'HZ': 49.96|'ZZ': 100)\n- 勤務時間: 昼行性、夜行性、そして両方。\n"
+      "value": "^orange;ゲノム^reset;\n\n十六進数に似た数字と文字の列だが、Fで終わらずZまで使う（0-15ではなく0-35。二文字なら0-255ではなく0-1295）。\n\nゲノムは（能力値の数 * 2）文字で構成され、二文字ごとに一つの能力値を記録する。この二文字の組を遺伝子と呼ぶ。能力値を文字列へ変換する方法は項目によって異なるが、基本的な考え方は次のとおり。\n\n値 * 100 -> 文字（0 = 00, 12.95 = ZZ, 2 = 5J）\n\n能力値と、それに対応するゲノムの例：\n\n基本生産量: 3, 雄バチの頑健さ: 1, 雄バチの繁殖速度: 1, 女王バチの繁殖速度: 5, 女王バチの寿命: 3, 突然変異確率: 1（100のうち）\n\n最終ゲノム: 030101050301HZ\n\n\n\n^orange;能力値^reset;\n\n-亜種：同じ蜂の品種に含まれる系統。通常、生産する物や行動が異なる。\n-基本生産量：巣の効率が100%の場合の資源生産量。他の補正は含めない。\n-雄バチの頑健さ：別の女王、女王の不在、競合する蜂との争いなど、命を奪う要因に雄バチがどれだけ耐えられるか。\n-雄バチの繁殖速度：雄バチの基本繁殖速度。\n-女王バチの繁殖速度：女王バチの基本繁殖速度。\n-女王バチの寿命：女王バチが死ぬまでの生産処理の回数（最大1295）。\n-突然変異確率：大きな突然変異が起こる確率。一段階ごとに（math.floor(100/1295*100*n)*0.01）ずつ変化する。（例：'00': 0 | '01': 0.07 | 'HZ': 49.96 | 'ZZ': 100）\n-活動時間：昼行性、夜行性、昼夜ともに活動する蜂がいる。\n"
     }
   ],
   [
@@ -44,7 +44,19 @@
     {
       "op": "replace",
       "path": "/title",
-      "value": "ミツバチゲノム"
+      "value": "蜂のゲノム"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/longContentPages/0",
+      "value": "^orange;Genomes^reset;\n\r\nA string composed of numbers and characters similar to hexidecimal, but going up to Z instead of F (0-35 instead of 0-15 | 0-1295 instead of 0-255 with two characters)\n\r\nA genome is composed of (number of stats * 2) characters, where every two characters store the value of a stat. Each such pair is called a gene. The way a stat is translated from stat to string varies, but here's the general idea:\n\r\nValue * 100 -> char (0 = 00, 12.95 = ZZ, 2 = 5J)\n\r\nHere is an example set of stats and their genome:\n\r\nBase Production: 3, Drone Toughness: 1, Drone Breed Rate: 1, Queen Breed Rate: 5, Queen Lifespan: 3, Mutation Chance: 1 (out of 100)\n\r\nFinal Genome: 030101050301HZ\n\n\r\n\r\n^orange;Stats^reset;\n\r\n-Subtype: A bee's strain within its given breed. These typically have different production output or behaviors.\r\n-Base Production: Resource production at 100% hive efficiency, excluding other modifiers.\r\n-Drone Toughness: How well do the drones resist anything that tries to kills them: different queen, lack of queen, rivalry fights, etc.\r\n-Drone Breed Rate: Base drone breeding rate.\r\n-Queen Breed Rate: Base queen breeding rate.\r\n-Queen Lifespan: How many bee production ticks before the queen dies (up to 1295).\r\n-Mutation Chance: Chance for a drastic mutation to occur. Jumps by (math.floor(100/1295*100*n)*0.01) each increment. (As example: '00': 0 | '01': 0.07 | 'HZ': 49.96 | 'ZZ': 100)\r\n-Work Time: Some bees are diurnal, some are nocturnal, some are both.\r\n"
+    },
+    {
+      "op": "replace",
+      "path": "/longContentPages/0",
+      "value": "^orange;ゲノム^reset;\n\n十六進数に似た数字と文字の列だが、Fで終わらずZまで使う（0-15ではなく0-35。二文字なら0-255ではなく0-1295）。\n\nゲノムは（能力値の数 * 2）文字で構成され、二文字ごとに一つの能力値を記録する。この二文字の組を遺伝子と呼ぶ。能力値を文字列へ変換する方法は項目によって異なるが、基本的な考え方は次のとおり。\n\n値 * 100 -> 文字（0 = 00, 12.95 = ZZ, 2 = 5J）\n\n能力値と、それに対応するゲノムの例：\n\n基本生産量: 3, 雄バチの頑健さ: 1, 雄バチの繁殖速度: 1, 女王バチの繁殖速度: 5, 女王バチの寿命: 3, 突然変異確率: 1（100のうち）\n\n最終ゲノム: 030101050301HZ\n\n\n\n^orange;能力値^reset;\n\n-亜種：同じ蜂の品種に含まれる系統。通常、生産する物や行動が異なる。\n-基本生産量：巣の効率が100%の場合の資源生産量。他の補正は含めない。\n-雄バチの頑健さ：別の女王、女王の不在、競合する蜂との争いなど、命を奪う要因に雄バチがどれだけ耐えられるか。\n-雄バチの繁殖速度：雄バチの基本繁殖速度。\n-女王バチの繁殖速度：女王バチの基本繁殖速度。\n-女王バチの寿命：女王バチが死ぬまでの生産処理の回数（最大1295）。\n-突然変異確率：大きな突然変異が起こる確率。一段階ごとに（math.floor(100/1295*100*n)*0.01）ずつ変化する。（例：'00': 0 | '01': 0.07 | 'HZ': 49.96 | 'ZZ': 100）\n-活動時間：昼行性、夜行性、昼夜ともに活動する蜂がいる。\n"
     }
   ]
 ]

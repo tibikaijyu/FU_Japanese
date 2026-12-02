@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "あなたのペットは氷のオーラをゲット!\n^green;+20%^reset; 耐氷性"
+      "value": "あなたのペットは氷のオーラをゲット!\n^green;+20%^reset; 氷 耐性"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "氷オーラの首輪 I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Your pet gets a ice aura!\r\n^green;+20%^reset; Ice Resistance"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "あなたのペットは氷のオーラをゲット!\n^green;+20%^reset; 氷 耐性"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset;ハンマー&大斧の習熟度:+^green;20^reset;%\n^yellow;^reset; +^green;20^reset;% ノックバック抵抗\n^yellow;^reset; 軸、両手メリー:+^green;3.5^reset;% 危機的状況と被害x^green;1.15^reset;\n^yellow;^reset; ^cyan;免疫^reset;スラッシュ、チル"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ハンマー・大斧習熟度+^green;20^reset;%\n^yellow;^reset; ノックバック耐性+^green;20^reset;%\n^yellow;^reset; 斧、両手近接武器: クリティカル率+^green;3.5^reset;%、ダメージ x^green;1.15^reset;\n^yellow;^reset; ^cyan;無効化^reset;: シャーベット状の雪、冷気"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "バトルトーテムマスク"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Hammer & Greataxe Mastery: +^green;20^reset;%\r\n^yellow;^reset; +^green;20^reset;% Knockback Resist\r\n^yellow;^reset; Axes, Two-handed Melee: +^green;3.5^reset;% Crit Chance, Damage x^green;1.15^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Slush, Chill"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ハンマー・大斧習熟度+^green;20^reset;%\n^yellow;^reset; ノックバック耐性+^green;20^reset;%\n^yellow;^reset; 斧、両手近接武器: クリティカル率+^green;3.5^reset;%、ダメージ x^green;1.15^reset;\n^yellow;^reset; ^cyan;無効化^reset;: シャーベット状の雪、冷気"
     }
   ]
 ]

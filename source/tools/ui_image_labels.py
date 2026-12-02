@@ -71,6 +71,38 @@ def cover_label(spec):
     return cover, label
 
 
+def button_group(entry):
+    """Compile one guarded bitmap-button replacement, including its caption."""
+    if entry['kind'] != 'button':
+        raise ValueError('Expected a button entry')
+    widget = entry['widget']
+    group = [{'op': 'test', 'path': pointer, 'value': value}
+             for pointer, value in entry['guards'].items()]
+    group.extend({'op': 'replace', 'path': widget + '/' + name, 'value': value}
+                 for name, value in entry['images'].items())
+    group.extend([{'op': 'add', 'path': widget + '/caption', 'value': entry['text']},
+                  {'op': 'add', 'path': widget + '/fontSize', 'value': entry.get('fontSize', 9)}])
+    return group
+
+
+def overlay_group(entry):
+    """Compile one reviewed overlay without reading or changing source assets."""
+    if entry['kind'] != 'overlays':
+        raise ValueError('Expected an overlay entry')
+    group = [{'op': 'test', 'path': pointer, 'value': value}
+             for pointer, value in entry['guards'].items()]
+    for spec in entry['labels']:
+        name = spec['name']
+        if not name.startswith('fuJapanese'):
+            raise ValueError('UI additions must use their own widget prefix')
+        cover, label = cover_label(spec)
+        for suffix, value in [('Cover', cover), ('Title', label)]:
+            pointer = entry['widget_root'] + '/' + spec.get(
+                'cover_name' if suffix == 'Cover' else 'label_name', name + suffix)
+            group.append({'op': 'add', 'path': pointer, 'value': value})
+    return group
+
+
 def build_patches(project, upstream):
     """Return (patches_by_asset, exact_group_manifest, scope_report).
 
@@ -104,30 +136,22 @@ def build_patches(project, upstream):
                 raise ValueError(f'Not a button: {asset} {widget}')
             if before.get('caption'):
                 raise ValueError(f'Button already has a text caption: {asset} {widget}')
-            for name, value in entry['images'].items():
-                mutations.append({'op': 'replace', 'path': widget + '/' + name, 'value': value})
-            mutations += [{'op': 'add', 'path': widget + '/caption', 'value': entry['text']},
-                          {'op': 'add', 'path': widget + '/fontSize', 'value': entry.get('fontSize', 9)}]
+            mutations = button_group(entry)[len(group):]
             display_paths.append(widget + '/caption')
             displayed_values.append(entry['text'])
         elif entry['kind'] == 'overlays':
             root = entry['widget_root']
             if not isinstance(get(original, root), dict):
                 raise ValueError(f'Not a widget group: {asset} {root}')
-            for spec in entry['labels']:
-                name = spec['name']
-                if not name.startswith('fuJapanese'):
-                    raise ValueError('UI additions must use their own widget prefix')
-                cover, label = cover_label(spec)
-                for suffix, value in [('Cover', cover), ('Title', label)]:
-                    pointer = root + '/' + spec.get('cover_name' if suffix == 'Cover' else 'label_name', name + suffix)
-                    if exists(original, pointer):
-                        raise ValueError(f'UI addition would overwrite an existing widget: {pointer}')
-                    mutations.append({'op': 'add', 'path': pointer, 'value': value})
-                    if suffix == 'Title':
-                        display_paths.append(pointer + '/value')
-                if spec.get('text'):
-                    displayed_values.append(spec['text'])
+            mutations = overlay_group(entry)[len(group):]
+            for mutation in mutations:
+                pointer, value = mutation['path'], mutation['value']
+                if exists(original, pointer):
+                    raise ValueError(f'UI addition would overwrite an existing widget: {pointer}')
+                if value['type'] == 'label':
+                    display_paths.append(pointer + '/value')
+                    if value['value']:
+                        displayed_values.append(value['value'])
         elif entry['kind'] == 'display_widget':
             # Used for the COMPLETE bitmap.  Lua still toggles the same widget
             # name and its existing visibility state; only its presentation is

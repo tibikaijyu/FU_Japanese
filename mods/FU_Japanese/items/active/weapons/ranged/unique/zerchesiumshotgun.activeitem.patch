@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "フリーズスラグミンス敵。\n^cyan;スローな敵^reset;"
+      "value": "凍てつくスラッグ弾で敵を粉砕する。\n^cyan;敵の動きを遅くする^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ツェルチウムショットガン"
+      "value": "ゼルケシウムのショットガン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Freezing slugs mince foes.\r\n^cyan;Slows enemies^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "凍てつくスラッグ弾で敵を粉砕する。\n^cyan;敵の動きを遅くする^reset;"
     }
   ]
 ]

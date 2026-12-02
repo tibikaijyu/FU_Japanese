@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; 拳: ダメージ x^green;1.15^reset;, +^green;3^reset;% クリティカルチャンス\n^yellow;^reset; +^green;50^reset;% ノックバック抵抗"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 拳: ダメージ x^green;1.15^reset;, +^green;3^reset;% クリティカルチャンス\n^yellow;^reset; +^green;50^reset;% ノックバック抵抗"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "プリムススカート"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Fists: Damage x^green;1.15^reset;, +^green;3^reset;% Crit Chance\r\n^yellow;^reset; +^green;50^reset;% Knockback Resist"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 拳: ダメージ x^green;1.15^reset;, +^green;3^reset;% クリティカルチャンス\n^yellow;^reset; +^green;50^reset;% ノックバック抵抗"
     }
   ]
 ]

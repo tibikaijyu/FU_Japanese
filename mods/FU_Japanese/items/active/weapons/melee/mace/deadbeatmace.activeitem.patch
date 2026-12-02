@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "重厚で重たい。\n^cyan;出血を引き起こす^reset;"
+      "value": "高密度で重く、殺傷力も高い。\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ジャンクメイス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Dense, deadly and heavy.\r\n^cyan;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "高密度で重く、殺傷力も高い。\n^cyan;出血を付与^reset;"
     }
   ]
 ]

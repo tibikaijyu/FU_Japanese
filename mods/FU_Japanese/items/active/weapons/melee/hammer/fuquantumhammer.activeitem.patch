@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "二つの宇宙をまたがります。 すごい。\n^red;ディールズ・フィジカル・ダメージ^reset;"
+      "value": "二つの宇宙にまたがって存在する。驚きだ。\n^red;物理ダメージを与える^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "量子ハンマー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Straddles two universes. Amazing.\r\n^red;Deals Physical Damage^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "二つの宇宙にまたがって存在する。驚きだ。\n^red;物理ダメージを与える^reset;"
     }
   ]
 ]

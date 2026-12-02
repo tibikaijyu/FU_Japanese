@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "非常に強力なビーム砲。\n^yellow; ヒットするものを全て割り出します。^reset;"
+      "value": "恐ろしく強力なビーム砲。\n^yellow;命中したものをことごとく破壊する。^reset;"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "現存する二番目に強力なビームキャノン。\n^yellow; デシメーション率を改善。^reset;"
+      "value": "現存する中で二番目に強力なビーム砲。\n^yellow;殲滅率が向上。^reset;"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "ドミナス・スマスター"
+      "value": "ドミナス・スマッシャー"
     }
   ],
   [
@@ -69,6 +69,42 @@
       "op": "replace",
       "path": "/upgradeParameters2/shortdescription",
       "value": "デウス・スマッシャー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A hellishly powerful beam cannon.\r\n^yellow;Will decimate anything it hits.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "恐ろしく強力なビーム砲。\n^yellow;命中したものをことごとく破壊する。^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "The second-most powerful beam cannon in existence.\r\n^yellow;Improved decimation ratio.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "現存する中で二番目に強力なビーム砲。\n^yellow;殲滅率が向上。^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters2/description",
+      "value": "The most powerful beam cannon in existence.\r\n^yellow;Why kill mortals when you can kill Gods?^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters2/description",
+      "value": "現存する最も強力なビームキャノン。\n^yellow; あなたが神を殺すことができるとき、なぜ人を殺すのですか?^reset;"
     }
   ]
 ]

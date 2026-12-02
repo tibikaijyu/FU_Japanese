@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "あなたは行って、さらに良くしました。\n^yellow;高効率^reset;"
+      "value": "さらに改良を加えた。\n^yellow;高効率^reset;"
     }
   ],
   [
@@ -45,6 +45,30 @@
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
       "value": "^cyan;頼りになる人^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "You've gone and made it even better.\r\n^yellow;High efficiency^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "さらに改良を加えた。\n^yellow;高効率^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A highly overtuned energy rifle with a plain steel body.\r\n^yellow;High efficiency^reset;\r\n^yellow;Counts as 'Energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "スチール製のボディーを持つ高オーバーチューンエネルギーライフル。\n^yellow;高効率^reset;\n^yellow;セットボーナスの「エナジー」としてカウントします。^reset;"
     }
   ]
 ]

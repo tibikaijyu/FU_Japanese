@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "真にインスピレーションを受けたクラシック。 懐かしさを感じなさい。\n^cyan;スタンの敵^reset;\n^#e43774;不可視発射体^reset;"
+      "value": "ひらめきから生まれた名作。懐かしさを味わおう。\n^cyan;敵を気絶させる^reset;\n^#e43774;見えない弾^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "クラシックザッパー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A truly inspired classic. Feel the nostalgia.\r\n^cyan;Stuns enemies^reset;\r\n^#e43774;Invisible projectiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ひらめきから生まれた名作。懐かしさを味わおう。\n^cyan;敵を気絶させる^reset;\n^#e43774;見えない弾^reset;"
     }
   ]
 ]

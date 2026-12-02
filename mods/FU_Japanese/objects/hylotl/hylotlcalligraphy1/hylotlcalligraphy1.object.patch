@@ -8,7 +8,19 @@
     {
       "op": "replace",
       "path": "/slimepersonDescription",
-      "value": "古代の池のそば\nカエルが水に入る\n騒々しい「プロップ!"
+      "value": "古池のほとり\n蛙が水に入る\n「ぽちゃん！」と大きな音"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/slimepersonDescription",
+      "value": "By the ancient pond\r\nA frog enters the water\r\nWith a noisy \"plop!\""
+    },
+    {
+      "op": "replace",
+      "path": "/slimepersonDescription",
+      "value": "古池のほとり\n蛙が水に入る\n「ぽちゃん！」と大きな音"
     }
   ]
 ]

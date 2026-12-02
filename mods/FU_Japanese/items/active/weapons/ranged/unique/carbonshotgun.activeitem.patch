@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "S-martのラインのトップ。\n^cyan;スタンの敵^reset;"
+      "value": "S-martの最上級モデル。\n^cyan;敵を気絶させる^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Sマート特別"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "S-mart's top of the line.\r\n^cyan;Stuns enemies^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "S-martの最上級モデル。\n^cyan;敵を気絶させる^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "銀河間法則の違反を避ける、ユニークなバイオ武器。\n^cyan;ターゲットの癒しを軽減します。 30%^reset;. (10s)"
+      "value": "銀河間法に抵触しない、一風変わった生物兵器。\n^cyan;標的の回復量を30%減少^reset;。（10秒）"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "クワイタスのピストル"
+      "value": "クワイエタスのピストル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A unique flavor of bioweapon that avoids violations of intergalactic law.\r\n^cyan;Reduces healing on targets by 30%^reset;. (10s)"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "銀河間法に抵触しない、一風変わった生物兵器。\n^cyan;標的の回復量を30%減少^reset;。（10秒）"
     }
   ]
 ]

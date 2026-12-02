@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "凍えるような脅威に満ちている。\n^cyan;スローな敵^reset;"
+      "value": "凍えるような脅威に満ちている。\n^cyan;敵の動きを遅くする^reset;"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ザルチウムボウ"
+      "value": "ゼルケシウムの弓"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Full of frosty menace.\r\n^cyan;Slows enemies^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "凍えるような脅威に満ちている。\n^cyan;敵の動きを遅くする^reset;"
     }
   ]
 ]

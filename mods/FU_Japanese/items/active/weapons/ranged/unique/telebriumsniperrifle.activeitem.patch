@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "痛いラウンドはピンチで便利です。\n^cyan;速い発射体^reset;"
+      "value": "毒弾は、いざというときに役立つ。\n^cyan;弾速が速い^reset;"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "テレブリア狙撃ライフル"
+      "value": "テレブリアム狙撃ライフル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Poisonous rounds are handy in a pinch.\r\n^cyan;Fast projectiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "毒弾は、いざというときに役立つ。\n^cyan;弾速が速い^reset;"
     }
   ]
 ]

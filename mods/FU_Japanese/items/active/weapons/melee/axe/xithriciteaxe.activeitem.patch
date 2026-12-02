@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "星の物質。\n^cyan;マイナーな脆弱性に影響を及ぼす^reset;"
+      "value": "星の物質。\n^cyan;軽度の脆弱を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "宇宙軸"
+      "value": "宇宙の斧"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The stuff of stars.\r\n^cyan;Inflicts Minor Vulnerability^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "星の物質。\n^cyan;軽度の脆弱を付与^reset;"
     }
   ]
 ]

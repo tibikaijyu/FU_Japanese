@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "あなたの友人を突っ込む準備ができて、ハーネスカオス。\n^cyan;ハンティング武器^reset;"
+      "value": "制御された混沌。友人を突く準備は万端。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "アテローム・スピア"
+      "value": "エーテリウムの槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Harnessed chaos, ready to poke your friends.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "制御された混沌。友人を突く準備は万端。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

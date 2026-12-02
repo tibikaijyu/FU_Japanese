@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "陽気な小さなメイキングデバイス。 子供を捨てなさい。\n^cyan;フローラン^reset;"
+      "value": "陽気で小さな、相手を切り刻む道具。子供の中へ入れないこと。\n^cyan;フローラン^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "骨芽"
+      "value": "骨の棘"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A cheery little maiming device. Keep out of children.\r\n^cyan;Floran^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "陽気で小さな、相手を切り刻む道具。子供の中へ入れないこと。\n^cyan;フローラン^reset;"
     }
   ]
 ]

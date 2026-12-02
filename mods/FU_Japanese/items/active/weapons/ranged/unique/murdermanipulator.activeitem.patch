@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "殺人者マニピュレータ"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A repurposed manipulator. This one murders! Yay!\r\n^cyan;Floran^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "リユースされたマニピュレーター。 これは殺人です! やった!\n^cyan;フローラン^reset;"
+    }
   ]
 ]

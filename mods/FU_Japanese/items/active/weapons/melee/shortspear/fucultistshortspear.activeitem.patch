@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "紛れもなく素晴らしく、陽気。\n^cyan;出血を引き起こす^reset;\n^cyan;ハンティング武器^reset;"
+      "value": "紛れもなく素晴らしく、陽気。\n^cyan;出血を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "カルティストの短剣"
+      "value": "カルト信者の短槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Unmistakably wonderful and cheery.\r\n^cyan;Inflicts bleeding^reset;\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "紛れもなく素晴らしく、陽気。\n^cyan;出血を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/apexDescription",
-      "value": "いつも気をつけて。"
+      "value": "常に見張っている。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/avianDescription",
-      "value": "モンスターは飛べないかぎり、チャンスを逃さない。"
+      "value": "飛べるモンスターでなければ、まったく勝ち目がない。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "基地損傷:なし\n火率:0.1\nショット当たりのエネルギー: 1\n特別 ^orange;弱い敵^reset;"
+      "value": "基礎ダメージ: なし\n発射レート: 0.1\n一発あたりのエネルギー: 1\n特殊効果: ^orange;敵を弱体化^reset;"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/glitchDescription",
-      "value": "慎重。 弟の警戒を乱さないようにしなさい。"
+      "value": "用心。兄弟の警戒の邪魔をしてはならない。"
     }
   ],
   [
@@ -92,7 +92,7 @@
     {
       "op": "replace",
       "path": "/novakidDescription",
-      "value": "これは確かにいくつかの損傷を行うことができるように見えます!"
+      "value": "こいつは、かなりのダメージを与えられそうだな！"
     }
   ],
   [
@@ -104,7 +104,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "クリッパータレット"
+      "value": "クリプラー・タレット"
     }
   ],
   [
@@ -117,6 +117,18 @@
       "op": "replace",
       "path": "/subtitle",
       "value": "自動基地防衛"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Base Damage: None\r\nFire Rate: 0.1\r\nEnergy per Shot: 1\r\nSpecial: ^orange;Weakens Foes^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "基礎ダメージ: なし\n発射レート: 0.1\n一発あたりのエネルギー: 1\n特殊効果: ^orange;敵を弱体化^reset;"
     }
   ]
 ]

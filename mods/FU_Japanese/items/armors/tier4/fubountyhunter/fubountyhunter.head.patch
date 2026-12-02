@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^cyan;免疫^reset; : カリジンガス\n^orange;ボーナス設定^reset;:\n^yellow;^reset; 損傷x ^green;0.12^reset;\n^yellow;^reset; 火炎放射器/ロケット発射器:損傷x^green;1.2^reset;"
+      "value": "^cyan;無効化^reset;：暗黒ガス\n^orange;セットボーナス^reset;：\n^yellow;^reset; 落下ダメージ x^green;0.12^reset;\n^yellow;^reset; 火炎放射器・ロケットランチャー：攻撃力 x^green;1.2^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "バウンティハンターヘルム"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Immune^reset;: Caliginous Gas\r\n^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Fall Damage x^green;0.12^reset;\r\n^yellow;^reset; Flamethrower/Rocket Launcher: Damage x^green;1.2^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;無効化^reset;：暗黒ガス\n^orange;セットボーナス^reset;：\n^yellow;^reset; 落下ダメージ x^green;0.12^reset;\n^yellow;^reset; 火炎放射器・ロケットランチャー：攻撃力 x^green;1.2^reset;"
     }
   ]
 ]

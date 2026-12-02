@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;12^reset;% エネルギー再生\n^yellow;^reset; ルナリ 武器: ダメージ x^green;1.15^reset;, +^green;4^reset;% クリティカルチャンス"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;12^reset;% エネルギー回復速度\n^yellow;^reset; ルナリ武器：ダメージ x^green;1.15^reset;、+^green;4^reset;% クリティカル率"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ルナリヘルム"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;12^reset;% Energy Regen\r\n^yellow;^reset; Lunari weapons: Damage x^green;1.15^reset;, +^green;4^reset;% Crit Chance"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;12^reset;% エネルギー回復速度\n^yellow;^reset; ルナリ武器：ダメージ x^green;1.15^reset;、+^green;4^reset;% クリティカル率"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "銀河間兵器法に反している。\n^yellow;エリア効果武器^reset;\n^green;放射線燃焼に影響を及ぼす^reset;"
+      "value": "銀河間兵器法に反している。\n^yellow;エリア効果武器^reset;\n^green;放射線熱傷を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "照射器"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Most certainly against intergalactic weapons laws.\r\n^yellow;Area-Effect weapon^reset;\r\n^green;Inflicts radiation burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "銀河間兵器法に反している。\n^yellow;エリア効果武器^reset;\n^green;放射線熱傷を付与^reset;"
     }
   ]
 ]

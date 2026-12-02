@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ブッシュで作られたアボリジニのデザイン。\n^cyan;ハンティング武器^reset;"
+      "value": "原野で作られた、先住民の意匠。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "木製ブーメランNPC"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An aboriginal design made in the bush.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "原野で作られた、先住民の意匠。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "宇宙塵を動力とする。\n^cyan;マイナーな脆弱性に影響を及ぼす^reset;"
+      "value": "宇宙塵を動力とする。\n^cyan;軽度の脆弱を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "宇宙ロングソード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Powered by cosmic dust.\r\n^cyan;Inflicts Minor Vulnerability^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "宇宙塵を動力とする。\n^cyan;軽度の脆弱を付与^reset;"
     }
   ]
 ]

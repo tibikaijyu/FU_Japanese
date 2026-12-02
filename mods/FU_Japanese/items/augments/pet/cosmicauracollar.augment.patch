@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "あなたのペットは宇宙のオーラを得る!\n^green;+20%^reset;宇宙抵抗"
+      "value": "あなたのペットは宇宙のオーラを得る!\n^green;+20%^reset; 宇宙 耐性"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "アウラコラー宇宙I"
+      "value": "宇宙オーラの首輪I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Your pet gets a cosmic aura!\r\n^green;+20%^reset; Cosmic Resistance"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "あなたのペットは宇宙のオーラを得る!\n^green;+20%^reset; 宇宙 耐性"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "奇妙にシーを形作った武器。\n^cyan;目標を遅くする^reset;"
+      "value": "シアンが形成した奇妙な武器。\n^cyan;標的を減速させる^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "シアンのアームブラスター"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A strange X'i-formed weapon.\r\n^cyan;Slows targets^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "シアンが形成した奇妙な武器。\n^cyan;標的を減速させる^reset;"
     }
   ]
 ]

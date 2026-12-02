@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/altAbility/name",
-      "value": "火花投手"
+      "value": "火花放射"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "プラズマエッジのメリークリーバー。\n^cyan;セットボーナスのプラズマ武器としてカウントします。^reset;\n^yellow;焼成現象^reset;"
+      "value": "プラズマの刃を持つ、近接戦用クリーバー。\n^cyan;セットボーナスではプラズマ武器として扱う^reset;\n^yellow;炎上を付与^reset;"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "プラズマ遮断装置"
+      "value": "ブリーチ・プラズマクリーバー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Plasma-edged melee cleaver.\r\n^cyan;Counts as plasma weapon for set bonuses^reset;\r\n^yellow;Inflicts Burning^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "プラズマの刃を持つ、近接戦用クリーバー。\n^cyan;セットボーナスではプラズマ武器として扱う^reset;\n^yellow;炎上を付与^reset;"
     }
   ]
 ]

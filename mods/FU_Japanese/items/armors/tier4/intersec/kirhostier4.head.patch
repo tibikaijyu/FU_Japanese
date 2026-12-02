@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; ライフル、ピストル、+^green;2^reset;% クリティカルチャンス、+^green;25^reset;% クリティカルダメージ"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; アサルトライフル, ピストル: +^green;2^reset;% クリティカル率, +^green;25^reset;% クリティカルダメージ"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "Intersecヘルメット"
+      "value": "インターセックのヘルメット"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Assault Rifle, Pistol: +^green;2^reset;% Crit Chance, +^green;25^reset;% Crit Damage"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; アサルトライフル, ピストル: +^green;2^reset;% クリティカル率, +^green;25^reset;% クリティカルダメージ"
     }
   ]
 ]

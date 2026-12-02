@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "スロットは一つだけ!\nアイテム-ネットワーク対応。"
+      "value": "スロットが一つだけの収納！\nアイテムネットワーク対応。"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/subtitle",
       "value": "スマートボックス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Storage with only one slot!\r\nItem-Network compatible."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "スロットが一つだけの収納！\nアイテムネットワーク対応。"
     }
   ]
 ]

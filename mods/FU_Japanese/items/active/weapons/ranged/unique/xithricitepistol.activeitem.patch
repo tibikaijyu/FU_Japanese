@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "シトリシテピストル"
+      "value": "ジスリサイトピストル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The cosmos right at your side.\r\n^cyan;Cosmic blasts^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "あなたの側にある宇宙。\n^cyan;コスミックブラスト^reset;"
     }
   ]
 ]

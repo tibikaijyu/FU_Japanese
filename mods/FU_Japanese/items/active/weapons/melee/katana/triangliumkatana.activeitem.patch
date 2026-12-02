@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "空気のように光、かみそりのように鋭利。\n^cyan; Massive 10 - コンボヒット!^reset;"
+      "value": "空気のように軽く、カミソリのように鋭い。\n^cyan;大迫力の10ヒットコンボ！^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "コウモリ"
+      "value": "トライアングリウムの刀"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Light as air, sharp as a razor.\r\n^cyan;Massive 10-hit combo!^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "空気のように軽く、カミソリのように鋭い。\n^cyan;大迫力の10ヒットコンボ！^reset;"
     }
   ]
 ]

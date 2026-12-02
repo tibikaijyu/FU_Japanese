@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "破壊的な長距離ライフル。\n^yellow;ピアスタイルは、範囲で損傷を増やします。^reset;\n^cyan; 効率的なオールトファイア ^reset;"
+      "value": "壊滅的な威力の長射程ライフル。\n^yellow;地形ブロックを貫通し、距離に応じてダメージ増加^reset;\n^cyan;効率的な副射撃^reset;"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "鉄砲"
+      "value": "レールガン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A devastating long-ranged rifle.\r\n^yellow;Pierces tiles, increases damage with range^reset;\r\n^cyan;Efficient alt-fire^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "壊滅的な威力の長射程ライフル。\n^yellow;地形ブロックを貫通し、距離に応じてダメージ増加^reset;\n^cyan;効率的な副射撃^reset;"
     }
   ]
 ]

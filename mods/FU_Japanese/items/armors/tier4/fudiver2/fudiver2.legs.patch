@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; ^cyan;水泳ブースト 2^reset;\n^yellow;^reset;海洋/潮水:+^green;4^reset;%危機の機会、損害x^green;1.15^reset;、+^green;5^reset;%速度。\n^yellow;^reset; ^cyan;免疫^reset;酸、毒、バイオオーズ、ガス、酸素"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;水泳強化 2^reset;\n^yellow;^reset; 海洋/タイドウォーター: +^green;4^reset;% クリティカル率, ダメージ x^green;1.15^reset;, +^green;5^reset;% 移動速度\n^yellow;^reset; ^cyan;無効化^reset;酸、毒、バイオウーズ、ガス、酸欠"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "クラケン・レギンス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; ^cyan;Swim Boost 2^reset;\r\n^yellow;^reset; Ocean/Tidewater: +^green;4^reset;% Crit Chance, Damage x^green;1.15^reset;, +^green;5^reset;% Speed\r\n^yellow;^reset; ^cyan;Immune^reset;: Acid, Poisoned, Bio-Ooze, Gas, Oxygen"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^cyan;水泳強化 2^reset;\n^yellow;^reset; 海洋/タイドウォーター: +^green;4^reset;% クリティカル率, ダメージ x^green;1.15^reset;, +^green;5^reset;% 移動速度\n^yellow;^reset; ^cyan;無効化^reset;酸、毒、バイオウーズ、ガス、酸欠"
     }
   ]
 ]

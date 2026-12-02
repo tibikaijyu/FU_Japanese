@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters3/shortdescription",
-      "value": "B-97 鉱夫^reset; ^green;^reset;"
+      "value": "B-97採掘機^reset; ^green;^reset;"
     }
   ],
   [
@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters4/shortdescription",
-      "value": "^cyan;C-7 鉱夫^reset; ^green;^reset;"
+      "value": "^cyan;C-7採掘機^reset; ^green;^reset;"
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters5/shortdescription",
-      "value": "^green;D4-B鉱山^reset; ^yellow;^reset;"
+      "value": "^green;D4-B採掘機^reset; ^yellow;^reset;"
     }
   ],
   [
@@ -92,7 +92,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters6/shortdescription",
-      "value": "^#ffc14e;KX-1 鉱夫^reset; ^yellow;^reset;"
+      "value": "^#ffc14e;KX-1採掘機^reset; ^yellow;^reset;"
     }
   ],
   [
@@ -104,7 +104,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters7/shortdescription",
-      "value": "^#f74eff;CT-4 鉱業大砲^reset; ^yellow; ^reset;"
+      "value": "^#f74eff;CT-4採掘砲^reset; ^yellow; ^reset;"
     }
   ],
   [
@@ -117,6 +117,18 @@
       "op": "replace",
       "path": "/upgradeParameters8/shortdescription",
       "value": "^#f74eff;CT-4マイニングキャノン^#f74eff;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A neat little mining weapon. Does a bit of damage, too.\r\nUpgrade using your ^orange;Tricorder^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "小さな小さな採掘用の武器。 少しのダメージも与えます。\n^orange;トライコーダー^reset; を使ってアップグレードします。"
     }
   ]
 ]

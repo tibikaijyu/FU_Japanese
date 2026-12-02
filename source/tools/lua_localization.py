@@ -192,6 +192,66 @@ def run_lua(lua, source, name, execute=False, result_global=None):
         lua.lua_close(state)
 
 
+def render_literals(original_raw, asset, records, translated):
+    """Render the pinned selection, retaining every nonselected source token."""
+    original = original_raw.decode('utf-8-sig')
+    digest = hashlib.sha256(original_raw).hexdigest()
+    tokens = {t['start']: t for t in string_tokens(original)}
+    edits, untranslated = [], []
+    for r in records:
+        if r['asset'] != asset or digest != r['upstream_sha256']:
+            raise ValueError('Upstream hash or asset mismatch: ' + asset)
+        token = tokens.get(r['start'])
+        if not token or token['end'] != r['end'] or token['source'] != r['source']:
+            raise ValueError('Literal manifest mismatch: ' + r['id'])
+        target = translated.get(r['source'])
+        connector = r['source'] == ' of ' and target == ' / '
+        if not isinstance(target, str) or target == r['source'] or (not connector and not re.search(r'[\u3040-\u30ff\u3400-\u9fff]', target)):
+            untranslated.append({'asset': asset, 'id': r['id'], 'source': r['source']})
+            continue
+        if COLOR.findall(r['source']) != COLOR.findall(target):
+            raise ValueError('Changed color tags: ' + r['source'])
+        if FORMAT.findall(r['source']) != FORMAT.findall(target):
+            raise ValueError('Changed Lua format specifiers: ' + r['source'])
+        if r['source'].count('\n') != target.count('\n'):
+            raise ValueError('Changed display line breaks: ' + r['source'])
+        edits.append((r['start'], r['end'], quote_lua(target)))
+    chunks, cursor = [], 0
+    for start, end, replacement in sorted(edits):
+        if start < cursor:
+            raise ValueError('Overlapping Lua literal selections')
+        chunks.extend([original[cursor:start], replacement])
+        cursor = end
+    chunks.append(original[cursor:])
+    patched = ''.join(chunks)
+    old_tokens, new_tokens = list(string_tokens(original)), list(string_tokens(patched))
+    if len(old_tokens) != len(new_tokens):
+        raise ValueError('Lua token count changed')
+    selected_starts = {start for start, _, _ in edits}
+    old_cursor = new_cursor = 0
+    for a, b in zip(old_tokens, new_tokens):
+        if original[old_cursor:a['start']] != patched[new_cursor:b['start']]:
+            raise ValueError('Nonliteral Lua source changed: ' + asset)
+        if a['start'] not in selected_starts and a['raw'] != b['raw']:
+            raise ValueError('Nonselected Lua string changed: ' + asset)
+        old_cursor, new_cursor = a['end'], b['end']
+    if original[old_cursor:] != patched[new_cursor:]:
+        raise ValueError('Trailing Lua code changed')
+    return patched, edits, untranslated
+
+
+def display_hook_source(original_raw, source, hook):
+    if hashlib.sha256(original_raw).hexdigest() != hook['upstream_sha256']:
+        raise ValueError('Upstream dynamic-hook hash mismatch: ' + hook['asset'])
+    for r in hook['replacements']:
+        if source.count(r['old']) != r['count']:
+            raise ValueError('Dynamic display edit mismatch: ' + hook['asset'] + ' ' + r['old'])
+        source = source.replace(r['old'], r['new'])
+    if hook['require_helper']:
+        source = 'require "/fujp/lua_display.lua"\n' + source
+    return source
+
+
 def apply_display_hooks(upstream, project, output, lua, report):
     hook_path = project/'source/lua_dynamic_hooks.json'
     if not hook_path.exists(): return
@@ -202,17 +262,10 @@ def apply_display_hooks(upstream, project, output, lua, report):
         asset = file['asset']
         upstream_raw = (upstream/asset).read_bytes()
         digest = hashlib.sha256(upstream_raw).hexdigest()
-        if digest != file['upstream_sha256']:
-            raise ValueError('Upstream dynamic-hook hash mismatch: '+asset)
         dest = output/asset
         source = dest.read_bytes().decode('utf-8') if dest.exists() else upstream_raw.decode('utf-8-sig')
-        for r in file['replacements']:
-            if source.count(r['old']) != r['count']:
-                raise ValueError('Dynamic display edit mismatch: '+asset+' '+r['old'])
-            source = source.replace(r['old'],r['new'])
-            count += r['count']
-        if file['require_helper']:
-            source = 'require "/fujp/lua_display.lua"\n' + source
+        source = display_hook_source(upstream_raw, source, file)
+        count += sum(r['count'] for r in file['replacements'])
         run_lua(lua, source, '@localized/'+asset)
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_bytes(source.encode('utf-8'))
@@ -227,19 +280,9 @@ def apply_display_hooks(upstream, project, output, lua, report):
         report['files'].append({'asset':helper_dest.relative_to(output).as_posix(), 'literals':0,
                                 'localized_sha256':hashlib.sha256(helper_path.read_bytes()).hexdigest(),
                                 'new_support_module':True})
-    dictionaries = json.loads((project/'source/lua_dynamic_translations.json').read_text())
-    # Pet mood strings may have been saved before installation. Localize the
-    # displayed copy using the same already validated JSON translations.
-    inherited_statuses = 0
-    catalog = project/'source/translated_catalog.jsonl'
-    if catalog.exists():
-        for line in catalog.read_text().splitlines():
-            r = json.loads(line)
-            if r['asset'] == 'monsters/statuses.config':
-                dictionaries['labels'][r['source']] = r['translation']
-                inherited_statuses += 1
+    dictionaries, inherited_statuses = dynamic_dictionary(project)
     dictionary_path = output/'fujp/lua_display.config'
-    dictionary_path.write_text(json.dumps(dictionaries,ensure_ascii=False,indent=2)+'\n')
+    dictionary_path.write_bytes(dictionary_bytes(dictionaries))
     report['support_assets'] = [{'asset':'fujp/lua_display.config',
                                 'sha256':hashlib.sha256(dictionary_path.read_bytes()).hexdigest()}]
     report['display_boundary_edits'] = count
@@ -247,6 +290,53 @@ def apply_display_hooks(upstream, project, output, lua, report):
     report['display_aliases'] = sum(len(v) for v in dictionaries.values())
     report['inherited_validated_pet_status_fields'] = inherited_statuses
     report['non_display_logic_edits'] = 0
+
+
+def dynamic_dictionary(project):
+    """Compose the display aliases and current canonical pet-status text."""
+    project = Path(project)
+    dictionaries = json.loads((project/'source/lua_dynamic_translations.json').read_text(encoding='utf-8'))
+    # Pet mood strings may have been saved before installation. Localize the
+    # displayed copy using the same already validated JSON translations.
+    inherited_statuses = 0
+    catalog = project/'source/translated_catalog.jsonl'
+    if catalog.exists():
+        for line in catalog.read_text(encoding='utf-8').splitlines():
+            r = json.loads(line)
+            if r['asset'] == 'monsters/statuses.config':
+                dictionaries['labels'][r['source']] = r['translation']
+                inherited_statuses += 1
+    if (not isinstance(dictionaries, dict) or set(dictionaries) != {'labels', 'bee_subtypes'}
+            or any(not isinstance(values, dict) or any(not isinstance(k, str) or not isinstance(v, str)
+                                                      for k, v in values.items())
+                   for values in dictionaries.values())):
+        raise ValueError('Invalid generated Lua display dictionary')
+    return dictionaries, inherited_statuses
+
+
+def dictionary_bytes(dictionaries):
+    return (json.dumps(dictionaries, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
+
+
+def build_dictionary_only(project, output, report_path):
+    """Generate a fresh dictionary candidate without rewriting prior evidence."""
+    project, output, report_path = Path(project), Path(output), Path(report_path)
+    destination = output/'fujp/lua_display.config'
+    if report_path.exists() or destination.exists():
+        raise ValueError('Use fresh dictionary output and report paths')
+    dictionaries, inherited = dynamic_dictionary(project)
+    raw = dictionary_bytes(dictionaries)
+    inputs = [project/'source/lua_dynamic_translations.json', project/'source/translated_catalog.jsonl']
+    report = dict(asset='fujp/lua_display.config', fields=sum(map(len, dictionaries.values())),
+                  inherited_status_fields=inherited, sha256=hashlib.sha256(raw).hexdigest(),
+                  inputs={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in inputs},
+                  scope='Only the generated display dictionary; no Lua, full build or game run')
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    destination.write_bytes(raw)
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    report_path.write_bytes(dictionary_bytes(report))
+    print(json.dumps(report, ensure_ascii=False))
+    return destination
 
 
 DISPLAY_HELPER_SOURCES = (
@@ -298,6 +388,8 @@ def build(upstream, project, output, machine=None):
     translated = json.loads((project/'source/lua_translations.json').read_text())
     if machine:
         merged = json.loads(Path(machine).read_text()); merged.update(translated); translated = merged
+    from lua_literal_semantic_review import current_translations
+    translated = current_translations(project, translated)
     grouped = collections.defaultdict(list)
     for record in manifest['selected']: grouped[record['asset']].append(record)
     if output.exists():
@@ -312,48 +404,11 @@ def build(upstream, project, output, machine=None):
               'validation': 'Pinned hash, exact literal selection, unchanged nonselected source, Lua syntax, color/format tokens'}
     for asset, records in sorted(grouped.items()):
         original_raw = (upstream/asset).read_bytes()
-        original = original_raw.decode('utf-8-sig')
         digest = hashlib.sha256(original_raw).hexdigest()
-        tokens = {t['start']: t for t in string_tokens(original)}
-        edits = []
-        for r in records:
-            if digest != r['upstream_sha256']: raise ValueError('Upstream hash mismatch: '+asset)
-            token = tokens.get(r['start'])
-            if not token or token['end'] != r['end'] or token['source'] != r['source']:
-                raise ValueError('Literal manifest mismatch: '+r['id'])
-            target = translated.get(r['source'])
-            connector = r['source'] == ' of ' and target == ' / '
-            if not isinstance(target, str) or target == r['source'] or (not connector and not re.search(r'[\u3040-\u30ff\u3400-\u9fff]', target)):
-                report['untranslated'].append({'asset':asset, 'id':r['id'], 'source':r['source']})
-                continue
-            if COLOR.findall(r['source']) != COLOR.findall(target):
-                raise ValueError('Changed color tags: '+r['source'])
-            if FORMAT.findall(r['source']) != FORMAT.findall(target):
-                raise ValueError('Changed Lua format specifiers: '+r['source'])
-            if r['source'].count('\n') != target.count('\n'):
-                raise ValueError('Changed display line breaks: '+r['source'])
-            edits.append((r['start'], r['end'], quote_lua(target)))
-        chunks, cursor = [], 0
-        for start, end, replacement in sorted(edits):
-            if start < cursor: raise ValueError('Overlapping Lua literal selections')
-            chunks.extend([original[cursor:start], replacement]); cursor = end
-        chunks.append(original[cursor:])
-        patched = ''.join(chunks)
-        # Reconstruct the unlocalized file by replacing approved output tokens
-        # with their exact original tokens; catches accidental nonstring edits.
-        old_tokens = list(string_tokens(original)); new_tokens = list(string_tokens(patched))
-        if len(old_tokens) != len(new_tokens): raise ValueError('Lua token count changed')
-        selected_starts = {start for start, _, _ in edits}
-        old_cursor = new_cursor = 0
-        for a, b in zip(old_tokens, new_tokens):
-            if original[old_cursor:a['start']] != patched[new_cursor:b['start']]:
-                raise ValueError('Nonliteral Lua source changed: '+asset)
-            if a['start'] not in selected_starts and a['raw'] != b['raw']:
-                raise ValueError('Nonselected Lua string changed: '+asset)
-            old_cursor, new_cursor = a['end'], b['end']
-        if original[old_cursor:] != patched[new_cursor:]: raise ValueError('Trailing Lua code changed')
+        patched, edits, untranslated = render_literals(original_raw, asset, records, translated)
+        report['untranslated'].extend(untranslated)
         try:
-            run_lua(lua, original, '@upstream/'+asset)
+            run_lua(lua, original_raw.decode('utf-8-sig'), '@upstream/'+asset)
             run_lua(lua, patched, '@localized/'+asset)
         except ValueError as e:
             report['syntax_errors'].append({'asset':asset, 'error':str(e)})
@@ -377,6 +432,7 @@ def main():
     a = sub.add_parser('inventory'); a.add_argument('--upstream', required=True); a.add_argument('--project', required=True)
     a = sub.add_parser('build'); a.add_argument('--upstream', required=True); a.add_argument('--project', required=True); a.add_argument('--output', required=True); a.add_argument('--machine')
     a = sub.add_parser('helper'); a.add_argument('--project', required=True); a.add_argument('--output', required=True); a.add_argument('--lua-library', type=Path)
+    a = sub.add_parser('dictionary'); a.add_argument('--project', required=True); a.add_argument('--output', required=True); a.add_argument('--report', required=True)
     args = p.parse_args()
     if args.command == 'inventory':
         records = inventory(Path(args.upstream)); candidates = [r for r in records if is_candidate(r)]
@@ -387,6 +443,8 @@ def main():
         print(json.dumps({'files':len({r['asset'] for r in records}), 'literals':len(records), 'candidates':len(candidates)}))
     elif args.command == 'helper':
         build_helper_only(args.project, args.output, args.lua_library)
+    elif args.command == 'dictionary':
+        build_dictionary_only(args.project, args.output, args.report)
     else:
         build(args.upstream, args.project, args.output, args.machine)
 

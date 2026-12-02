@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^red; このアイテムは非推奨でした。 これを元通りにするために使用したアイテムを取得するために場所と休憩。^reset;"
+      "value": "^red;このアイテムは非推奨になりました。設置してから壊すと、製作に使った素材を取り戻せます。^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "^red;旧式^reset;FTLドライブ"
+      "value": "^red;非推奨^reset;FTLドライブ"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "砂漠の放浪者のための武器。\n^yellow;狩りの武器としてのカウント^reset;\n^green;放射線燃焼の原因^reset;"
+      "value": "砂漠の放浪者に選ばれる武器。\n^yellow;狩猟武器として扱われる^reset;\n^green;放射線熱傷を付与^reset;"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "砂漠の放浪者のための武器。\n^yellow;狩りの武器としてのカウント^reset;\n^green;放射線燃焼の原因^reset;"
+      "value": "砂漠の放浪者に選ばれる武器。\n^yellow;狩猟武器として扱われる^reset;\n^green;放射線熱傷を付与^reset;"
     }
   ],
   [
@@ -44,7 +44,31 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "^cyan;ライフル^reset; ^yellow;^reset;"
+      "value": "^cyan;エクスパーライフル^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The weapon of choice for desert wanderers.\r\n^yellow;Counts as Hunting weapon^reset;\r\n^green;Causes Radiation Burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "砂漠の放浪者に選ばれる武器。\n^yellow;狩猟武器として扱われる^reset;\n^green;放射線熱傷を付与^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "The weapon of choice for desert wanderers.\r\n^yellow;Counts as Hunting weapon^reset;\r\n^green;Causes Radiation Burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "砂漠の放浪者に選ばれる武器。\n^yellow;狩猟武器として扱われる^reset;\n^green;放射線熱傷を付与^reset;"
     }
   ]
 ]

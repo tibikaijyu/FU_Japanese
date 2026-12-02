@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;+15%速度^reset;\n  ^orange;+20%ジャンプ^reset;\n  ^cyan;+10空軍^reset;"
+      "value": "^orange;移動速度+15%^reset;\n  ^orange;ジャンプ力+20%^reset;\n  ^cyan;空中推進力+10^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "8 - ビットパワーアップ。"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;+15% Speed^reset;\r\n  ^orange;+20% Jump^reset;\r\n  ^cyan;+10 Air Force^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;移動速度+15%^reset;\n  ^orange;ジャンプ力+20%^reset;\n  ^cyan;空中推進力+10^reset;"
     }
   ]
 ]

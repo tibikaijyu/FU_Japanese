@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "血を吐く反発器。 すごい。\n^yellow;Altは吐出します! 楽しい!^reset;"
+      "value": "腐った血を吐き出す、おぞましい武器。最高だ。\n^yellow;副射撃でゲロを撃つ！ 楽しい！^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "銃"
+      "value": "ゴアガン"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters2/description",
-      "value": "絶対に - スピード - ゴーア。"
+      "value": "まさに血肉を「噴き出す」。"
     }
   ],
   [
@@ -45,6 +45,18 @@
       "op": "replace",
       "path": "/upgradeParameters2/shortdescription",
       "value": "オルピューキー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A repulsive weapon that spews putrid blood. Awesome.\r\n^yellow;Alt shoots vomit! Fun!^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "腐った血を吐き出す、おぞましい武器。最高だ。\n^yellow;副射撃でゲロを撃つ！ 楽しい！^reset;"
     }
   ]
 ]

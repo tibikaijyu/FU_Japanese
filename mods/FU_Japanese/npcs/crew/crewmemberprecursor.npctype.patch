@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/crew/role/field",
-      "value": "前駆体ドローン"
+      "value": "先駆者ドローン"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/crew/role/name",
-      "value": "前駆体ドローン"
+      "value": "先駆者ドローン"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/combatBenefit/default/default/0",
-      "value": "危険: 外国の要素を検出しました。 未知量に対する生体構造の補強。"
+      "value": "危険：異物を検出。未知の要因に備え、生体構造を補強。"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/follow/default/default/0",
-      "value": "知名度: デポロイへのユニット準備。 さらに命令を待つ。"
+      "value": "了解：本機は出動可能。次の命令を待機。"
     }
   ],
   [
@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/default/default/0",
-      "value": "エラー:IFF SYSTEMSが破損しました。 リクエストのリブート。"
+      "value": "エラー：敵味方識別（IFF）装置が損傷。再起動を要請。"
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/respawned/default/default/0",
-      "value": "報告: 単位は首尾よく再建されました。 出荷準備完了。"
+      "value": "報告：本機の再構築に成功。出動可能。"
     }
   ],
   [
@@ -92,7 +92,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/roleDescription/default/default/0",
-      "value": "注意: 容器エンジンはヘゲモン標準に準拠していません。 燃料噴射器の再調整。"
+      "value": "注意：船のエンジンがヘゲモニー規格に適合していません。燃料噴射装置を再調整。"
     }
   ],
   [
@@ -104,7 +104,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/unfollow/default/default/0",
-      "value": "知名度: 以下のモードを解除します。 ユニットはさらにコマンドを待つ場所に残されます。"
+      "value": "了解：追従モードを解除。本機は現在地にとどまり、次の命令を待機。"
     }
   ]
 ]

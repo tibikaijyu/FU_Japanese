@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "古代と洗練された。\n^cyan;マイナーな脆弱性に影響を及ぼす^reset;"
+      "value": "古代と洗練された。\n^cyan;軽度の脆弱を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "前駆体"
+      "value": "プリカーサーの槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ancient and sophisticated.\r\n^cyan;Inflicts Minor Vulnerability^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "古代と洗練された。\n^cyan;軽度の脆弱を付与^reset;"
     }
   ]
 ]

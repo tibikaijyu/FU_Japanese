@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "影の恐ろしい汚れから保護するEPPモジュールです。\n^cyan;免疫:影の色合い、カルシウムガス^reset;"
+      "value": "闇のおぞましい汚染から身を守るEPPモジュール。\n^cyan;無効化：闇の汚染、暗黒ガス^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "シャドウシールド"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An EPP module that protects against the horrific taint of Shadow.\r\n^cyan;Immune: Shadow Taint, Caliginous Gas^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "闇のおぞましい汚染から身を守るEPPモジュール。\n^cyan;無効化：闇の汚染、暗黒ガス^reset;"
     }
   ]
 ]

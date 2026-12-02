@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "安定結晶。\n^cyan;ハンティング武器^reset;"
+      "value": "ザクザク刺す結晶。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ルナリ・ショートスピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Stabbity crystal.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ザクザク刺す結晶。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

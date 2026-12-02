@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ムーンニエネルギーを帯びた結晶爆風。\n^yellow;照明エリア^reset;\n^green; 長寿命発射体 ^reset;"
+      "value": "ルナリのエネルギーを帯びた結晶弾。\n^yellow;周囲を照らす^reset;\n^green;長く残る弾^reset;"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "ムニーイエネルギーを帯びた結晶爆風\n^yellow;照明エリア^reset;\n^green; 長寿命発射体"
+      "value": "ルナリのエネルギーを帯びた結晶弾\n^yellow;周囲を照らす^reset;\n^green;長く残る弾"
     }
   ],
   [
@@ -57,6 +57,30 @@
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
       "value": "^cyan;ルナリ MkII^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Crystalline blasts charged with lunari energy.\r\n^yellow;Lights areas^reset;\r\n^green;Long-lived projectiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ルナリのエネルギーを帯びた結晶弾。\n^yellow;周囲を照らす^reset;\n^green;長く残る弾^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "Crystalline blasts charged with lunari energy\r\n^yellow;Lights areas^reset;\r\n^green;Long-lived projectiles"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "ルナリのエネルギーを帯びた結晶弾\n^yellow;周囲を照らす^reset;\n^green;長く残る弾"
     }
   ]
 ]

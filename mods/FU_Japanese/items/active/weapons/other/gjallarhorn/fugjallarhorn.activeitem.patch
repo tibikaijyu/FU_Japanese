@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "破壊に美しさがある場合は、その配信にも注意してください。\n  ^yellow;すごい。^reset;"
+      "value": "破壊に美があるなら、それをもたらすものにも美があっていいはずだ。\n  ^yellow;すごい。^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^#ffbe32;ギャラルホルン^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "If there is beauty in destruction, why not also in its delivery?\r\n  ^yellow;Wow.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "破壊に美があるなら、それをもたらすものにも美があっていいはずだ。\n  ^yellow;すごい。^reset;"
     }
   ]
 ]

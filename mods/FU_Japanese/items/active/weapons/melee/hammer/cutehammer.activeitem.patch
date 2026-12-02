@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "プリズムハンマー"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Knock your enemies away with prismatic energy.\r\n^yellow;Counts as 'energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "敵をプリズマティックなエネルギーで遠ざけましょう。\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;"
+    }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "船を記念して作られた豪華な銘板。 名前、タイプ、施工日を表示します。 船名をリセットします。"
+      "value": "船を記念して作られた、立派な銘板。船名、種類、建造日を表示する。壊すと、船名を初期化できる。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ファンシーシッププラーク"
+      "value": "立派な船の銘板"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/text/shipNamed",
-      "value": "プラークを読むと、船名は:^red;<shipName>^white;。\n施工: ^green;<shipDate>\n^white; 分類は ^cyan;<shipType>^reset; です。"
+      "value": "銘板には、船名：^red;<shipName>^white;、\n建造日：^green;<shipDate>\n^white;分類：^cyan;<shipType>^reset;と書かれている。"
     }
   ]
 ]

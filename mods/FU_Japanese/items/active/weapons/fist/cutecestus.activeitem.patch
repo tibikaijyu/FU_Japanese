@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "愛らしいエネルギーで熟す。\n^yellow;セットボーナスの「エネルギー」としてカウント^reset;"
+      "value": "愛らしいエネルギーに満ちている。\n^yellow;セットボーナスでは「エネルギー」として扱う^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "プリズム・セスタス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ripe with adorable energy.\r\n^yellow;Counts as 'energy' for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "愛らしいエネルギーに満ちている。\n^yellow;セットボーナスでは「エネルギー」として扱う^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "特別な特性を持つプリズムブラスト。\n^yellow;アルトと衝突するとより多くの発射体が生まれます^reset;"
+      "value": "特殊な性質を持つプリズマティックな弾。\n^yellow;副射撃との衝突で、さらに弾を生み出す^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "プリズム大砲"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Prismatic blasts that have a special property.\r\n^yellow;Impact with alt creates more projectiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "特殊な性質を持つプリズマティックな弾。\n^yellow;副射撃との衝突で、さらに弾を生み出す^reset;"
     }
   ]
 ]

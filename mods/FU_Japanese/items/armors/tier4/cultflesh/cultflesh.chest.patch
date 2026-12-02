@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;セットボーナス^reset;：\n^yellow;^reset; 大鎌／生体武器：クリティカル率+^green;3^reset;%\n^yellow;^reset; ^cyan;無効化^reset;：発狂"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 大鎌／生体武器：クリティカル率+^green;3^reset;%\n^yellow;^reset; ^cyan;無効化^reset;: 狂気"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "フレッシュチェストプレート"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Scythe/Bio-Weapon: +^green;3^reset;% Crit Chance\r\n^yellow;^reset; ^cyan;Immune^reset;: Insanity"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 大鎌／生体武器：クリティカル率+^green;3^reset;%\n^yellow;^reset; ^cyan;無効化^reset;: 狂気"
     }
   ]
 ]

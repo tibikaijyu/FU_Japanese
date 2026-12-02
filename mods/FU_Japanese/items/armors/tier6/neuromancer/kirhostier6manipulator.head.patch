@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset;単一エネルギー兵器:損傷x ^green;1.25^reset;\n^yellow;^reset;デュアルエネルギー兵器:+^green;30^reset;%クリティカルダメージ\n^yellow;^reset; ^cyan;免疫^reset;:ガス、バス、スライム、液体窒素。"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset;エネルギー武器を1本装備: ダメージ x^green;1.25^reset;\n^yellow;^reset;エネルギー武器の二刀流:+^green;30^reset;%クリティカルダメージ\n^yellow;^reset; ^cyan;無効化^reset;:ガス、膿、スライム、液体窒素。"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ニューロマンサーのバイザー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Single Energy Weapon: Damage x^green;1.25^reset;\r\n^yellow;^reset; Dual Energy Weapons: +^green;30^reset;% Crit Damage\r\n^yellow;^reset; ^cyan;Immune^reset;: Gas, Pus, Slime, Liquid Nitrogen"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset;エネルギー武器を1本装備: ダメージ x^green;1.25^reset;\n^yellow;^reset;エネルギー武器の二刀流:+^green;30^reset;%クリティカルダメージ\n^yellow;^reset; ^cyan;無効化^reset;:ガス、膿、スライム、液体窒素。"
     }
   ]
 ]

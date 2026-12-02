@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "鋭く、光沢のある刃が敵を毒する準備ができています。\n^cyan; 毒を与える ^reset;\n^cyan;ハンティング武器^reset;"
+      "value": "敵を毒に冒すための、鋭く輝く刃。\n^cyan;毒を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "クワイタスの短槍"
+      "value": "クワイエタスの短槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A sharp, shiny blade ready to poison foes.\r\n^cyan;Inflicts Poisoned^reset;\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "敵を毒に冒すための、鋭く輝く刃。\n^cyan;毒を付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters2/description",
-      "value": "致死率では劣る。\n^cyan;神はそれを恐れます。 女性はそれを切望します。^reset;"
+      "value": "殺傷力では並ぶものなし。\n^cyan;神々は恐れ、女たちは渇望する。^reset;"
     }
   ],
   [
@@ -68,7 +68,19 @@
     {
       "op": "replace",
       "path": "/upgradeParameters2/shortdescription",
-      "value": "^cyan;神聖なるクレーター^reset; ^yellow;^reset;"
+      "value": "^cyan;神斬り^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters2/description",
+      "value": "Unsurpassed in lethality.\r\n^cyan;Gods fear it. Women crave it.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters2/description",
+      "value": "殺傷力では並ぶものなし。\n^cyan;神々は恐れ、女たちは渇望する。^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "残酷な外観のケルチウムクリーバー。\n^cyan;長い出血の原因^reset;\n^green;狩りの武器としてのカウント^reset;"
+      "value": "凶悪な見た目の、ゼルケシウム製肉切り包丁。\n^cyan;長時間の出血を引き起こす^reset;\n^green;狩猟武器として扱われる^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "カイ・クリーバー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A brutal-looking zerchesium cleaver.\r\n^cyan;Causes long bleed^reset;\r\n^green;Counts as Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "凶悪な見た目の、ゼルケシウム製肉切り包丁。\n^cyan;長時間の出血を引き起こす^reset;\n^green;狩猟武器として扱われる^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "全能の日没\n私たちは翼を広げ\n我々 を導いてください。\n混乱から私たちを導く\nそして、地面から私たちを救う。"
+      "value": "全能なるサンボーンよ\n我らは翼を広げ、飛び立つ\n舞い上がる我らを導き\n乱気流から救い出し\n地上から我らを救いたまえ。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/contentPages/1",
-      "value": "あなたの知恵が私たちを導いてくれるように\nオーガーが私たちを見守ってくれ\nあなたの栄光が私たちを啓蒙してください。\n全能の日没\n金の翼で私たちを運ぶ。"
+      "value": "汝の知恵が我らを導かんことを\n汝の占者が我らを見守らんことを\n汝の栄光が我らを照らさんことを\n全能なるサンボーンよ\n黄金の翼で我らを運びたまえ。"
     }
   ],
   [
@@ -45,6 +45,30 @@
       "op": "replace",
       "path": "/title",
       "value": "古代のアヴィアン祈り"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "Almighty Sunborn\r\nWe spread our wings and fly\r\nGuide us as we soar\r\nDeliver us from turbulence\r\nAnd save us from the ground."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "全能なるサンボーンよ\n我らは翼を広げ、飛び立つ\n舞い上がる我らを導き\n乱気流から救い出し\n地上から我らを救いたまえ。"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/1",
+      "value": "May your wisdom guide us\r\nMay your augurs watch us\r\nMay your glory enlighten us\r\nAlmighty Sunborn\r\nCarry us on golden wings."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/1",
+      "value": "汝の知恵が我らを導かんことを\n汝の占者が我らを見守らんことを\n汝の栄光が我らを照らさんことを\n全能なるサンボーンよ\n黄金の翼で我らを運びたまえ。"
     }
   ]
 ]

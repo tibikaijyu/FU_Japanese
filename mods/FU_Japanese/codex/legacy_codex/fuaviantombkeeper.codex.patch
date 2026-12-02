@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "エイヴィア人の学者カーン・ホロベックが\n墓の警備員は、他のアヴィア人によって奇妙または不気味と見なされます。 その理由は、墓に一〇年も住もうと志願しているからだ。 しかし、他の人が気づいていないのは、墓の警備員であることは、熟考し、作成し、計画するのに十分な時間を与えてくれるということです。 私の最高の作品のいくつかは、私はトゥームガードとして在任中に準備されました。"
+      "value": "アヴィアンの学者カーン・ホロウビーク著\n墓の衛兵は、他のアヴィアンから、変わり者や不気味な者と見られる。進んで十年も墓に住むからだ。だが、それによって、考え、創作し、計画する時間を十分得られることには、皆気付かない。私の傑作のいくつかも、墓の衛兵を務める間に構想した。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/contentPages/1",
-      "value": "墓の警備員も例外的な肉体的および精神的スキルを持っている必要があります。 アビアンの歴史上は未だに記録されていませんが、大きな武装集団が墓の上に降りて、その富を剥がすという可能性は十分にあります。 そのため、私たちは何年もかけて、そのような状況に対処する方法を読み上げ、何かの準備が整うまで過ごします。"
+      "value": "墓の衛兵には、並外れた身体と精神の力も必要だ。アヴィアンの歴史では記録がないものの、大きな武装集団が、財宝を奪おうと墓所へ押し寄せることは、十分あり得る。そのため、どんな事態にも備えられたと思えるまで、何年もかけて対処の方法を文献で学ぶのだ。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "学者の仕事"
+      "value": "学者の著作"
     }
   ],
   [
@@ -44,7 +44,19 @@
     {
       "op": "replace",
       "path": "/title",
-      "value": "鳥の墓守たち"
+      "value": "アヴィアンの墓守"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "by K'arn Hollowbeak, Avian scholar\r\nTomb Guards are regarded by other Avians as weird or creepy. The reason for this is because they willingly volunteer to live in a tomb for ten years. What others don't realise, though, is that being a Tomb Guard gives one plenty of time to reflect, to create, to plan. Some of my best works were prepared during my tenure as Tomb Guard."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "アヴィアンの学者カーン・ホロウビーク著\n墓の衛兵は、他のアヴィアンから、変わり者や不気味な者と見られる。進んで十年も墓に住むからだ。だが、それによって、考え、創作し、計画する時間を十分得られることには、皆気付かない。私の傑作のいくつかも、墓の衛兵を務める間に構想した。"
     }
   ]
 ]

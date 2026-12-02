@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "有効で致命的なエネルギー兵器。\n^cyan; 毒を与える ^reset;\n^yellow;セットボーナスの「エネルギー」としてカウント ^reset;"
+      "value": "有効で致命的なエネルギー兵器。\n^cyan;毒を付与^reset;\n^yellow;セットボーナスの「エネルギー」としてカウント ^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ショーストッパー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An effective and deadly energy weapon.\n^cyan;Inflicts Poisoned^reset;\r\n^yellow;Counts as 'energy' for set bonuses ^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "有効で致命的なエネルギー兵器。\n^cyan;毒を付与^reset;\n^yellow;セットボーナスの「エネルギー」としてカウント ^reset;"
     }
   ]
 ]

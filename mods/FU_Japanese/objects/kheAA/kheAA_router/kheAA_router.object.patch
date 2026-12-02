@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "コンテナ間で項目を移動します。\n^blue; 入力 ^white;1^blue; : ^white; スイッチをオフにします。\n^blue; 入力 ^white;2^blue; : ^white; 項目ネットワーク\n^red;出力: ^white;アイテムネットワーク ^reset;\n^red; 連鎖すると動作しません。^reset;"
+      "value": "コンテナ間でアイテムを移動する。\n^blue;入力^white;1^blue;: ^white;オン/オフ切替\n^blue;入力^white;2^blue;: ^white;アイテムネットワーク\n^red;出力: ^white;アイテムネットワーク^reset;\n^red;連結して使用すると動作しない。^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "アイテム転送装置"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Moves items between containers.\r\n^blue;Input^white;1^blue;: ^white;On/Off Switch\r\n^blue;Input^white;2^blue;: ^white;item network\r\n^red;Output: ^white;item network^reset;\r\n^red;Will not work when chained.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "コンテナ間でアイテムを移動する。\n^blue;入力^white;1^blue;: ^white;オン/オフ切替\n^blue;入力^white;2^blue;: ^white;アイテムネットワーク\n^red;出力: ^white;アイテムネットワーク^reset;\n^red;連結して使用すると動作しない。^reset;"
     }
   ]
 ]

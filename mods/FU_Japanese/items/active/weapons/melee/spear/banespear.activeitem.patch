@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "優れたスタイルと洗練のピアス武器。\n^cyan;ハンティング武器^reset;"
+      "value": "美しく洗練された、突き刺すための武器。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "かご"
+      "value": "ベインスピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A piercing weapon of great style and sophistication.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "美しく洗練された、突き刺すための武器。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

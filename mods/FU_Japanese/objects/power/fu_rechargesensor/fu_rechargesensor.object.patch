@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/chatStrings/statusOff",
-      "value": "^red;OFF ^reset; (充電不要) バッテリーが ^yellow;%s%%^reset;full 以下になるまで。"
+      "value": "^red;OFF^reset;（充電不要）：すべてのバッテリーの残量が^yellow;%s%%^reset;未満になるまで"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/chatStrings/statusOn",
-      "value": "^green;オン^reset; (充電が必要) バッテリーがすべてなくなるまで ^yellow;%s%%^reset; いっぱい"
+      "value": "^green;ON^reset;（充電が必要）：すべてのバッテリーの充電率が^yellow;%s%%^reset;になるまで"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/chatStrings/tooltip",
-      "value": "バッテリー: ^green;%s^reset;(^yellow;%s%%^reset;full)\n現在の状態: %s。"
+      "value": "検出したバッテリー：^green;%s^reset;（残量^yellow;%s%%^reset;）\n現在の状態：%s。"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "送信開始 ^green;オン^reset; 全てのバッテリーが 10% いっぱい すべてのバッテリーが完全に満タンになるまで ^green;ON^reset; 信号の送信を停止しないでください。 この電源コンジット上のすべてのバッテリーについて知っています。\n^cyan; 原子炉のオン/オフを回すのに役立ちます。^reset;"
+      "value": "すべてのバッテリーの充電率が10%未満になると、^green;ON^reset;信号の送信を始める。すべてのバッテリーが満充電になるまで、^green;ON^reset;信号を送り続ける。この電力経路につながるすべてのバッテリーを検知する。\n^cyan;反応炉のオン／オフ制御に便利。^reset;"
     }
   ],
   [

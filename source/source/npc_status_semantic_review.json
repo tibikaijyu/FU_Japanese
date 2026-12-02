@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "asset": "scripts/actions/npc.lua",
+  "before_sha256": "6ca5a31f06671b26f4a6cfe8042f7df97c0738222494da81bda8c3ff382d3b0b",
+  "after_sha256": "3b23c2e92eed567986480d7c97ea5aa4ba7f628449559abef6c1826de6631ef5",
+  "upstream_sha256": "9076e80211d8f4f97f485f90ef466388e3797be6b56625acbba15955ab4f162a",
+  "upstream_lf_sha256": "90b536008d4adc49563344156a93866754022c5faa3f9d96a96c2c6e8d33bfc3",
+  "generator_before_lf_sha256": "8176f80d9de226c8ff203b456ae047ac979fc68f995690377fe8acc6d4c4ea59",
+  "generator_after_lf_sha256": "e24cd420bf44a070bc277cc3d299494268dd0c1ffa1a93cbf4ea277760bbc73e",
+  "reviews": [
+    {
+      "source": "Is representing for the gangstas all across the world",
+      "before": "世界中のギャングを代表しているつもりだ",
+      "after": "世界中のギャングを代表している",
+      "catalog_id": "8a123bf8e7d7ed46a720",
+      "path": "/statuses/generic/-",
+      "rationale": "原文・訳文・全使用箇所と実原文配置を全文照合。代表しているという現在の言明に、原文にないつもりという留保を付けない。",
+      "review_scope": "whole_passage"
+    },
+    {
+      "source": "Running their mouth",
+      "before": "口からでまかせを言っている",
+      "after": "しゃべりまくっている",
+      "catalog_id": "d376352e3f63c07a85ee",
+      "path": "/statuses/socialite/-",
+      "rationale": "原文・訳文・全使用箇所と実原文配置を全文照合。run your mouthはしゃべり過ぎる慣用句。嘘やでまかせを述べる行為に限定しない。",
+      "review_scope": "whole_passage"
+    }
+  ]
+}

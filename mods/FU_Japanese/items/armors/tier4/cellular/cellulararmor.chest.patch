@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; ^#3c3c00;輝き^reset;\n^yellow;^reset; +^green;0.06^reset;% レーゲン\n^yellow;^reset;生物兵器:損傷x^green;1.2^reset;\n^yellow;^reset; 損傷x ^green;0.88^reset;"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^#3c3c00;発光^reset;\n^yellow;^reset; 再生+^green;0.06^reset;%、\n^yellow;^reset; 生体武器: ダメージ x^green;1.2^reset;\n^yellow;^reset; 落下ダメージ x^green;0.88^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "細胞性乳房板"
+      "value": "セルラーの胸当て"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; ^#3c3c00;Glow^reset;\r\n^yellow;^reset; +^green;0.06^reset;% Regen,\r\n^yellow;^reset; Bio-Weapon: Damage x^green;1.2^reset;\r\n^yellow;^reset; Fall Damage x^green;0.88^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^#3c3c00;発光^reset;\n^yellow;^reset; 再生+^green;0.06^reset;%、\n^yellow;^reset; 生体武器: ダメージ x^green;1.2^reset;\n^yellow;^reset; 落下ダメージ x^green;0.88^reset;"
     }
   ]
 ]

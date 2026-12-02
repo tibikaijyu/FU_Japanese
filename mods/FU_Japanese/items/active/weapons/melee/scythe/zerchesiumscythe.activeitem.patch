@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "重くて凍える金属の死。\n^cyan;Frozen Edge ^reset;"
+      "value": "重く、凍てつく金属の死。\n^cyan;凍てつく刃^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ツバキ"
+      "value": "ゼルケシウムの大鎌"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Heavy, freezing metallic death.\r\n^cyan;Frozen Edge^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "重く、凍てつく金属の死。\n^cyan;凍てつく刃^reset;"
     }
   ]
 ]

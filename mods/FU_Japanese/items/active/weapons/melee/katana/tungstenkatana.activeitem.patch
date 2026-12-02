@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "重いが、ヘックのように鋭い。\n^yellow;4 ヒットコンボ^reset;"
+      "value": "重いが、とんでもなく鋭い。\n^yellow;4ヒットコンボ^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "タングステンカタナ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Heavy, but sharp as heck.\r\n^yellow;4 hit combo^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "重いが、とんでもなく鋭い。\n^yellow;4ヒットコンボ^reset;"
     }
   ]
 ]

@@ -8,7 +8,19 @@
     {
       "op": "replace",
       "path": "/shipStatus/0/text",
-      "value": "^#6f6f6f;$ ステータス\n^cyan;> 修正マニュアルを出荷します。\n艦の改造は船長が手作業で行う必要がある。"
+      "value": "^#6f6f6f;$ ステータス\n^cyan;> 船の改造は手動操作が優先されています。\n> 船の改造はすべて、船長が手作業で行う必要があります。"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shipStatus/0/text",
+      "value": "^#6f6f6f;$ status\r\n^cyan;> Ship modification manual override in place.\r\n> Any ship modifications must be manually done by the captain."
+    },
+    {
+      "op": "replace",
+      "path": "/shipStatus/0/text",
+      "value": "^#6f6f6f;$ ステータス\n^cyan;> 船の改造は手動操作が優先されています。\n> 船の改造はすべて、船長が手作業で行う必要があります。"
     }
   ]
 ]

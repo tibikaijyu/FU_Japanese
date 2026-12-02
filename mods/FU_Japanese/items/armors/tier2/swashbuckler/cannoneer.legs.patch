@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; レイピア 習熟度:+^green;15^reset;%\n^yellow;^reset; +^green;8^reset;% ジャンプ -^green;20^reset;% 空腹ドレイン\n^yellow;^reset;レイピア/ピストル:損傷x ^green;1.075^reset; / ^green;1.15^reset;"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; レイピア習熟度+^green;15^reset;%\n^yellow;^reset; ジャンプ力+^green;8^reset;%、満腹度消費-^green;20^reset;%\n^yellow;^reset; レイピア/ピストル: ダメージ x^green;1.075^reset;/^green;1.15^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "スワッシュバックラーパンツ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Rapier Mastery: +^green;15^reset;%\r\n^yellow;^reset; +^green;8^reset;% Jump, -^green;20^reset;% Hunger Drain\r\n^yellow;^reset; Rapier/Pistol: Damage x^green;1.075^reset;/^green;1.15^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; レイピア習熟度+^green;15^reset;%\n^yellow;^reset; ジャンプ力+^green;8^reset;%、満腹度消費-^green;20^reset;%\n^yellow;^reset; レイピア/ピストル: ダメージ x^green;1.075^reset;/^green;1.15^reset;"
     }
   ]
 ]

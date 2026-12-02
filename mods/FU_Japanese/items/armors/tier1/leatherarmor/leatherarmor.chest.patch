@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;1^reset;% クリティカルチャンス+^green;2.5^reset;% 速さ\n^yellow;^reset; 庭園/森:エネルギーx^green;1.05^reset;, +^green;5^reset;% ノックバック抵抗\n^yellow;^reset;ボウ/Xボウ^reset;:+^green;2^reset;%クリティカルチャンス、ダメージx ^green;1.15^reset;、 -^green;4^reset;エネルギーあたりショット、+^green;5^reset;空気ダメージ、+^green;10^reset;%描画速度。"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; クリティカル率+^green;1^reset;%、移動速度+^green;2.5^reset;%\n^yellow;^reset; 庭園/森林: エネルギー x^green;1.05^reset;、ノックバック耐性+^green;5^reset;%\n^yellow;^reset; 弓/クロスボウ^reset;: クリティカル率+^green;2^reset;%、ダメージ x^green;1.15^reset;、1射あたりの消費エネルギー-^green;4^reset;、空中ダメージ+^green;5^reset;、弓を引く速度+^green;10^reset;%"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "レザー・ジャーキン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;1^reset;% Crit Chance, +^green;2.5^reset;% Speed\r\n^yellow;^reset; Garden/Forest: Energy x^green;1.05^reset;, +^green;5^reset;% Knockback Resistance\r\n^yellow;^reset; Bow/XBow^reset;: +^green;2^reset;% Crit Chance, Damage x^green;1.15^reset;, -^green;4^reset; Energy Per Shot, +^green;5^reset; Air Dmg, +^green;10^reset;% Draw Speed"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; クリティカル率+^green;1^reset;%、移動速度+^green;2.5^reset;%\n^yellow;^reset; 庭園/森林: エネルギー x^green;1.05^reset;、ノックバック耐性+^green;5^reset;%\n^yellow;^reset; 弓/クロスボウ^reset;: クリティカル率+^green;2^reset;%、ダメージ x^green;1.15^reset;、1射あたりの消費エネルギー-^green;4^reset;、空中ダメージ+^green;5^reset;、弓を引く速度+^green;10^reset;%"
     }
   ]
 ]

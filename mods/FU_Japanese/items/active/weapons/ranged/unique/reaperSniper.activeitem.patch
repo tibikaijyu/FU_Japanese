@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "過給ダークマターラウンド。\n^yellow;非常に速いラウンド^reset;"
+      "value": "強力なエネルギーを込めた暗黒物質弾。\n^yellow;極めて速い弾^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Tk-7 リーパー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Supercharged dark matter rounds.\r\n^yellow;Extremely fast rounds^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "強力なエネルギーを込めた暗黒物質弾。\n^yellow;極めて速い弾^reset;"
     }
   ]
 ]

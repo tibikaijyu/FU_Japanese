@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;\n^yellow;^reset; +^green;5^reset;% ジャンプ、スピード\n^yellow;^reset; +^green;150^reset;% 爆弾技術被害\n^yellow;^reset; +^green;100^reset;酸素\n^yellow;^reset; ライフル、(マシン) ピストル: ダメージ x ^green;1.15^reset;\n^yellow;^reset; ^cyan;免疫^reset;ポス、ブラックタール"
+      "value": "^orange;セットボーナス^reset;\n^yellow;^reset; ジャンプ力・移動速度+^green;5^reset;%\n^yellow;^reset; ボムテックのダメージ+^green;150^reset;%\n^yellow;^reset; 酸素+^green;100^reset;秒\n^yellow;^reset; アサルトライフル、（マシン）ピストル: ダメージ x^green;1.15^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 膿、黒いタール"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "コルセア・ヘルム"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;\r\n^yellow;^reset; +^green;5^reset;% Jump, Speed\r\n^yellow;^reset; +^green;150^reset;% Bomb Tech Damage\r\n^yellow;^reset; +^green;100^reset;s Oxygen\r\n^yellow;^reset; Assault Rifles, (Machine) Pistols: Damage x^green;1.15^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Pus, Black Tar"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;\n^yellow;^reset; ジャンプ力・移動速度+^green;5^reset;%\n^yellow;^reset; ボムテックのダメージ+^green;150^reset;%\n^yellow;^reset; 酸素+^green;100^reset;秒\n^yellow;^reset; アサルトライフル、（マシン）ピストル: ダメージ x^green;1.15^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 膿、黒いタール"
     }
   ]
 ]

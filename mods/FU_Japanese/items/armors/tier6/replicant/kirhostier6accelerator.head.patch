@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; 単刀:+^green;2^reset;% クリット。\n^yellow;^reset;二重剣:ダメージx ^green;1.25^reset;\n^yellow;^reset; ^cyan;免疫^reset;:ガス、影、タール。^reset;"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 剣を1本装備:+^green;2^reset;% クリティカル。\n^yellow;^reset;剣の二刀流:ダメージx ^green;1.25^reset;\n^yellow;^reset; ^cyan;無効化^reset;:ガス、闇の汚染、タール。^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "レプリカントの力"
+      "value": "レプリカントの兜"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Single Sword: +^green;2^reset;% Crit,\r\n^yellow;^reset; Dual Swords: Damage x^green;1.25^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Gas, Shadow Taint, Tar^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; 剣を1本装備:+^green;2^reset;% クリティカル。\n^yellow;^reset;剣の二刀流:ダメージx ^green;1.25^reset;\n^yellow;^reset; ^cyan;無効化^reset;:ガス、闇の汚染、タール。^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "え?\n^cyan;生体武器^reset;"
+      "value": "うえっ。\n^cyan;生体武器^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "スラグガン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ew.\r\n^cyan;Bio Weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "うえっ。\n^cyan;生体武器^reset;"
     }
   ]
 ]

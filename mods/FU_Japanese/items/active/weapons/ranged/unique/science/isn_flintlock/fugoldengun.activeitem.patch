@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "この武器に縛られていると感じます\n^yellow;+600%性的カリスマ^reset;"
+      "value": "この武器との絆を感じる\n^yellow;性的な魅力+600%^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^#ffdb31;スカラマンガ^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "You feel bonded to this weapon\r\n^yellow;+600% Sexual Charisma^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "この武器との絆を感じる\n^yellow;性的な魅力+600%^reset;"
     }
   ]
 ]

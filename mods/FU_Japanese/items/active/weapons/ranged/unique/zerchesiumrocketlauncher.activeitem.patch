@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ロケット発射機。\n^cyan;スローな敵^reset;"
+      "value": "氷のロケットを連射するランチャー。\n^cyan;敵の動きを遅くする^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ツェルチウムロケット発射装置"
+      "value": "ゼルケシウムのロケットランチャー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A rapid fire ice rocket launcher.\r\n^cyan;Slows enemies^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "氷のロケットを連射するランチャー。\n^cyan;敵の動きを遅くする^reset;"
     }
   ]
 ]

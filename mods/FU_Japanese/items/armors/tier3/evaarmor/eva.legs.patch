@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;\n^yellow;^reset; ^cyan;免疫^reset;:中程度の放射線、放射線燃焼、膿、Lic。 窒素"
+      "value": "^orange;セットボーナス^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 中程度の放射線、放射線熱傷、膿、液体窒素"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "EVAパンツ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Moderate Radiation, Radiation Burn, Pus, Liq. Nitrogen"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 中程度の放射線、放射線熱傷、膿、液体窒素"
     }
   ]
 ]

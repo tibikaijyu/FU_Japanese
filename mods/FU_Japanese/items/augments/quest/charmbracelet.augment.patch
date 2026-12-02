@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "肯定的に素晴らしい、かわいい!\n^green;+20%^reset;カリスマ(取引)"
+      "value": "とってもすてきよ、あなた！\n^green;+20%^reset; カリスマ（取引）"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "チャームネックレス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Positively marvellous, darling!\r\n^green;+20%^reset; Charisma (Trading)"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "とってもすてきよ、あなた！\n^green;+20%^reset; カリスマ（取引）"
     }
   ]
 ]

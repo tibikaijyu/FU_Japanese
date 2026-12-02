@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "銃身の刃を持つ。 両手。\n^yellow;12 ヒットコンボ^reset;"
+      "value": "殺傷力の高い刃を備えた武器。両手用。\n^yellow;12ヒットコンボ^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "シトリシテ・カタナ"
+      "value": "ジスリサイトの刀"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A lethally-edged weapon. Two-handed.\r\n^yellow;12 hit combo^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "殺傷力の高い刃を備えた武器。両手用。\n^yellow;12ヒットコンボ^reset;"
     }
   ]
 ]

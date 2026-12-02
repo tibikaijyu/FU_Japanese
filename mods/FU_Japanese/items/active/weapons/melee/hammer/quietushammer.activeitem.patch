@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "真の戦士にとって、堅実で危険な武器。\n^cyan; 毒を与える ^reset;"
+      "value": "真の戦士にとって、堅実で危険な武器。\n^cyan;毒を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "クワイタスのハンマー"
+      "value": "クワイエタスのハンマー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A solid, dangerous weapon for a true warrior.\r\n^cyan;Inflicts Poisoned^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "真の戦士にとって、堅実で危険な武器。\n^cyan;毒を付与^reset;"
     }
   ]
 ]

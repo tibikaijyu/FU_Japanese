@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "素晴らしい敵の刺し手。\n^cyan;ハンティング武器^reset;"
+      "value": "敵を刺すのにうってつけの一本。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "トライマーク"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A fantastic foe-stabber.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "敵を刺すのにうってつけの一本。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

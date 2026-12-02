@@ -8,7 +8,19 @@
     {
       "op": "replace",
       "path": "/slimepersonDescription",
-      "value": "「この時、ぼくはすわりこんで、頭がゆるやかになりながらすわりました。\n「クッションのベルベットの裏地で、ランプの光がきらきらときらと光った...」"
+      "value": "「こんなこと、あんなことを座ったまま思いめぐらせ、頭を楽に預けていた、\nランプの光が、うっとりと見つめるクッションのビロードの上へと…」"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/slimepersonDescription",
+      "value": "\"This and more I sat divining, with my head at ease reclining\r\nOn the cushion's velvet lining that the lamp-light gloated o'er...\""
+    },
+    {
+      "op": "replace",
+      "path": "/slimepersonDescription",
+      "value": "「こんなこと、あんなことを座ったまま思いめぐらせ、頭を楽に預けていた、\nランプの光が、うっとりと見つめるクッションのビロードの上へと…」"
     }
   ]
 ]

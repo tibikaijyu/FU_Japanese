@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/strings/instructions/description",
-      "value": "タスクを選択するには、左側のウィンドウで名前をクリックすると、関連する情報が表示されます。\n\nタスクには、進捗状況を表す色も付属しています。 \n^red;red^reset;:ご利用いただけません。\n^yellow;Yellow^reset;: ご利用になれます。\n^cyan;cyan^reset;:現在進行中\n^green;green ^reset;:完了。\n\n左側の窓の上部にある大きな画像を押すと、さまざまなタスクブランチにアクセスできます。 アンロックすると、さらに多くの機能が追加されます。"
+      "value": "左側のウィンドウでタスク名をクリックすると、関連情報がここに表示されます。\n\nタスクの色は、進捗状況を表します: \n^red;赤^reset; : 実行不可\n^yellow;黄^reset; : 実行可能\n^cyan;水色^reset; : 進行中\n^green;緑^reset; : 完了。\n\n左側のウィンドウ上部にある大きな画像を押すと、別のタスク分岐に切り替えられます。解放するにつれて、選べる分岐が増えていきます。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/strings/questlines/fu_battle/description",
-      "value": "このグループの質問は、モンスターを殺すか、新しい種類の武器を作成するか、戦闘に関連する傾向があります。"
+      "value": "このグループのクエストは、モンスターの討伐や新しい武器の製作など、戦闘に関係するものが中心です。"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/strings/questlines/fu_byos/description",
-      "value": "手動造船の基本。"
+      "value": "自分で船を組み立てるための基本。"
     }
   ],
   [
@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/strings/questlines/fu_byos/title",
-      "value": "船を造る。"
+      "value": "自分の船を造ろう"
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/strings/questlines/fu_exploration/description",
-      "value": "行く場所は、このグループのタスクの完了につながります。 旅行が目的なら、ここで問題ありません。"
+      "value": "あちこちへ出かけることで、このグループのタスクを達成できます。旅が目的なら、ここでは苦労しないでしょう。"
     }
   ],
   [
@@ -92,7 +92,7 @@
     {
       "op": "replace",
       "path": "/strings/questlines/fu_exploration/title",
-      "value": "探究"
+      "value": "探索"
     }
   ],
   [
@@ -116,7 +116,7 @@
     {
       "op": "replace",
       "path": "/strings/questlines/fu_general/title",
-      "value": "総務"
+      "value": "一般タスク"
     }
   ],
   [
@@ -128,7 +128,7 @@
     {
       "op": "replace",
       "path": "/strings/questlines/fu_kevin_tasks/description",
-      "value": "これらのタスクは最も重要です。 それらを完成させなければ、誰もあなたが私ほど素晴らしいとは思わないでしょう。 それは明らかにあなたが望むものではありません。 あなたの価値があることは保証します。"
+      "value": "これらのタスクは、極めて重要です。達成しなければ、誰もあなたを、私ほどすばらしいとは思ってくれないでしょう。それは、明らかに望まないことですよね。時間をかける価値があると保証します。"
     }
   ],
   [
@@ -140,7 +140,7 @@
     {
       "op": "replace",
       "path": "/strings/questlines/fu_kevin_tasks/title",
-      "value": "ケビンの素晴らしい仕事"
+      "value": "ケビンのすばらしいタスク"
     }
   ],
   [
@@ -164,7 +164,7 @@
     {
       "op": "replace",
       "path": "/strings/questlines/fu_outpost_tasks/title",
-      "value": "雑事"
+      "value": "その他のタスク"
     }
   ],
   [
@@ -176,7 +176,7 @@
     {
       "op": "replace",
       "path": "/strings/questlines/fu_sciences/description",
-      "value": "研究室を建設するには、多くのことを行う必要があります。 この一連のクエストは、まさにそれを行う上であなたを助けるのに役立ちます。 各ステーションの機能、武器庫内の他のステーションとの併用方法などを学びましょう!"
+      "value": "研究室を作るには、やることがたくさんあります。この一連のクエストは、そのための手助けになります。各設備の機能や、手元のほかの設備との組み合わせ方などを学びましょう！"
     }
   ],
   [
@@ -200,7 +200,7 @@
     {
       "op": "replace",
       "path": "/strings/questlines/fu_tutorial/description",
-      "value": "この一連のクエストを通して、Frackin Universeの基本を学びましょう。 それぞれのイニシャルステーションを案内し、基本的なリソース獲得とメカニズムについてお知らせします。\n\n 焦点は、使用してもらうことです。 ^orange;研究システム^reset; 何よりも まずは 必ず トライコーダー ハンディ"
+      "value": "この一連のクエストで、Frackin Universeの基本を学びましょう。初期の各設備を案内し、基本的な資源の入手方法や仕組みを説明します。\n\n何よりも、まず^orange;研究システム^reset;を使ってもらうことが中心です。トライコーダーを、いつでも使えるようにしておきましょう。"
     }
   ],
   [
@@ -308,7 +308,7 @@
     {
       "op": "replace",
       "path": "/strings/sublines/fu_general",
-      "value": "総務"
+      "value": "一般タスク"
     }
   ],
   [
@@ -356,7 +356,7 @@
     {
       "op": "replace",
       "path": "/strings/sublines/fu_mechanical",
-      "value": "機械式"
+      "value": "機械"
     }
   ],
   [
@@ -404,7 +404,7 @@
     {
       "op": "replace",
       "path": "/strings/sublines/fu_places",
-      "value": "所在地"
+      "value": "場所"
     }
   ],
   [
@@ -416,7 +416,7 @@
     {
       "op": "replace",
       "path": "/strings/sublines/fu_planets",
-      "value": "生物"
+      "value": "バイオーム"
     }
   ],
   [
@@ -452,7 +452,7 @@
     {
       "op": "replace",
       "path": "/strings/sublines/sumothafehg",
-      "value": "和太夫"
+      "value": "Sum'otha-Fehg"
     }
   ]
 ]

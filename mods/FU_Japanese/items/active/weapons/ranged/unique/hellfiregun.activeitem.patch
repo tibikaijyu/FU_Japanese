@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "どんな手にも危険な武器。 火に気をつけなさい。\n^yellow;焼失する影響^reset;\n^green; 投射物を爆発させる^reset;"
+      "value": "どんな手にも危険な武器。 火に気をつけなさい。\n^yellow;炎上を付与^reset;\n^green; 投射物を爆発させる^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "地獄火砲"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A dangerous weapon in any hand. Watch out for fire.\r\n^yellow;Inflicts burning^reset;\r\n^green;Erupting projectile^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "どんな手にも危険な武器。 火に気をつけなさい。\n^yellow;炎上を付与^reset;\n^green; 投射物を爆発させる^reset;"
     }
   ]
 ]

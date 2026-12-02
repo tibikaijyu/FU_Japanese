@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "最大損傷出力のためのエネルギーに焦点を当てます。\n^cyan;セットボーナスのプラズマ武器としてカウントします。^reset;\n^yellow;瓦の破壊^reset;"
+      "value": "エネルギーを集中させ、極めて大きなダメージを与える。\n^cyan;セットボーナスではプラズマ武器として扱われる^reset;\n^yellow;地形ブロックを破壊^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "プラズマ破砕機"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Focuses energy for supreme damage output.\r\n^cyan;Counts as plasma weapon for set bonuses^reset;\r\n^yellow;Destroys tiles^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "エネルギーを集中させ、極めて大きなダメージを与える。\n^cyan;セットボーナスではプラズマ武器として扱われる^reset;\n^yellow;地形ブロックを破壊^reset;"
     }
   ]
 ]

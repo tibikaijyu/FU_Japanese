@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset;ハンマー 習熟度:^cyan;40^reset;%\n^yellow;^reset; ^cyan;水泳ブースト 1^reset;\n^yellow;^reset;(ショート) スピア:損傷x ^green;1.25^reset;\n^yellow;^reset; ^cyan;免疫^reset;狂気、酸素、毒"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset;ハンマー 習熟度: ^cyan;40^reset;%\n^yellow;^reset; ^cyan;水泳強化 1^reset;\n^yellow;^reset;（短）槍: ダメージx ^green;1.25^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 狂気, 酸素不足, 毒"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "胸当て"
+      "value": "コルダータの胸当て"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset;Hammer Mastery: ^cyan;40^reset;%\r\n^yellow;^reset; ^cyan;Swim Boost 1^reset;\r\n^yellow;^reset; (Short) Spear: Damage x^green;1.25^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Insanity, Oxygen, Poisoned"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset;ハンマー 習熟度: ^cyan;40^reset;%\n^yellow;^reset; ^cyan;水泳強化 1^reset;\n^yellow;^reset;（短）槍: ダメージx ^green;1.25^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 狂気, 酸素不足, 毒"
     }
   ]
 ]

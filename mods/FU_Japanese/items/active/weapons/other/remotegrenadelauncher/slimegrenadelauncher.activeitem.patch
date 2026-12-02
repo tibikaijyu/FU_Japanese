@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "スライムグレネードランチャー"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fires remotely-detonated blobs of slime.\r\n^green;Counts as Hunting Weapon.^reset;  \r\n^yellow;Detonate all blobs with right-click.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "スライムの遠隔爆風を発射する。\n^green; ハンティング武器としてカウントします。^reset;  \n^yellow; 右クリックですべてのブロブを爆発させます。^reset;"
+    }
   ]
 ]

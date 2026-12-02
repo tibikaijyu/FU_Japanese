@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "船舶専用のグラバーです。 絶対に広い範囲ですが、ストレージはありません。\n^blue;入力: ^white;スイッチのオン/オフ^reset;"
+      "value": "船内専用のグラバー。範囲は極めて広いが、収納機能はない。\n^blue;入力: ^white;オン/オフ切替^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "グラバー(船)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Specialized grabber only for use on ships. Absolutely massive range, but no storage.\r\n^blue;Input: ^white;On/Off Switch^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "船内専用のグラバー。範囲は極めて広いが、収納機能はない。\n^blue;入力: ^white;オン/オフ切替^reset;"
     }
   ]
 ]

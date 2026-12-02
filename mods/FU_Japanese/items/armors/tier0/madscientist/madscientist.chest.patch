@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "天才と狂気は同じコインの両面です。\n\n+^green;10^reset;% 狂気抵抗\n+^cyan;50^reset;%爆弾技術被害"
+      "value": "天才と狂気は表裏一体。\n\n狂気耐性+^green;10^reset;%\nボムテックのダメージ+^cyan;50^reset;%"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "マッドサイエンスジャケット"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Genius and madness are two sides of the same coin.\r\n\n+^green;10^reset;% Madness Resist\r\n+^cyan;50^reset;% Bomb Tech Damage"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "天才と狂気は表裏一体。\n\n狂気耐性+^green;10^reset;%\nボムテックのダメージ+^cyan;50^reset;%"
     }
   ]
 ]

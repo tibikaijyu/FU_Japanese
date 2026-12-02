@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "前腕に取り付けられます。 火薬を発射する。\n^cyan; 毒武器^reset;"
+      "value": "前腕に装着する。毒の弾を発射。\n^cyan;毒属性武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ベラルーシ川"
+      "value": "ヴェルーイシュ・リーヴァー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Attaches to the forearm. Fires poison blasts.\r\n^cyan;Poison weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "前腕に装着する。毒の弾を発射。\n^cyan;毒属性武器^reset;"
     }
   ]
 ]

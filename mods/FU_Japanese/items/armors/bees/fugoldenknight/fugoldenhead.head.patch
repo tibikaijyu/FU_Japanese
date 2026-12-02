@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; ^green;竜^reset;\n^yellow;^reset;近接:損傷x ^green;1.1^reset;\n^yellow;^reset; ^cyan;免疫^reset;蜂蜜"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^green;棘の反撃^reset;\n^yellow;^reset; 刃物系近接武器: ダメージ x^green;1.1^reset;\n^yellow;^reset; ^cyan;無効化^reset;: ハチ刺され, ハチミツ"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "アンバー・ナイト・ヘルム"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; ^green;Thorns^reset;\r\n^yellow;^reset; Bladed Melee: Damage x^green;1.1^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Beestings, Honey"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; ^green;棘の反撃^reset;\n^yellow;^reset; 刃物系近接武器: ダメージ x^green;1.1^reset;\n^yellow;^reset; ^cyan;無効化^reset;: ハチ刺され, ハチミツ"
     }
   ]
 ]

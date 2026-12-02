@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/completionText",
-      "value": "完璧! ここからかなり時間が経つだろう。 まだやっていないなら ^green;メンテナンスエリア^reset; 私たちの下にいて ^green;アカギー博士^reset; 中には ^green;メカハンガー^reset;."
+      "value": "完璧だ！ これで、しばらくはもつだろう。まだなら、この下の^green;整備区画^reset;へ降りて、^green;アカギー博士^reset;に話しかけるといい。^green;メック格納庫^reset;にいるぞ。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/BYOSCompletionText",
-      "value": "完璧! ここからかなり時間が経つだろう。 まだやっていないなら ^green;メンテナンスエリア^reset; 私たちの下にいて ^green;アカギー博士^reset; 中には ^green;メカハンガー^reset;. もし必要なら ^orange;船を修理して^reset;少し調べてみるべきです ^orange;工学^reset;."
+      "value": "完璧だ！ これで、しばらくはもつだろう。まだなら、この下の^green;整備区画^reset;へ降りて、^green;アカギー博士^reset;に話しかけるといい。^green;メック格納庫^reset;にいるぞ。^orange;船を修理する^reset;必要があるなら、^orange;工学^reset;を少し研究してみるといい。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/descriptions/turnIn",
-      "value": "^green;持ち物^reset; えッ? ^orange;エルキウス結晶^reset; です ^orange;ペンギンピート^reset; では ^orange;後陣^reset;"
+      "value": "^green;届ける^reset;：^orange;エルキウス結晶^reset;を^orange;ペンギン・ピート^reset;へ。居場所は^orange;前哨基地^reset;。"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/text",
-      "value": "荷物の発送をお待ちしております。 ^orange;20 エルキウス結晶^reset; そこから ^green;エルキウス鉱山施設^reset;. あと二週間も遅れていて、このクリスタルがなくても前置所が故障しているのです! ロケーション座標を ^green;yer 船 SAIL ^reset; に送信しました。 お願いできますか? ^green;助けてください^reset;?"
+      "value": "^orange;エルキウス結晶20個^reset;が^green;エルキウス採掘施設^reset;から届くのを待っていたんだ。もう二週間も遅れていて、この結晶がなければ、前哨基地が困っちまう！ 場所の座標は、^green;お前さんの船のSAIL^reset;に送っておいた。^green;助けてもらえないか^reset;？"
     }
   ]
 ]

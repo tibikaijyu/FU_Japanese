@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "これは何らかの形で火災と関係しているのかもしれない。\n^yellow;焼失する影響^reset;\n^green;素晴らしい^reset;"
+      "value": "これは何らかの形で火災と関係しているのかもしれない。\n^yellow;炎上を付与^reset;\n^green;素晴らしい^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "地獄火エジェクタ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "This might in some way be related to fire.\r\n^yellow;Inflicts burning^reset;\r\n^green;Awesome^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "これは何らかの形で火災と関係しているのかもしれない。\n^yellow;炎上を付与^reset;\n^green;素晴らしい^reset;"
     }
   ]
 ]

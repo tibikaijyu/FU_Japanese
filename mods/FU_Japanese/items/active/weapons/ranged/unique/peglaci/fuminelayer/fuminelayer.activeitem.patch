@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "鉱山でミンチ肉を作る。\n^yellow;焼失する影響^reset;\n^green;広大な地域を荒廃させる^reset;"
+      "value": "地雷原でミンチ肉を作ろう。\n^yellow;炎上を付与^reset;\n^green;広範囲を壊滅させる^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "マインランチャー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Make minced-meat with minefields.\r\n^yellow;Inflicts burning^reset;\r\n^green;Devastates large area^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "地雷原でミンチ肉を作ろう。\n^yellow;炎上を付与^reset;\n^green;広範囲を壊滅させる^reset;"
     }
   ]
 ]

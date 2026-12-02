@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "炭素から鍛造する。 怒りで盛り上がっている。\n^cyan;出血を引き起こす^reset;"
+      "value": "カーボンから鍛えられ、怒りで強化された。\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "長刀"
+      "value": "マスターの長剣"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Forged from carbon. Bolstered by rage.\r\n^cyan;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "カーボンから鍛えられ、怒りで強化された。\n^cyan;出血を付与^reset;"
     }
   ]
 ]

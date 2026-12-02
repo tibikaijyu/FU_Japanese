@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^green;1^reset;/^green;2^reset;% 下における健康再生 ^cyan;50^reset;/^cyan;25^reset;% 健康\n^yellow;^reset; ^green;12^reset;% スピード、ジャンプ\n^yellow;^reset; ^green;5^reset;% エネルギー再生、充電時間の短縮。\n^yellow;^reset;生物兵器:損傷x^green;1.15^reset;\n^cyan;無効化^reset;:膿"
+      "value": "^orange;セットボーナス^reset;:\n体力再生^green;1^reset;/^green;2^reset;%（体力^cyan;50^reset;/^cyan;25^reset;%未満のとき）\n^yellow;^reset; 移動速度・ジャンプ力^green;12^reset;%\n^yellow;^reset; エネルギー回復^green;5^reset;%、再充電時間短縮\n^yellow;^reset; 生体武器: ダメージ x^green;1.15^reset;\n^cyan;無効化^reset;: 膿"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "バイオフラッシュ腹部"
+      "value": "バイオフレッシュの腹部装備"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^green;1^reset;/^green;2^reset;% Health Regen when under ^cyan;50^reset;/^cyan;25^reset;% Health\r\n^yellow;^reset; ^green;12^reset;% Speed, Jump\r\n^yellow;^reset; ^green;5^reset;% Energy Regen, reduced recharge time\r\n^yellow;^reset; Bio-Weapon: Damage x^green;1.15^reset;\r\n^cyan;Immune^reset;: Pus"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n体力再生^green;1^reset;/^green;2^reset;%（体力^cyan;50^reset;/^cyan;25^reset;%未満のとき）\n^yellow;^reset; 移動速度・ジャンプ力^green;12^reset;%\n^yellow;^reset; エネルギー回復^green;5^reset;%、再充電時間短縮\n^yellow;^reset; 生体武器: ダメージ x^green;1.15^reset;\n^cyan;無効化^reset;: 膿"
     }
   ]
 ]

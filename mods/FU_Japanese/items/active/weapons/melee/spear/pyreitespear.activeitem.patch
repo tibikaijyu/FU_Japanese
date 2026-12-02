@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "あなたの敵にキスする、致命的な火花が隠れています。\n^cyan;ナパーム^reset;\n^cyan;ハンティング武器^reset;"
+      "value": "灼熱の致死的なパイライトが、敵の肌に口づける。\n^cyan;ナパームを付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "パイライトランス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Searing, deadly pyreite to kiss your enemies hides.\r\n^cyan;Inflicts Napalm^reset;\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "灼熱の致死的なパイライトが、敵の肌に口づける。\n^cyan;ナパームを付与^reset;\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

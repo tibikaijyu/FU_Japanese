@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset;最大呼吸x^green;2^reset;\n^yellow;^reset;ロングソード/エネルギー:ダメージx^green;1.12^reset;"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset;最大呼吸量x^green;2^reset;\n^yellow;^reset; 長剣/エネルギー: ダメージ x^green;1.12^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ハザード乳房板"
+      "value": "ハザードの胸当て"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Max Breath x^green;2^reset;\r\n^yellow;^reset; Longsword/Energy: Damage x^green;1.12^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset;最大呼吸量x^green;2^reset;\n^yellow;^reset; 長剣/エネルギー: ダメージ x^green;1.12^reset;"
     }
   ]
 ]

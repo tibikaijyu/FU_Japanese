@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "このコードを読むには、^orange;個人用トライコーダー^reset; を使用して、本 アイコンをクリックします。"
+      "value": "このコーデックスを読むには、^orange;個人用トライコーダー^reset;を使って、本のアイコンをクリックしてください。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/longContentPages/0",
-      "value": "アガラン種の起源は長い間議論されてきた。 現在進行中の議論には多くの要因が関わっていますが、その謎への最大の貢献は、彼らが宇宙を通じて自分自身を分散させる方法です。 船や技術が必要な私たちも、Agaransは単純に^green;を胞子雲^reset;を放出することができ、最終的にはその異常に弾力的な構造のために大気中を進む方法を見つける人もいます。\n\nさらに珍しいのは、これらの胞子がどれほど難しいかを調べることです! これらの胞子の構造は変化し続けており、詳細な分析は遅くなります。 これまでのところ示されている証拠に基づいて、いくつかの結論に達しています。\n\n全てのアガランは窒素を含まない大気の影響でかなり致命的です。 そのような場所では、最終的には窒息が生じる。それは、それらがそれに伴う(相互的にも外部的にも)ブリスターリングを生き残ることができる場合です。\n-アガランは単に理解するのが難しいだけでなく、音を作り出す能力は、ハムのような音を作り出す速い振動に依存します。 私たちの翻訳者はこれらの音の放出を模倣することはできません。 そのため、この種は非常に理解できない。\n- 内臓のセットを完全に再編成したにもかかわらず、遺伝的レベルでフロランと直接結びついている(そして、その目的を推測するしかできない新しい器官)。 ホウレンソウの胞子がフローランに影響を及ぼし、宿主の体に遺伝的に突然変異を及ぼしたと考えられている。\n- アガランが放つ胞子は、数キロメートル離れた場所からでも、温かい水分、特に血液の発生源を追跡し、風に乗ってその標的へ到達できる。 賢くないが、これまでこの種の生物によって示されなかった行動である。\n\nこれらの生物が発する胞子によって ^red;例外的に^reset; 致命的であり、これらの胞子によって殺害された者は、 寄生虫の宿主になる。 この寄生虫はすぐにホスト中枢神経系を「ハイジャック」します。 この時点で、アガラン意識が生まれます。 私は、この種の一族に気づいている探検家には、この理由からはっきりさせておくことをお勧めします。 コロニー全体が、雲によって数日で滅ぼされているという話があります。\n\n\n    "
+      "value": "アガランという種族の起源については、長く議論が続いている。論点は多いが、最大の謎は、彼らがどうやって宇宙へ広がっていくかだ。我々には船や技術が必要だが、アガランは単に^green;胞子雲を放出^reset;すればよい。胞子の構造は並外れて頑丈なため、いずれその一部は大気を越えて進んでいく。\n\nさらに奇妙なのは、胞子を調べることすら難しい点だ！ 胞子の構造は絶えず変化し、詳細な分析は遅々として進まない。それでも、これまでの証拠からいくつかの結論が得られた。\n\n- アガランは、窒素を欠く大気から致命的な影響を受ける。そうした場所では、いずれ窒息する。それも、内外に生じる水疱を生き延びられればの話だ。\n- アガランの言葉が理解しづらいのは、単なる言語の問題ではない。彼らは素早い振動で、ハミングのような音を発する。我々の翻訳機は、その音調を再現できない。このため、彼らの言葉はほとんど理解できない。\n- 内臓の配置が完全に変わり、目的を推測するしかない新たな器官まであるにもかかわらず、彼らは遺伝子レベルでフローランと直接つながっている。胞子がフローランに作用し、宿主の体を遺伝的に変異させたと考えられる。\n- アガランの胞子は、数キロメートル先にある温かな水分、特に血液の発生源を追跡し、風を利用して標的へ到達できる。知性はないものの、この種の生物では従来見られなかった、何らかの行動であることは確かだ。\n\nこの生物の胞子は、^red;極めて^reset;致命的となり得る。胞子に殺された者の体内には寄生体が宿る。それは直ちに宿主の中枢神経系を乗っ取る。この時点で、アガランの意識が生まれるのだ。このため、彼らの集団を見つけた探検家には、近寄らないよう忠告する。胞子雲によって、植民地全体が数日で壊滅したという話もある。\n\n\n    "
     }
   ],
   [
@@ -45,6 +45,18 @@
       "op": "replace",
       "path": "/title",
       "value": "アガラン族"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/longContentPages/0",
+      "value": "The origin of the Agaran species has long been disputed. There are many factors at play in the ongoing argument, but the largest contributor to their mystery is how they disperse themselves through the cosmos. While the rest of us require ships and technology, Agarans are able to simply ^green;emit a spore cloud^reset; and eventually some will find their way through the atmosphere due to their unusually resilient structure.\r\n\r\nEven more unusual is how difficult these spores are to even examine! The structure of these spores is ever-shifting which makes any detailed analysis slow-going. We've been able to come to several conclusions based on the evidence presented thus far however:\r\n\r\n- All Agarans are quite fatally affected by any atmosphere lacking nitrogen. Any such place results in their eventual suffocation, and that's if they are able to survive the blistering that accompanies it (both interally and externally).\r\n- An Agaran is not merely hard to understand - their ability to create sounds relies on swift vibrations that creates a hum-like sound. Our translators are not able to mimic these tonal emissions. This makes the species quite unintelligible.\r\n- They are linked directly to Florans at the genetic level, despite having a completely re-arranged set of internal organs (and some new organs the purpose of which we can only guess). It is believed that spores affected Florans, and genetically mutated their hosts bodies.\r\n- The spores emitted from an Agaran are able to track sources of warm moisture (especially blood) from several kilometers away and use wind to reach their target. While not sapient, it is most certainly some sort of behavior previously not displayed by this sort of organism.\r\n\r\nThe spores emitted by these creatures can prove ^red;exceptionally^reset; fatal, and any individual killed by these spores will become a host to a parasite within. This parasite will immediately 'hijack' the hosts central nervous system. At this point the Agaran conciousness is born. I advise any explorers that notice a clan of this species to stay clear for this reason. There are tales of entire colonies being decimated in a matter of days by spore clouds.\r\n\r\n\r\n    "
+    },
+    {
+      "op": "replace",
+      "path": "/longContentPages/0",
+      "value": "アガランという種族の起源については、長く議論が続いている。論点は多いが、最大の謎は、彼らがどうやって宇宙へ広がっていくかだ。我々には船や技術が必要だが、アガランは単に^green;胞子雲を放出^reset;すればよい。胞子の構造は並外れて頑丈なため、いずれその一部は大気を越えて進んでいく。\n\nさらに奇妙なのは、胞子を調べることすら難しい点だ！ 胞子の構造は絶えず変化し、詳細な分析は遅々として進まない。それでも、これまでの証拠からいくつかの結論が得られた。\n\n- アガランは、窒素を欠く大気から致命的な影響を受ける。そうした場所では、いずれ窒息する。それも、内外に生じる水疱を生き延びられればの話だ。\n- アガランの言葉が理解しづらいのは、単なる言語の問題ではない。彼らは素早い振動で、ハミングのような音を発する。我々の翻訳機は、その音調を再現できない。このため、彼らの言葉はほとんど理解できない。\n- 内臓の配置が完全に変わり、目的を推測するしかない新たな器官まであるにもかかわらず、彼らは遺伝子レベルでフローランと直接つながっている。胞子がフローランに作用し、宿主の体を遺伝的に変異させたと考えられる。\n- アガランの胞子は、数キロメートル先にある温かな水分、特に血液の発生源を追跡し、風を利用して標的へ到達できる。知性はないものの、この種の生物では従来見られなかった、何らかの行動であることは確かだ。\n\nこの生物の胞子は、^red;極めて^reset;致命的となり得る。胞子に殺された者の体内には寄生体が宿る。それは直ちに宿主の中枢神経系を乗っ取る。この時点で、アガランの意識が生まれるのだ。このため、彼らの集団を見つけた探検家には、近寄らないよう忠告する。胞子雲によって、植民地全体が数日で壊滅したという話もある。\n\n\n    "
     }
   ]
 ]

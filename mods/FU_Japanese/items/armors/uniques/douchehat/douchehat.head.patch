@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "王の紋章。\n^cyan;無効化 ^reset;: ^red;コモンセンス ^reset;, ^red;カリスマ ^reset;"
+      "value": "中二病の証。\n^cyan;無効化^reset;: ^red;常識^reset;、^red;カリスマ^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ダッシュハット"
+      "value": "嫌なヤツの帽子"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Mark of the Edgelord.\r\n^cyan;Immune^reset;: ^red;Common Sense^reset;, ^red;Charisma^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "中二病の証。\n^cyan;無効化^reset;: ^red;常識^reset;、^red;カリスマ^reset;"
     }
   ]
 ]

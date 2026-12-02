@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "スタックを 100s, 10s に分割します。\nそして 1s (出来る限り)。\nアイテム-ネットワーク対応。"
+      "value": "スタックを、可能な限り100個ずつ、10個ずつ、\n1個ずつに分割する。\nアイテムネットワーク対応。"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/subtitle",
       "value": "スマートボックス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Splits a stack into 100s, 10s,\r\nand 1s (as well as it can).\r\nItem-Network compatible."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "スタックを、可能な限り100個ずつ、10個ずつ、\n1個ずつに分割する。\nアイテムネットワーク対応。"
     }
   ]
 ]

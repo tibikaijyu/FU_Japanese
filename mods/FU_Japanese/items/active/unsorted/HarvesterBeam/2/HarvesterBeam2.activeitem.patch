@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "左クリック:作物/花/木の迅速な収穫。\n右クリック:土まで"
+      "value": "左クリック：作物・花・木を素早く収穫\n右クリック：土を耕す"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ハーベスター・ビームガンII"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Left-click: quick harvest of crops/flowers/trees.\r\nRight-click: till soil"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "左クリック：作物・花・木を素早く収穫\n右クリック：土を耕す"
     }
   ]
 ]

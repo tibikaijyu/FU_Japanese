@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "チタンカタナ"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An exceptionally fine sword.\r\n^yellow;4 hit combo^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "極上の剣。\n^yellow;4 ヒットコンボ^reset;"
+    }
   ]
 ]

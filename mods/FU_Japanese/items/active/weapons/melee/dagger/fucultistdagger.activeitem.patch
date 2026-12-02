@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "頑丈で、鋭いエッジを保ちます。\n^cyan;出血を引き起こす^reset;"
+      "value": "頑丈で、鋭い切れ味を保つ。\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "マスターナイフ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Sturdy, and keeps a keen edge.\r\n^cyan;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "頑丈で、鋭い切れ味を保つ。\n^cyan;出血を付与^reset;"
     }
   ]
 ]

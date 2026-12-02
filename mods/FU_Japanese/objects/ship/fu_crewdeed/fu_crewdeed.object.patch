@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/deed/grumbleText/enclosedArea",
-      "value": "区域は囲まれていない"
+      "value": "エリアが囲まれていません"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/deed/grumbleText/notByos",
-      "value": "BYOSのみ"
+      "value": "BYOS専用"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/deed/grumbleText/notShip",
-      "value": "船上に置く必要があります。"
+      "value": "自分の船に設置する必要があります"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/deed/grumbleText/otherDeed",
-      "value": "部屋で別の行為"
+      "value": "同じ部屋に別の契約書があります"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/deed/grumbleText/tagCriteria",
-      "value": "必須 <tagAmount> より多くのタイル <tagName> オブジェクト"
+      "value": "<tagName>の設備が、あと<tagAmount>タイル分必要です"
     }
   ],
   [
@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "少なくとも一つのドア、光源、いくつかの家具を備えた囲まれた建物に入れれば、^yellow;船員+1^reset;! ^red;BYOSのみ^reset;"
+      "value": "少なくとも一つのドア、光源、家具のある囲まれた建物に設置すると、^yellow;船員+1^reset;！ ^red;BYOS専用^reset;"
     }
   ],
   [

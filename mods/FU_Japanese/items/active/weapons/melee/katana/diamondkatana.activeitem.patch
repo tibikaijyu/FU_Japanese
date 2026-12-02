@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "両手、輝くダイヤモンド。 非常に美しく、致命的です。\n^yellow;8 ヒットコンボ^reset;"
+      "value": "輝くダイヤモンド製の両手刀。並外れた美しさと殺傷力を誇る。\n^yellow;8ヒットコンボ^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ダイヤモンドカタナ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Two-handed, shining diamond. Exceptionally beautiful and deadly.\r\n^yellow;8 hit combo^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "輝くダイヤモンド製の両手刀。並外れた美しさと殺傷力を誇る。\n^yellow;8ヒットコンボ^reset;"
     }
   ]
 ]

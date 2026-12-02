@@ -295,25 +295,25 @@ function populateMaterialsList()
             -- Search for dungeons in spaceLayer. If exists in dungeon's list, look for name. Else, unknown dungeon.
             if (parameters.spaceLayer and parameters.spaceLayer.dungeons) then
                 for _,dungeon in pairs(parameters.spaceLayer.dungeons) do
-                    addText(dungeons[dungeon] or "不明［"..dungeon.."]")
+                    addText(dungeons[dungeon] or "不明["..dungeon.."]")
                 end
             end
             -- Search for dungeons in atmosphereLayer. If exists in dungeon's list, look for name. Else, unknown dungeon.
             if (parameters.atmosphereLayer and parameters.atmosphereLayer.dungeons) then
                 for _,dungeon in pairs(parameters.atmosphereLayer.dungeons) do
-                    addText(dungeons[dungeon] or "不明［"..dungeon.."]")
+                    addText(dungeons[dungeon] or "不明["..dungeon.."]")
                 end
             end
             -- Search for dungeons in surfaceLayer. If exists in dungeon's list, look for name. Else, unknown dungeon.
             if (parameters.surfaceLayer and parameters.surfaceLayer.dungeons) then
                 for _,dungeon in pairs(parameters.surfaceLayer.dungeons) do
-                    addText(dungeons[dungeon] or "不明［"..dungeon.."]")
+                    addText(dungeons[dungeon] or "不明["..dungeon.."]")
                 end
             end
             -- Search for dungeons in subsurfaceLayer. If exists in dungeon's list, look for name. Else, unknown dungeon.
             if (parameters.subsurfaceLayer and parameters.subsurfaceLayer.dungeons) then
                 for _,dungeon in pairs(parameters.subsurfaceLayer.dungeons) do
-                    addText(dungeons[dungeon] or "不明［"..dungeon.."]")
+                    addText(dungeons[dungeon] or "不明["..dungeon.."]")
                 end
             end
             -- Search for dungeons in undergroundLayers. If exists in dungeon's list, look for name. Else, unknown dungeon.
@@ -321,14 +321,14 @@ function populateMaterialsList()
                 for _,layer in pairs(parameters.undergroundLayers) do
                     -- you have to go in every layer inside undergroundLayers
                     for _,dungeon in pairs(layer.dungeons) do
-                        addText(dungeons[dungeon] or "不明［"..dungeon.."]")
+                        addText(dungeons[dungeon] or "不明["..dungeon.."]")
                     end
                 end
             end
             -- Search for dungeons in corelayer. If exists in dungeon's list, look for name. Else, unknown dungeon.
             if (parameters.coreLayer and parameters.coreLayer.dungeons) then
                 for _,dungeon in pairs(parameters.coreLayer.dungeons) do
-                    addText(dungeons[dungeon] or "不明［"..dungeon.."]")
+                    addText(dungeons[dungeon] or "不明["..dungeon.."]")
                 end
             end
         else

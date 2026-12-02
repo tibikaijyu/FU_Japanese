@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "結晶エネルギーで脈打つ。\n^cyan;ブロックを破る^reset;\n^yellow;マイクロバーストを生成^reset;"
+      "value": "結晶のエネルギーで脈打つ。\n^cyan;ブロックを破壊^reset;\n^yellow;マイクロバーストを発生^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ルナリストライカー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Pulsing with crystalline energy.\r\n^cyan;Breaks blocks^reset;\r\n^yellow;Spawns microbursts^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "結晶のエネルギーで脈打つ。\n^cyan;ブロックを破壊^reset;\n^yellow;マイクロバーストを発生^reset;"
     }
   ]
 ]

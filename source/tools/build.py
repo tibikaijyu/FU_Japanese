@@ -20,6 +20,45 @@ MOD_VERSION = '0.2.4'
 NUMBERS = re.compile(r'(?<![A-Za-z_.])\.\d+|\d+(?:[.,]\d+)*')
 COLORS = re.compile(r'\^[^;\n]*;')
 RESIDUAL_MARKERS = re.compile(r'__(?:PH|TERM|NUM|KEEP)\d+__|\b(?:ZXQ|QZX)\d+(?:ZXQ|QZX)\b')
+# Native Indix tooltip: one missing semicolon joins 25 to the color name.
+# Pin the entire LF English passage; source guards and catalog IDs stay exact.
+# Accept the historical form during intermediate followup replay. Final output
+# must still match the current reviewed manual translation byte for byte.
+SOURCE_COLOR_REPAIRS = {
+    'de986d1c2904ca4c9b622e6989679565a41b05f3b8057793e2468b358ad40fc1':
+        ('^green25^reset;', '^green;25^reset;'),
+    # Kyani's national-weapon line omits both reset semicolons.
+    '9673cf3033098ca8e6c5c26580b9f5dacf20106363d920626c1898252394d0e0':
+        ('^reset ', '^reset; '),
+    # Viera places the percent sign inside the reset tag on one weakness.
+    'fe8da677a119d4080d8821a4a2b71eeec40d2ca714af120b21c832bd3d999bae':
+        ('^reset%;', '^reset;%'),
+}
+# This exact static Droden tooltip ends in "%Electric", a literal percentage
+# followed by an attribute name. The generic token scanner sees a printf %E.
+# Normalize only this reviewed passage for validation. The second spelling is
+# the historical Japanese artifact accepted during immutable followup replay.
+SOURCE_LITERAL_PERCENT_SUFFIXES = {
+    '60a5a27c8efdd3fffc38d16cd2acd8330c76da884b8896cd4bf97fd8182f4de6':
+        ('%Electric', '%E電気'),
+    'e66e0dcf5c6fcce5a38f296df23a6cd5bbd19660b1e9808ee96fc368d9369ec0':
+        ('%Electric', '%E電気'),
+}
+# Reviewed population, ages, and two wager passages use billion/million units.
+# Pin each complete source and its exact Japanese magnitude; only numeric
+# comparison uses the English expression. Guards and displayed text stay exact.
+SOURCE_NUMBER_EQUIVALENCES = {
+    'c1a212edbb8a06e78e0d6695f34726c336084576463340588ef90b75728fc75d':
+        ('65 billion', '650億'),
+    '5810eac4461ad207c293027be3d675d0a8a2a6bf2a9a75bfb6a2a3ec21881fb3':
+        ('12 million', '1,200万'),
+    '30228952c0d2411015f7c787b6fce8bc78770dbee61a68c0f56c4d262040f4a3':
+        ('4 million', '400万'),
+    'c60167336dd13065f60a36e5a3b05274a0b753fe6dad770e437489cf51622859':
+        ('4 million', '400万'),
+    '3851019eb5d1cdeb45dcd1fa5ff1bf655b4d1a533ab91b470ebaec744fb2aafc':
+        ('90 million', '9,000万'),
+}
 
 
 def load_mapping(path):
@@ -36,17 +75,38 @@ def number_list(value):
     return NUMBERS.findall(PROTECTED.sub('', value))
 
 
+def number_comparison_target(source, target):
+    digest = hashlib.sha256(source.replace('\r\n', '\n').encode('utf-8')).hexdigest()
+    equivalent = SOURCE_NUMBER_EQUIVALENCES.get(digest)
+    if equivalent:
+        english, japanese = equivalent
+        pattern = r'(?<![0-9.,])' + re.escape(japanese) + r'(?![0-9.,十百千万億兆京])'
+        if source.count(english) == 1 and len(re.findall(pattern, target)) == 1:
+            return re.sub(pattern, english, target)
+    return target
+
+
 def check_translation(source, target):
     problems = []
     if not isinstance(target, str) or not target.strip():
         return ['empty_or_nonstring_translation']
+    source_digest = hashlib.sha256(source.replace('\r\n', '\n').encode('utf-8')).hexdigest()
+    repair = SOURCE_COLOR_REPAIRS.get(source_digest)
+    if repair:
+        source = source.replace(*repair)
+        target = target.replace(*repair)
+    literal_percent = SOURCE_LITERAL_PERCENT_SUFFIXES.get(source_digest)
+    if literal_percent:
+        original, historical = literal_percent
+        source = source.replace(original, '% ' + original[1:])
+        target = target.replace(historical, '% ' + historical[2:])
     if collections.Counter(tokens(source)) != collections.Counter(tokens(target)):
         problems.append('protected_token_mismatch')
     if COLORS.findall(source) != COLORS.findall(target):
         problems.append('color_sequence_mismatch')
     if source.count('\n') != target.count('\n'):
         problems.append('newline_count_mismatch')
-    if collections.Counter(number_list(source)) - collections.Counter(number_list(target)):
+    if collections.Counter(number_list(source)) - collections.Counter(number_list(number_comparison_target(source, target))):
         problems.append('source_numeric_value_missing')
     if RESIDUAL_MARKERS.search(target):
         problems.append('temporary_marker_leftover')
@@ -146,6 +206,11 @@ def build(project, upstream, machine_path, out, append_basis_inputs=None, asset_
         partial_methods.update({key:('machine_terminology' if path.name=='partial_residual_terms.json' else 'machine_repaired') for key in mapping})
     manual = {}
     for path in sorted((project/'source').glob('manual_*.json')):
+        # Historical followup payloads validate the original generated baseline.
+        # Apply current semantic overrides once those immutable payloads are in
+        # place, including every known source-line-ending variant.
+        if path.name == 'manual_semantic_review.json' and not (asset_only or indexed_assets):
+            continue
         manual.update(load_mapping(path))
     glossary = {k.casefold():v for k,v in load_mapping(project/'source/glossary.json').items()}
     def select_translation(source):
@@ -215,6 +280,8 @@ def build(project, upstream, machine_path, out, append_basis_inputs=None, asset_
             coverage['methods_unique_sources'] = {method:len({row['source'] for row in kept if row['method']==method}) for method in ('manual','glossary','machine_repaired','machine_terminology','machine')}
             coverage['categories'] = {category:{'extracted':sum(row['category']==category for row in all_catalog),'translated':sum(row['category']==category for row in kept)} for category in sorted({row['category'] for row in all_catalog})}
             coverage_path.write_text(json.dumps(coverage,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
+        from semantic_overrides import apply as apply_semantic_overrides
+        apply_semantic_overrides(project, out, only_assets={asset_only})
         print(json.dumps({'asset':asset_only,'translated_rows':len(selected),'patch_groups':len(groups),'coverage_updated':coverage_path.exists()},ensure_ascii=False,indent=2))
         return
     if indexed_assets:
@@ -278,6 +345,8 @@ def build(project, upstream, machine_path, out, append_basis_inputs=None, asset_
             coverage = json.loads(coverage_path.read_text(encoding='utf-8'))
             coverage['append_coverage'] = append_report
             dump(coverage_path,coverage)
+        from semantic_overrides import apply as apply_semantic_overrides
+        apply_semantic_overrides(project, out, only_assets=set(assets))
         print(json.dumps({'mode':'indexed_assets','assets':report_assets,'asset_count':len(assets),'direct_groups':len(all_direct),'append_groups':sum(r['append_groups'] for r in report_assets),'full_groups':sum(r['full_groups'] for r in report_assets)},ensure_ascii=False,indent=2))
         return
     patches = collections.defaultdict(list)
@@ -434,6 +503,10 @@ def build(project, upstream, machine_path, out, append_basis_inputs=None, asset_
         results = [json.loads(line) for line in (project/'source/translated_catalog.jsonl').read_text(encoding='utf-8').splitlines()]
         lua_report = json.loads((project/'reports/lua_validation.json').read_text(encoding='utf-8'))
         kept = json.loads((project/'reports/retained.json').read_text(encoding='utf-8'))
+    from semantic_overrides import apply as apply_semantic_overrides
+    semantic_report = apply_semantic_overrides(project, out, update_build_reports=True)
+    if semantic_report['reviewed_sources']:
+        results = [json.loads(line) for line in (project/'source/translated_catalog.jsonl').read_text(encoding='utf-8').splitlines()]
     report = {
         'upstream_commit':UPSTREAM_COMMIT,
         'upstream_metadata_version':'6.5.8',
@@ -453,6 +526,7 @@ def build(project, upstream, machine_path, out, append_basis_inputs=None, asset_
         'rejected_reasons':dict(collections.Counter(x for r in rejected for x in r['reasons'])),
         'runtime_tested':False,
         'followup_022':followup_report,
+        'semantic_review':semantic_report,
         'baseline_runtime_confirmation':{'version':'0.1.1','confirmed_by':'user','scope':'Game starts and Japanese text is displayed; not an exhaustive screen audit.'},
         'append_coverage':append_report,
         'embedded_coverage':embedded_report,

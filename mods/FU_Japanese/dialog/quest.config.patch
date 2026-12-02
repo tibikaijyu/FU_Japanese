@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/barter/trade/skath/default/0",
-      "value": "この商品を持ってきてくれてありがとう。 以下は <receivedItems> <questGiver> 必要だ"
+      "value": "品物を持ってきてくれてありがとう。これが<questGiver>の必要としていた<receivedItems>だ。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/borrow/giftProvided/skath/default/0",
-      "value": "もちろん、私は<questGiver>my<item>を貸し出します。"
+      "value": "もちろん、<questGiver>に私の<item>を貸すよ。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/borrow/giftProvided/skath/default/1",
-      "value": "<questGiver> に my<item> が必要であれば、確実に借りることができます。"
+      "value": "私の<item>が<questGiver>に必要なら、もちろん貸すよ。"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/bribe/giftAccepted/skath/default/0",
-      "value": "では、<questGiver>は賄いに頼っているのでしょうか? よし、それじゃあ、感謝の気持ちを伝えてくれ。"
+      "value": "今度は<questGiver>も賄賂に頼るようになったか？ よかろう、感謝を伝えてくれ。"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/bribe/giftAccepted/skath/default/1",
-      "value": "<questGiver>はギフトを送りましたか? それとも、もっと贈賄でしょうか?"
+      "value": "この贈り物は<questGiver>からか？ それとも、賄賂というべきかな？"
     }
   ],
   [
@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/bribe/giftAccepted2/skath/default/0",
-      "value": "知りたいのです <questGiver> オレに望んでるけど..."
+      "value": "だが、<questGiver>が私に何を望んでいるのかは知りたいな……。"
     }
   ],
   [
@@ -92,7 +92,7 @@
     {
       "op": "replace",
       "path": "/bribe/requestAdditionToHouse/skath/default/1",
-      "value": "甘い! この贈り物を家に置けませんか。 きっと素晴らしく見えると思います!"
+      "value": "いいね！ この贈り物を家に置いてくれる？ きっとよく似合うと思う！"
     }
   ],
   [
@@ -128,7 +128,7 @@
     {
       "op": "replace",
       "path": "/collect_gift/giftProvided/skath/default/0",
-      "value": "以下がリクエストした <item> です。 必要なのが <questGiver> です。"
+      "value": "頼まれた<item>だ。<questGiver>が必要としていた品だといいが。"
     }
   ],
   [
@@ -140,7 +140,7 @@
     {
       "op": "replace",
       "path": "/collect_gift/giftProvided/skath/default/1",
-      "value": "<item> は <questGiver> のリクエストです。"
+      "value": "これが、<questGiver>の求めていた<item>だ。"
     }
   ],
   [
@@ -152,7 +152,7 @@
     {
       "op": "replace",
       "path": "/escort/found/skath/default/0",
-      "value": "道に迷ったと思う。 <questGiver> に戻してください。"
+      "value": "道に迷ったみたいだ……<questGiver>の所へ連れ戻してくれないか？"
     }
   ],
   [
@@ -164,7 +164,7 @@
     {
       "op": "replace",
       "path": "/escort/found/skath/default/1",
-      "value": "道に迷った...。 <questGiver> に戻してください。"
+      "value": "道に迷ってしまった……<questGiver>の所へ連れ戻してもらえないか？"
     }
   ],
   [
@@ -176,7 +176,7 @@
     {
       "op": "replace",
       "path": "/escort_trade/collectDelivery/skath/default/0",
-      "value": "配達をお願いできますか。"
+      "value": "私宛ての配達物を持ってきたのか？"
     }
   ],
   [
@@ -200,7 +200,7 @@
     {
       "op": "replace",
       "path": "/extort/giftProvided/skath/default/0",
-      "value": "負けたときはわかっている。 では <item> を取ってください。"
+      "value": "自分の負けくらい分かる……私の<item>を持っていけ。だが、もう構うな！"
     }
   ],
   [
@@ -212,7 +212,7 @@
     {
       "op": "replace",
       "path": "/extort/giftProvided/skath/default/1",
-      "value": "<questGiver>は名誉を失った。 よければ、<item> をとってください!"
+      "value": "<questGiver>は名誉を失ったな。よかろう、<item>を持っていけ！"
     }
   ],
   [
@@ -224,7 +224,7 @@
     {
       "op": "replace",
       "path": "/gift/giftAccepted/skath/default/0",
-      "value": "この贈り物はとても良いです! <questGiver> ありがとうございました!"
+      "value": "とてもいい贈り物だ！ <questGiver>にお礼を伝えてくれ！"
     }
   ],
   [
@@ -236,7 +236,7 @@
     {
       "op": "replace",
       "path": "/gift/giftAccepted/skath/default/1",
-      "value": "<questGiver> ありがとうございました。 この贈り物は素晴らしいです!"
+      "value": "<questGiver>にお礼を伝えてもらえるか？ すばらしい贈り物だ！"
     }
   ],
   [
@@ -308,7 +308,7 @@
     {
       "op": "replace",
       "path": "/hat/crafted/skath/default/1",
-      "value": "終わりました! これを <questGiver> に持っていきますか?"
+      "value": "できたぞ！ これを<questGiver>に届けてくれるか？"
     }
   ],
   [
@@ -320,7 +320,7 @@
     {
       "op": "replace",
       "path": "/hat/crafting/skath/default/0",
-      "value": "材料を確保した? ちょっと待って、すぐに仕事に行くわ。"
+      "value": "材料がそろったのか？ 少し待ってくれ、すぐに作業に取りかかる……。"
     }
   ],
   [
@@ -332,7 +332,7 @@
     {
       "op": "replace",
       "path": "/hat/crafting/skath/default/1",
-      "value": "必要なものは全部君にあるぞ! ちょっと待って、私はちょうどクラフトする時間が必要です。"
+      "value": "必要なものは全てそろったようだな！ 少し待ってくれ。作るのに少し時間が要る……。"
     }
   ],
   [
@@ -356,7 +356,7 @@
     {
       "op": "replace",
       "path": "/helmet/crafted/skath/default/1",
-      "value": "終わりました! これを <questGiver> に持っていきますか?"
+      "value": "できたぞ！ これを<questGiver>に届けてくれるか？"
     }
   ],
   [
@@ -368,7 +368,7 @@
     {
       "op": "replace",
       "path": "/helmet/crafting/skath/default/0",
-      "value": "材料を確保した? ちょっと待って、すぐに仕事に行くわ。"
+      "value": "材料がそろったのか？ 少し待ってくれ、すぐに作業に取りかかる……。"
     }
   ],
   [
@@ -380,7 +380,7 @@
     {
       "op": "replace",
       "path": "/helmet/crafting/skath/default/1",
-      "value": "必要なものは全部君にあるぞ! ちょっと待って、私はちょうどクラフトする時間が必要です。"
+      "value": "必要なものは全てそろったようだな！ 少し待ってくれ。作るのに少し時間が要る……。"
     }
   ],
   [
@@ -392,7 +392,7 @@
     {
       "op": "replace",
       "path": "/intimidate/intimidated/skath/default/0",
-      "value": "大丈夫、大丈夫。 落ち着いて、それを置くだけです <item>。"
+      "value": "分かった、分かった。落ち着いて、その<item>はしまってくれ。"
     }
   ],
   [
@@ -416,7 +416,7 @@
     {
       "op": "replace",
       "path": "/intimidate/notIntimidated/skath/default/1",
-      "value": "本当? <questGiver>はあなたにそれを怖がらせるように命令しましたか? 試してみてください。"
+      "value": "本気か？ <questGiver>は、そんなもので私を脅せと命じたのか？ 甘いな。"
     }
   ],
   [
@@ -428,7 +428,7 @@
     {
       "op": "replace",
       "path": "/kidnapping/followHome/skath/default/0",
-      "value": "<questGiver> へ帰ってきてください。"
+      "value": "<questGiver>のいる家まで、連れ戻してもらえないか？"
     }
   ],
   [
@@ -452,7 +452,7 @@
     {
       "op": "replace",
       "path": "/kidnapping/kidnappersDead/skath/default/0",
-      "value": "あなたはRhadeisによって送信されました! 助けてくれてありがとう!"
+      "value": "Rhadeisに頼まれて来たんだな！ 助けてくれてありがとう！"
     }
   ],
   [
@@ -464,7 +464,7 @@
     {
       "op": "replace",
       "path": "/kidnapping/kidnappersDead/skath/default/1",
-      "value": "私をその混乱から解放してくれてありがとう!"
+      "value": "あの厄介な状況から救い出してくれて、ありがとう！"
     }
   ],
   [
@@ -488,7 +488,7 @@
     {
       "op": "replace",
       "path": "/kill_npc/betray/skath/default/1",
-      "value": "マジで落ちたの? ファウル!"
+      "value": "本気で引っかかったのか？ 愚か者め！"
     }
   ],
   [
@@ -512,7 +512,7 @@
     {
       "op": "replace",
       "path": "/kill_npc/surrender/skath/default/0",
-      "value": "いつ敗れたか知っている。 武器を下ろしてください!"
+      "value": "自分の負けくらい分かる。武器を下ろしてくれ！"
     }
   ],
   [
@@ -524,7 +524,7 @@
     {
       "op": "replace",
       "path": "/kill_npc/surrender/skath/default/1",
-      "value": "あなたは強い人です! 降伏!"
+      "value": "君のほうが強い！ 降参だ！"
     }
   ],
   [
@@ -536,7 +536,7 @@
     {
       "op": "replace",
       "path": "/kill_npcs/assistantIntro/skath/default/0",
-      "value": "あいさつ <questGiver>は私に<enemy>と戦うのを手伝ってくれと頼まれました。"
+      "value": "こんにちは。<questGiver>に頼まれ、君の<enemy>との戦いを助けに来た。"
     }
   ],
   [
@@ -548,7 +548,7 @@
     {
       "op": "replace",
       "path": "/new_stock/trade/skath/default/0",
-      "value": "これを納品していただきありがとうございます。 <questGiver> が必要なのです。"
+      "value": "届けてくれてありがとう。これが<questGiver>の必要としていた品だ。"
     }
   ],
   [
@@ -560,7 +560,7 @@
     {
       "op": "replace",
       "path": "/request_craft/giftProvided/skath/default/0",
-      "value": "あなたが私に作ってもらった <item> です。"
+      "value": "これが、私に作ってほしいと頼んだ<item>だ。"
     }
   ],
   [
@@ -572,7 +572,7 @@
     {
       "op": "replace",
       "path": "/request_craft/giftProvided/skath/default/1",
-      "value": "私はこれを <item> 前に どうぞお持ちください!"
+      "value": "この<item>は、さっき作ったものだ。受け取ってくれ！"
     }
   ],
   [
@@ -584,7 +584,7 @@
     {
       "op": "replace",
       "path": "/return_stolen/objectTaken/skath/default/0",
-      "value": "私は誓います、その<item>は合法的に取得されました!"
+      "value": "名誉にかけて誓う。その<item>は合法的に手に入れたものだ！"
     }
   ],
   [
@@ -596,7 +596,7 @@
     {
       "op": "replace",
       "path": "/return_stolen/objectTaken/skath/default/1",
-      "value": "私はそれを借りました <item> 許可を得て - 私は誓います!"
+      "value": "その<item>は、許可をもらって借りたんだ。誓って本当だ！"
     }
   ],
   [

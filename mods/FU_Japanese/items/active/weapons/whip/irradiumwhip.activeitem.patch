@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "インラジウムでコーティングしたホイップ。 レッド\n^cyan;放射線照射による熱傷^reset;"
+      "value": "イラジウムで覆われた鞭。イカしてる。\n^cyan;放射線熱傷を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "赤外線ホイップ"
+      "value": "イラジウムの鞭"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A whip coated in irradium. Rad.\r\n^cyan;Inflicts Radiation Burn^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "イラジウムで覆われた鞭。イカしてる。\n^cyan;放射線熱傷を付与^reset;"
     }
   ]
 ]

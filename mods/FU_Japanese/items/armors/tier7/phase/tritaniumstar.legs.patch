@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;20^reset;% スピード、ジャンプ\n^yellow;^reset; ^green;0.8^reset;% 霊元\n^yellow;^reset; +^Green;3^reset;% クリティカルチャンス\n^yellow;^reset; ^cyan;免疫^reset;:圧力、ほとんどのタイル、すべての雷。^reset;"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;20^reset;% 移動速度, ジャンプ力\n^yellow;^reset; ^green;0.8^reset;% 再生\n^yellow;^reset; +^Green;3^reset;% クリティカル率\n^yellow;^reset; ^cyan;免疫^reset;:圧力、ほとんどのタイル、すべての雷。^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "位相グレフ"
+      "value": "フェーズのすね当て"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;20^reset;% Speed, Jump\r\n^yellow;^reset; ^green;0.8^reset;% Regen\r\n^yellow;^reset; +^Green;3^reset;% Crit Chance\r\n^yellow;^reset; ^cyan;Immune^reset;: Pressure, Most Tiles, All Lightning^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;20^reset;% 移動速度, ジャンプ力\n^yellow;^reset; ^green;0.8^reset;% 再生\n^yellow;^reset; +^Green;3^reset;% クリティカル率\n^yellow;^reset; ^cyan;免疫^reset;:圧力、ほとんどのタイル、すべての雷。^reset;"
     }
   ]
 ]

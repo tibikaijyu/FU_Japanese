@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^cyan;無効化^reset;:泥のゆっくり\n^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;2^reset;% クリティカルチャンス\n^yellow;^reset; エネルギー:損傷x^green;1.15^reset; そして+^green;15^reset;% 犯罪被害"
+      "value": "^cyan;無効化^reset;:泥による減速\n^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;2^reset;% クリティカル率\n^yellow;^reset; エネルギー: ダメージ x^green;1.15^reset; および +^green;15^reset;% クリティカルダメージ"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ワンダーパンツ"
+      "value": "ワンダラーのパンツ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Immune^reset;: Mud Slow\r\n^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;2^reset;% Crit Chance\r\n^yellow;^reset; Energy: Damage x^green;1.15^reset; and +^green;15^reset;% Crit Damage"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;無効化^reset;:泥による減速\n^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;2^reset;% クリティカル率\n^yellow;^reset; エネルギー: ダメージ x^green;1.15^reset; および +^green;15^reset;% クリティカルダメージ"
     }
   ]
 ]

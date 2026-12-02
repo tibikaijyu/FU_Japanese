@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ターゲットを噛む残酷に効率的なブレード。\n^cyan;出血を引き起こす^reset;"
+      "value": "標的を噛み砕く、恐ろしく効率的な刃。\n^cyan;出血を付与^reset;"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "サイズにそれらをカットする時間。\n^cyan;重出血の原因^reset;"
+      "value": "敵の身の程を思い知らせる時間だ。\n^cyan;重度の出血を付与^reset;"
     }
   ],
   [
@@ -45,6 +45,30 @@
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
       "value": "^cyan;虐殺刃^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A brutally efficient blade that chews targets up.\r\n^cyan;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "標的を噛み砕く、恐ろしく効率的な刃。\n^cyan;出血を付与^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "Time to cut them down to size.\r\n^cyan;Causes Heavy Bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "敵の身の程を思い知らせる時間だ。\n^cyan;重度の出血を付与^reset;"
     }
   ]
 ]

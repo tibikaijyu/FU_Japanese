@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset;ロケット・グレネード発射器:損傷x^green;1.2^reset;\n^yellow;^reset; ^cyan;免疫^reset;焼成"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset;ロケット・グレネード発射器:ダメージx^green;1.2^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 炎上"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ジェンダルメ墓"
+      "value": "ジャンダルムのすね当て"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Rocket/Grenade Launcher: Damage x^green;1.2^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Burning"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset;ロケット・グレネード発射器:ダメージx^green;1.2^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 炎上"
     }
   ]
 ]

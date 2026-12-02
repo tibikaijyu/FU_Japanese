@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "火は、厄介なシャープなフレシェットのバースト。\n^yellow;出血を引き起こす^reset;"
+      "value": "鋭く研いだ凶悪なフレシェット弾を連続発射する。\n^yellow;出血を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "クランク大砲"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fires bursts of nasty sharpened flechettes.\r\n^yellow;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "鋭く研いだ凶悪なフレシェット弾を連続発射する。\n^yellow;出血を付与^reset;"
     }
   ]
 ]

@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "あなたのペットは火のオーラをゲット!\n^green;+20%^reset; 耐火性"
+      "value": "あなたのペットは火のオーラをゲット!\n^green;+20%^reset; 炎 耐性"
     }
   ],
   [
@@ -32,7 +32,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ファイアーオーラカラーI"
+      "value": "炎オーラの首輪I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Your pet gets a fire aura!\r\n^green;+20%^reset; Fire Resistance"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "あなたのペットは火のオーラをゲット!\n^green;+20%^reset; 炎 耐性"
     }
   ]
 ]

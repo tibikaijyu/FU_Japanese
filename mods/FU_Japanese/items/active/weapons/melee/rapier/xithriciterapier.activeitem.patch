@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "スリムで危険なスタイリングの宇宙力。\n^cyan;マイナーな脆弱性に影響を及ぼす^reset;"
+      "value": "スリムで危険なスタイリングの宇宙力。\n^cyan;軽度の脆弱を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "シトリシテラピエ"
+      "value": "ジスリサイトのレイピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Cosmic power in slim, dangerous styling.\r\n^cyan;Inflicts Minor Vulnerability^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "スリムで危険なスタイリングの宇宙力。\n^cyan;軽度の脆弱を付与^reset;"
     }
   ]
 ]

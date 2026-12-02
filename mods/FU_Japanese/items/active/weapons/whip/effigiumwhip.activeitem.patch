@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "幽霊のまつげ。 かなり短いが、スイング速い。\n^cyan;カリジンガスの影響^reset;"
+      "value": "幽霊のような鞭。やや短いが、素早く振れる。\n^cyan;暗黒ガスを付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "エフィギウムホイップ"
+      "value": "エフィギウムのムチ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A ghostly lash. Rather short but swings fast.\r\n^cyan;Inflicts Caliginous Gas^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "幽霊のような鞭。やや短いが、素早く振れる。\n^cyan;暗黒ガスを付与^reset;"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "魅力的な骨と木のスタッフが毒で滴り落ちる。\n^cyan;ハンティング武器^reset;"
+      "value": "毒が滴る、骨と木で作られた魅力的な杖。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "カルティスト戦士"
+      "value": "カルト信者の戦闘棍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A charming bone and wood staff dripping with poison.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "毒が滴る、骨と木で作られた魅力的な杖。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

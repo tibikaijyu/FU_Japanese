@@ -8,7 +8,19 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "パラシュート。 これ以上自由落下はありません!\n^cyan;免疫^reset; : 転倒被害と重力雨"
+      "value": "パラシュート。もう自由落下はおしまい！\n^cyan;無効化^reset;：落下ダメージ、重力雨"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A parachute. No more freefalling!\r\n^cyan;Immune^reset;: Fall Damage, Grav-Rain"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "パラシュート。もう自由落下はおしまい！\n^cyan;無効化^reset;：落下ダメージ、重力雨"
     }
   ]
 ]

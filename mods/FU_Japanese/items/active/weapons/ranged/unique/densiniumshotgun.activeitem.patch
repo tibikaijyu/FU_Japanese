@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "比類のないポテンシャルの急速な火災バースト。\n^yellow;5ラウンド 3 - ペレットバースト ^reset;\n^green;プラズマアルトファイアをリバウンドする^reset;"
+      "value": "比類ない威力を秘めた高速バースト射撃。\n^yellow;3粒の散弾を5点バースト^reset;\n^green;副射撃は跳ね返るプラズマ弾^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "デシニウムショットガン"
+      "value": "デンシニウム・ショットガン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Rapid-fire bursts of unmatched potential.\r\n^yellow;5-round 3-pellet bursts^reset;\r\n^green;Rebounding plasma alt-fire^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "比類ない威力を秘めた高速バースト射撃。\n^yellow;3粒の散弾を5点バースト^reset;\n^green;副射撃は跳ね返るプラズマ弾^reset;"
     }
   ]
 ]

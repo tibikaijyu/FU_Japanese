@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;4^reset;% クリティカルチャンス+^green;20^reset;% 犯罪被害\n^yellow;^reset; +^green;8^reset;% 速度・ジャンプ"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;4^reset;% クリティカル率, +^green;20^reset;% クリティカルダメージ\n^yellow;^reset; +^green;8^reset;% 移動速度/ジャンプ力"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "運用キャップ"
+      "value": "工作員の帽子"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;4^reset;% Crit Chance, +^green;20^reset;% Crit Damage\r\n^yellow;^reset; +^green;8^reset;% Speed/Jump"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;4^reset;% クリティカル率, +^green;20^reset;% クリティカルダメージ\n^yellow;^reset; +^green;8^reset;% 移動速度/ジャンプ力"
     }
   ]
 ]

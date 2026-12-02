@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "動的なダンパーを介して余分な保護層を提供し、高度なターゲティングHUDを有する。\n\n+^green;5^reset;%クリティカル チャンス\n+^cyan;15^reset;%防御技術保護。"
+      "value": "衝撃を減衰させる装置で守りをさらに固め、高性能の照準HUDも備えている。\n\nクリティカル率+^green;5^reset;%\n防御テックによる保護+^cyan;15^reset;%"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "エンフォーサーバトルヘルム"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Provides an extra layer of protection via kinetic dampener, and has an advanced targeting HUD.\r\n\n+^green;5^reset;% Crit Chance\r\n+^cyan;15^reset;% Defense Tech protection"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "衝撃を減衰させる装置で守りをさらに固め、高性能の照準HUDも備えている。\n\nクリティカル率+^green;5^reset;%\n防御テックによる保護+^cyan;15^reset;%"
     }
   ]
 ]

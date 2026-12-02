@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; -^green;20^reset;% 飢餓ドレインレート\n^yellow;^reset; +^green;8^reset;% ジャンプ速度。 +^green;0.5^reset;%クリティカル チャンス\n^yellow;^reset; ^cyan;免疫^reset;影影、狂気"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; -^green;20^reset;% 満腹度消費速度\n^yellow;^reset; +^green;8^reset;% 移動速度, ジャンプ力. +^green;0.5^reset;% クリティカル率\n^yellow;^reset; ^cyan;無効化^reset;: 闇の汚染, 狂気"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "アズンフード"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; -^green;20^reset;% Hunger Drain Rate\r\n^yellow;^reset; +^green;8^reset;% Speed, Jump. +^green;0.5^reset;% Crit Chance\r\n^yellow;^reset; ^cyan;Immune^reset;: Shadow Taint, Insanity"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; -^green;20^reset;% 満腹度消費速度\n^yellow;^reset; +^green;8^reset;% 移動速度, ジャンプ力. +^green;0.5^reset;% クリティカル率\n^yellow;^reset; ^cyan;無効化^reset;: 闇の汚染, 狂気"
     }
   ]
 ]

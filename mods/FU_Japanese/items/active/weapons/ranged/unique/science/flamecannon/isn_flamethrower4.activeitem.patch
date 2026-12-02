@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/altAbility/name",
-      "value": "火芽"
+      "value": "ファイアブラスト"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "かなり大きな火器。\n^yellow;焼失する影響^reset;"
+      "value": "かなり大きな火器。\n^yellow;炎上を付与^reset;"
     }
   ],
   [
@@ -44,7 +44,19 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "^cyan;フロースター^reset; ^yellow;^reset;"
+      "value": "^cyan;フレッシュロースター^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A rather large flame weapon.\r\n^yellow;Inflicts burning^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "かなり大きな火器。\n^yellow;炎上を付与^reset;"
     }
   ]
 ]

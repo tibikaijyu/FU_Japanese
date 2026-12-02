@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ゆっくりだが壊滅的。 ヘリン部門で禁止。\n^cyan;セットボーナスのプラズマ武器としてカウントします。^reset;\n^yellow;極限爆発^reset;\n^red;重装^reset;"
+      "value": "遅いが、壊滅的な威力。ヘリン宙域では禁止されている。\n^cyan;セットボーナスではプラズマ武器として扱われる^reset;\n^yellow;極大の爆発^reset;\n^red;重い^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "プラズマビームキャノン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Slow but devastating. Forbidden in the Helyn Sector.\r\n^cyan;Counts as plasma weapon for set bonuses^reset;\r\n^yellow;Extreme explosion^reset;\r\n^red;Heavy^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "遅いが、壊滅的な威力。ヘリン宙域では禁止されている。\n^cyan;セットボーナスではプラズマ武器として扱われる^reset;\n^yellow;極大の爆発^reset;\n^red;重い^reset;"
     }
   ]
 ]

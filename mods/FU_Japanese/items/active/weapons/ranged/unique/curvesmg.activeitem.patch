@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "プラズマ技術で人気の宇宙海賊。\n^yellow;+バウンシー&バーニー^reset;"
+      "value": "宇宙海賊に人気のプラズマ兵器。\n^yellow;跳弾と炎上のおまけ付き^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "ブレアブラスター"
+      "value": "ブリーチブラスター"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "プラズマ技術で人気の宇宙海賊。\n^yellow;+バウンシー&バーニー^reset;"
+      "value": "宇宙海賊に人気のプラズマ兵器。\n^yellow;跳弾と炎上のおまけ付き^reset;"
     }
   ],
   [
@@ -44,7 +44,31 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "^cyan;ブレアブラスター^reset; ^yellow;^reset;"
+      "value": "^cyan;ブリーチブラスター^reset; ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A space pirate favorite in plasma technology.\r\n^yellow;+Bouncy and Burny^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "宇宙海賊に人気のプラズマ兵器。\n^yellow;跳弾と炎上のおまけ付き^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "A space pirate favorite in plasma technology.\r\n^yellow;+Bouncy and Burny^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "宇宙海賊に人気のプラズマ兵器。\n^yellow;跳弾と炎上のおまけ付き^reset;"
     }
   ]
 ]

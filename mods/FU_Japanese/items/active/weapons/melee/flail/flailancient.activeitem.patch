@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "強力で、文言を楽しくする。\n^cyan;ブロックを破る^reset;\n^yellow;スタンの敵^reset;"
+      "value": "強烈な一撃で、存在感を存分に示そう。\n^cyan;ブロックを破壊^reset;\n^yellow;敵を気絶させる^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "古代ストライカー"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Powerful, statement making fun.\r\n^cyan;Breaks blocks^reset;\r\n^yellow;Stuns enemies^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "強烈な一撃で、存在感を存分に示そう。\n^cyan;ブロックを破壊^reset;\n^yellow;敵を気絶させる^reset;"
     }
   ]
 ]

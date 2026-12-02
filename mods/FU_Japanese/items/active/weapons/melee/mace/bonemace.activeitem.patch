@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "ボーンメイス"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Simple, but effective. Design by Sacre.\r\n^cyan;Floran^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "シンプルだが効果的。 デザインはSacre。\n^cyan;フローラン^reset;"
+    }
   ]
 ]

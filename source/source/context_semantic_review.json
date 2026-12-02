@@ -1,0 +1,62 @@
+[
+  {
+    "catalog": "translated_catalog.jsonl",
+    "id": "0262fc0acbedd69d798c",
+    "asset": "items/augments/extraspringaugment.augment",
+    "path": "/augment/displayName",
+    "source": "Spring",
+    "translation": "スプリング",
+    "review_scope": "whole_passage",
+    "rationale": "Spring names the jump/fall-protection EPP effect (+20% jump, no fall damage), not the season."
+  },
+  {
+    "catalog": "translated_catalog.jsonl",
+    "id": "588c7d541e6576338476",
+    "asset": "items/buildscripts/buildsaplingfu.config",
+    "path": "/foliage/thorns",
+    "source": "Thorns",
+    "translation": "棘",
+    "review_scope": "whole_passage",
+    "rationale": "This is a foliage description, not the retaliatory combat status. Keep the four status labels unchanged."
+  },
+  {
+    "catalog": "append_translated_catalog.jsonl",
+    "id": "89808269416ed93af202",
+    "asset": "celestial/names.config",
+    "path": "/systemNames/-/1",
+    "source": "Mercury",
+    "translation": "マーキュリー",
+    "review_scope": "whole_passage",
+    "rationale": "Preserve Mercury as an editorial proper-name transcription in the system-name/track-title context. Do not select the chemical sense for these names. The liquid and poison display labels retain 水銀; no claim of an official Japanese track title or creator pronunciation."
+  },
+  {
+    "catalog": "translated_catalog.jsonl",
+    "id": "697d85bfc4dfa25f2a7b",
+    "asset": "interface/scripted/fm_musicplayer/musiclist.config",
+    "path": "/Starbound/46/name",
+    "source": "Mercury",
+    "translation": "マーキュリー",
+    "review_scope": "whole_passage",
+    "rationale": "Preserve Mercury as an editorial proper-name transcription in the system-name/track-title context. Do not select the chemical sense for these names. The liquid and poison display labels retain 水銀; no claim of an official Japanese track title or creator pronunciation."
+  },
+  {
+    "catalog": "translated_catalog.jsonl",
+    "id": "35ffa4e3ddc276ecd931",
+    "asset": "items/armors/tier4/irradiumarmor/irradiumarmor.chest",
+    "path": "/shortdescription",
+    "source": "Irradium Chest",
+    "translation": "イラジウムの胴防具",
+    "review_scope": "whole_passage",
+    "rationale": "同じIrradium Chestでもこの欄はarmor.chestの胴防具。収納家具のチェストと文脈別レジストリで訳し分ける。"
+  },
+  {
+    "catalog": "translated_catalog.jsonl",
+    "id": "d6d4d7d9570815fa1873",
+    "asset": "objects/irradium/irradiumchestlarge.object",
+    "path": "/shortdescription",
+    "source": "Irradium Chest",
+    "translation": "イラジウムのチェスト",
+    "review_scope": "whole_passage",
+    "rationale": "家具objects/irradium/irradiumchestlarge.objectの収納箱。防具の胴と分離してチェストと訳す。"
+  }
+]

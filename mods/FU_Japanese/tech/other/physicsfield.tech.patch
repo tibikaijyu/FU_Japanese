@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^green;[ジャンプ] ^reset; で制御します。 ^orange;[Move]^reset;。 ^green;[F]^reset; でフォールを否定します。"
+      "value": "^green;[Jump]^reset;で制御し、^orange;[Move]^reset;で移動。^green;[F]^reset;で落下を打ち消す。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortDescription",
-      "value": "物理分野"
+      "value": "物理場"
     }
   ]
 ]

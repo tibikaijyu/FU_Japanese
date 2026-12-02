@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; +^green;5^reset;% 速さ^reset;\n^yellow;^reset;電気/エネルギー:損傷x ^green;1.2^reset;、エネルギーx ^green;1.25^reset;\n^yellow;^reset; ^cyan;免疫^reset;:酸素、燃焼、電化"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;5^reset;% 移動速度^reset;\n^yellow;^reset; 電気/エネルギー: ダメージ x^green;1.2^reset;, エネルギー x^green;1.25^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 酸素不足, 炎上, 帯電"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "スチームパンクのスラックス"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; +^green;5^reset;% Speed^reset;\r\n^yellow;^reset; Electric/Energy: Damage x^green;1.2^reset;, Energy x^green;1.25^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Oxygen, Burning, Electrified"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; +^green;5^reset;% 移動速度^reset;\n^yellow;^reset; 電気/エネルギー: ダメージ x^green;1.2^reset;, エネルギー x^green;1.25^reset;\n^yellow;^reset; ^cyan;無効化^reset;: 酸素不足, 炎上, 帯電"
     }
   ]
 ]

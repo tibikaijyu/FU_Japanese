@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "奇妙にシーを形作った武器。\n^cyan;ファイルを食べる^reset;\n^yellow;毒ラッドガス^reset;"
+      "value": "シアンが形成した奇妙な武器。\n^cyan;地形ブロックを食い尽くす^reset;\n^yellow;有毒な放射線ガス^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "西安酸鉄砲"
+      "value": "シアンの酸銃"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "奇妙にシーを形作った武器。\n^cyan;タイル、^orange;+2プロジェクタ ^reset;^reset;\n^yellow;毒ラッドガス^reset;"
+      "value": "シアンが形成した奇妙な武器。\n^cyan;地形ブロックを食い尽くす、^orange;発射体数+2^reset;^reset;\n^yellow;有毒な放射線ガス^reset;"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters2/description",
-      "value": "奇妙にシーを形作った武器。\n^cyan;タイル、^orange;+2プロジェクタ ^reset;^reset;\n^yellow;毒ラッドガス^reset;"
+      "value": "シアンが形成した奇妙な武器。\n^cyan;地形ブロックを食い尽くす、^orange;発射体数+2^reset;^reset;\n^yellow;有毒な放射線ガス^reset;"
     }
   ],
   [
@@ -69,6 +69,42 @@
       "op": "replace",
       "path": "/upgradeParameters2/shortdescription",
       "value": "^orange;シアン 酸ブラスター ^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A strange X'i-formed weapon.\r\n^cyan;Eats Tiles^reset;\r\n^yellow;Poison Rad Gas^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "シアンが形成した奇妙な武器。\n^cyan;地形ブロックを食い尽くす^reset;\n^yellow;有毒な放射線ガス^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "A strange X'i-formed weapon.\r\n^cyan;Eats Tiles, ^orange;+2 Projectiles^reset;^reset;\r\n^yellow;Poison Rad Gas^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "シアンが形成した奇妙な武器。\n^cyan;地形ブロックを食い尽くす、^orange;発射体数+2^reset;^reset;\n^yellow;有毒な放射線ガス^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters2/description",
+      "value": "A strange X'i-formed weapon.\r\n^cyan;Eats Tiles, ^orange;+2 Projectiles^reset;^reset;\r\n^yellow;Poison Rad Gas^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters2/description",
+      "value": "シアンが形成した奇妙な武器。\n^cyan;地形ブロックを食い尽くす、^orange;発射体数+2^reset;^reset;\n^yellow;有毒な放射線ガス^reset;"
     }
   ]
 ]

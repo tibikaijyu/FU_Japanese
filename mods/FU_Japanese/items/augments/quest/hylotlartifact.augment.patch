@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "+^green;12^reset;%カタナマスター。\n^cyan;免疫:酸素^reset;\n+^green;8^reset;%宇宙属性/闇レジスト\n^orange;水泳ブースト2^reset;"
+      "value": "+^green;12^reset;% 刀 習熟度\n^cyan;無効化: 酸欠^reset;\n+^green;8^reset;%宇宙属性/闇レジスト\n^orange;水泳強化 2^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "知恵の鏡"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "+^green;12^reset;% Katana Mastery\r\n^cyan;Immune: Oxygen^reset;\r\n+^green;8^reset;% Cosmic/Shadow Resist\r\n^orange;Swim Boost 2^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+^green;12^reset;% 刀 習熟度\n^cyan;無効化: 酸欠^reset;\n+^green;8^reset;%宇宙属性/闇レジスト\n^orange;水泳強化 2^reset;"
     }
   ]
 ]

@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ゲイン^cyan;バウンシー^reset;ステータスとフォールダメージ免疫能\n健康x^green;1.25^reset;"
+      "value": "^cyan;弾む^reset;状態と落下ダメージ無効化を獲得\n体力 x^green;1.25^reset;"
     }
   ],
   [
@@ -33,6 +33,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^cyan;ゼリーの塊^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Gain ^cyan;Bouncy^reset; Status and Fall Damage Immunity\r\nHealth x^green;1.25^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;弾む^reset;状態と落下ダメージ無効化を獲得\n体力 x^green;1.25^reset;"
     }
   ]
 ]

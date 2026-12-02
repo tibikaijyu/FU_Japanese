@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "目立たない騎士のための危険なシャベル。\n^cyan;ハンティング武器^reset;\n^red;出血の原因^reset;"
+      "value": "違いのわかる騎士のための、危険なシャベル。\n^cyan;狩猟武器^reset;\n^red;出血を付与^reset;"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/description",
-      "value": "宇宙最大のシャベル。 ^yellow; それは本当です。^reset;\n^cyan;ハンティング武器^reset;\n^red;出血の原因^reset;"
+      "value": "宇宙一優れたシャベル。^yellow;本当だ。^reset;\n^cyan;狩猟武器^reset;\n^red;出血を付与^reset;"
     }
   ],
   [
@@ -44,7 +44,31 @@
     {
       "op": "replace",
       "path": "/upgradeParameters/shortdescription",
-      "value": "すきまのシャベル"
+      "value": "クレイルのシャベル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A dangerous shovel for the discerning knight.\r\n^cyan;Hunting weapon^reset;\r\n^red;Inflicts Bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "違いのわかる騎士のための、危険なシャベル。\n^cyan;狩猟武器^reset;\n^red;出血を付与^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/description",
+      "value": "The greatest shovel in the universe. ^yellow;It's true.^reset;\r\n^cyan;Hunting weapon^reset;\r\n^red;Inflicts Bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/description",
+      "value": "宇宙一優れたシャベル。^yellow;本当だ。^reset;\n^cyan;狩猟武器^reset;\n^red;出血を付与^reset;"
     }
   ]
 ]

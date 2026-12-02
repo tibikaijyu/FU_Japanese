@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "極寒暗黒物質を発射するラウンド。\n^yellow; 非常に速く正確なラウンド^reset;"
+      "value": "極低温の暗黒物質を込めた弾を発射する。\n^yellow;極めて速く、正確な弾^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Tk-4 バイオレーター"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fires super-cold dark matter infused rounds.\r\n^yellow;Extremely fast, accurate rounds^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "極低温の暗黒物質を込めた弾を発射する。\n^yellow;極めて速く、正確な弾^reset;"
     }
   ]
 ]

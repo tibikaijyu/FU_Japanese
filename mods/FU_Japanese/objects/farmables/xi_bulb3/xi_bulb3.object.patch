@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "光を提供し、多くのシアンツールを形成するために使用することができます。 ^yellow;放射性^reset;。\n^red; 船では動作しません。^reset;"
+      "value": "光を放ち、多くのX'iの道具を作るのに使える。 ^yellow;放射性^reset;。\n^red;自分の船では機能しない。^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "シアンのアルファ球根"
+      "value": "X'iのアルファ球根"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Provides light, and can be used to form many X'ian tools. ^yellow;Radioactive^reset;.\r\n^red;Doesn't work on your ship.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "光を放ち、多くのX'iの道具を作るのに使える。 ^yellow;放射性^reset;。\n^red;自分の船では機能しない。^reset;"
     }
   ]
 ]

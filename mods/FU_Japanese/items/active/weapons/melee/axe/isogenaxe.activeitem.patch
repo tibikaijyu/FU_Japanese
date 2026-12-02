@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "死体で雪だるまを作ります。\n^cyan;凍結に影響を及ぼす^reset;"
+      "value": "死体で雪だるまを作ります。\n^cyan;凍結を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "いそげん軸"
+      "value": "アイソジェンの斧"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Build snowmen with corpses.\r\n^cyan;Inflicts Freezing^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "死体で雪だるまを作ります。\n^cyan;凍結を付与^reset;"
     }
   ]
 ]

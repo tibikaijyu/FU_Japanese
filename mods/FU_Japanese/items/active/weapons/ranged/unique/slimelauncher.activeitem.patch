@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "スライムランチャー"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Not practical, but certainly enjoyable.\r\n^yellow;Spawns slime^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "実用的ではありませんが、確かに楽しいです。\n^yellow;スライムを産む^reset;"
+    }
   ]
 ]

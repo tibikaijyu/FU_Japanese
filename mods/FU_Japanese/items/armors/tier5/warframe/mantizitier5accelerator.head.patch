@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;ボーナス設定^reset;:\n^yellow;^reset; ライフル、ピストル:損傷x ^green;1.25^reset;\n^yellow;^reset; ^cyan;免疫^reset;圧力、ガス"
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; アサルトライフル, ピストル: ダメージ x^green;1.25^reset;\n^yellow;^reset; ^cyan;免疫^reset;圧力、ガス"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "戦艦ヘルメット"
+      "value": "ウォーフレームヘルメット"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^orange;Set Bonuses^reset;:\r\n^yellow;^reset; Assault Rifle, Pistol: Damage x^green;1.25^reset;\r\n^yellow;^reset; ^cyan;Immune^reset;: Pressure, Gas"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;セットボーナス^reset;:\n^yellow;^reset; アサルトライフル, ピストル: ダメージ x^green;1.25^reset;\n^yellow;^reset; ^cyan;免疫^reset;圧力、ガス"
     }
   ]
 ]

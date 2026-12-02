@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "非常に高密度で重いスタッフ。\n^cyan; 電化 ^reset; に作用します。"
+      "value": "非常に高密度で重いスタッフ。\n^cyan;帯電を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "デンシニウムクォータースタッフ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An extremely dense, heavy staff.\r\n^cyan;Inflicts Electrified^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "非常に高密度で重いスタッフ。\n^cyan;帯電を付与^reset;"
     }
   ]
 ]

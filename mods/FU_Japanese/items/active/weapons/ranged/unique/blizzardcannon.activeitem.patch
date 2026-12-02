@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "極低温ロケットで敵を凍らせよう!\n^cyan;敵を凍らせる^reset;\n^#e43774;領域クリア^reset;"
+      "value": "極低温ロケットで敵を凍らせよう！\n^cyan;敵を凍結^reset;\n^#e43774;範囲掃討^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "ブリザード砲"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Freeze enemies with cryogenic rockets!\r\n^cyan;Freeze enemies^reset;\r\n^#e43774;Area Clear^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "極低温ロケットで敵を凍らせよう！\n^cyan;敵を凍結^reset;\n^#e43774;範囲掃討^reset;"
     }
   ]
 ]

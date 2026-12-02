@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "くだらない、愚かな女の子の王冠は、ただの暴徒だけがこだわるでしょう。\n^green; 着用者が ^orange; アクティブ ^green; の場合は狂気を発生させます。^reset;\n^red; 狂気を引き起こす ^reset;"
+      "value": "バカだけが夢中になりそうな、悪趣味で間抜けな女の子向けの冠。\n^green;着用者が^orange;活動中^green;、狂気を生成する。^reset;\n^red;狂気状態を引き起こす^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "イディオット王冠"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Some tacky, stupid-looking girly crown only a moron would obsess over.\r\n^green;When wearer is ^orange;active^green;, generate madness.^reset;\r\n^red;Causes insanity^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "バカだけが夢中になりそうな、悪趣味で間抜けな女の子向けの冠。\n^green;着用者が^orange;活動中^green;、狂気を生成する。^reset;\n^red;狂気状態を引き起こす^reset;"
     }
   ]
 ]

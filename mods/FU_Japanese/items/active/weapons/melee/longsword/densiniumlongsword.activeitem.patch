@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "金属の密度が高い。 超人的楽しみ。\n^cyan; 電化 ^reset; に作用します。"
+      "value": "恐ろしく密度の高い金属。殺しの楽しみも格別。\n^cyan;帯電を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "長刀"
+      "value": "デンシニウムの長剣"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Brutally dense metal. Super murdery fun.\r\n^cyan;Inflicts Electrified^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "恐ろしく密度の高い金属。殺しの楽しみも格別。\n^cyan;帯電を付与^reset;"
     }
   ]
 ]

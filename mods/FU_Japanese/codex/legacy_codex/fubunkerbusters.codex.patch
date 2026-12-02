@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "ヒロトル・アドベンチャーズのヒラキ・コラレが\n私の船は惑星に墜落した。 私はその時点で特定のシミアン種から逃れていた可能性があり、そして最良の行動の道は、それらを小惑星フィールドに誘い込むことでした。 うまくいった! もちろん、小惑星帯を航行した経験はありませんので、ここでは申し上げます。"
+      "value": "ハイロトルの冒険家ヒラキ・コラーレ著\n私の船は、ある惑星へ不時着した。その時、ある類人猿めいた種族から逃げていたかもしれず、小惑星帯へ誘い込むのが最善だと判断したのだ。成功した！ もちろん、私には小惑星帯の航行経験がない。だから、こうしてここにいる。"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/contentPages/1",
-      "value": "私は地面に穴の中に人間のグループを見つけました。 気味の悪い穴ではなく、軍事用のバンカーのようなものです。 ぼくは、ぼくの冒険の物語で彼らをかわすつもりだったが、いやいや、彼らは何も持っていなかった。 私も入れてくれない。 おもてなし! 結局、私は予備部品のために彼らの宇宙船の一つを借りて、それにそれらを残しました。"
+      "value": "地面の穴の中に、ヒューマンの集団を見つけた。不気味な方の穴ではなく、軍事バンカーらしきものだ。寄って、いくつか冒険談を披露してやろうと思ったが、まったく受け付けなかった。中へさえ入れてくれない。とんでもないもてなしだ！ 結局、予備部品のために宇宙船を一隻借り、そのままにして立ち去った。"
     }
   ],
   [
@@ -45,6 +45,18 @@
       "op": "replace",
       "path": "/title",
       "value": "バンカーバスター"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "by Hiraki Corale, Hylotl adventurer\r\nMy ship crash-landed on a planet. I may have been fleeing a certain simian species at the time, and decided the best course of action was to lure them into an asteroid field. It worked! Of course, I have no experience navigating through asteroid fields so here I am."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "ハイロトルの冒険家ヒラキ・コラーレ著\n私の船は、ある惑星へ不時着した。その時、ある類人猿めいた種族から逃げていたかもしれず、小惑星帯へ誘い込むのが最善だと判断したのだ。成功した！ もちろん、私には小惑星帯の航行経験がない。だから、こうしてここにいる。"
     }
   ]
 ]

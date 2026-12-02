@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "無害な気泡銃のように見える。 違います\n^yellow; 毒を与える ^reset;"
+      "value": "無害な気泡銃のように見える。 違います\n^yellow;毒を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "バブルガン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "It looks like a harmless bubble gun. It isn't.\r\n^yellow;Inflicts Poisoned^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "無害な気泡銃のように見える。 違います\n^yellow;毒を付与^reset;"
     }
   ]
 ]

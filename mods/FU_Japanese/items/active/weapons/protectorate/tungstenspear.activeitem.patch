@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "このタングステンのくちばしはかなり重い。\n^cyan;ハンティング武器^reset;"
+      "value": "このタングステンの槍はかなり重い。\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "タングステンスピア"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "This tungsten spear is quite heavy.\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "このタングステンの槍はかなり重い。\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

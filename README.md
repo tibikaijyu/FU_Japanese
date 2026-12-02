@@ -46,6 +46,10 @@ python source/tools/check_public_repo.py --release-profile particle-repair
 
 再ビルドには `source/requirements-build.txt` の依存パッケージと、基準コミット `17868d86c9bb7bc00f92038fb78b48cebd1b41b8` のFUソースが別途必要です。[開発・再生成手順](docs/BUILDING.md)と[翻訳修正の案内](CONTRIBUTING.md)を参照してください。通常の再ビルドで機械翻訳モデルを再実行する必要はありません。
 
+開発中のLua表示の改訳は `source/source/lua_literal_semantic_review.json` が正本です。対象の全呼出し元と元・生成ファイルのSHAを固定し、`source/tools/lua_literal_semantic_review.py` で辞書と生成Luaを一緒に照合します。通常のLua生成とcurated辞書の再生成もこの正本を適用します。公開版のチェックサムや過去の動作確認は、これらの開発中の修正を検証した記録ではありません。
+
+動的表示用の `fujp/lua_display.config` は、`source/source/lua_dynamic_translations.json` と、現在の翻訳カタログ内のペット状態文から生成します。辞書だけを作り直すには `source/tools/lua_localization.py dictionary --project source --output <新規出力先> --report <新規レポート>` を使います。生成元を修正した後も、実際の辞書へ反映されたかを照合してください。
+
 配布リリースはPAK版だけです。Windows版Starboundの公式 `asset_packer.exe` と `asset_unpacker.exe` が必要です。生成には [PAK配布手順](docs/PAK_DISTRIBUTION.md) を使い、`release-artifacts-0.2.4-public.5.json` の `upload_allowlist` にあるZIPだけを公開します。ソースはGitリポジトリで提供し、フォルダ版ZIP・source ZIPは添付しません。[限定修復用のCI・証跡](docs/limited-repair/REPOSITORY_CHECKS.md) は、過去版の全体検証記録と分けて管理します。
 
 ## 出典・ライセンス

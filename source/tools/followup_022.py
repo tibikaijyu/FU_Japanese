@@ -34,11 +34,15 @@ def normalized_text(value):
 
 def patch_allowances(project):
     manifest = read_manifest(project) or {}
+    from semantic_overrides import review_mapping, normal
+    manual, aliases = review_mapping(project)
     allowed = set()
     for r in manifest.get('patch_translations', []):
         # Only whitespace variants of an explicitly reviewed display string.
         assert normalized_text(r['source']) == normalized_text(r['canonical_source'])
-        allowed.add((r['asset'], r['path'], r['source'], r['translation']))
+        canonical = aliases.get(normal(r['source']))
+        target = manual[canonical] if canonical else r['translation']
+        allowed.add((r['asset'], r['path'], r['source'], target))
     return allowed
 
 

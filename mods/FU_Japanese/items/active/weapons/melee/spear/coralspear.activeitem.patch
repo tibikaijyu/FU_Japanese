@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "危険なほど鋭いサンゴのビット。 安定しろ!\n^cyan;ハンティング武器^reset;"
+      "value": "危険なほど鋭いサンゴの破片。よく刺さる！\n^cyan;狩猟武器^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "サンゴ"
+      "value": "サンゴの槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Dangerously sharp bits of coral. Stabby!\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "危険なほど鋭いサンゴの破片。よく刺さる！\n^cyan;狩猟武器^reset;"
     }
   ]
 ]

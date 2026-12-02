@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "錆びたネイルピストル! 超楽しい!\n^yellow;出血を引き起こす^reset;"
+      "value": "錆びたネイルピストル! 超楽しい!\n^yellow;出血を付与^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "クランクピストル"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Rusty nail pistol! Super fun!\r\n^yellow;Inflicts bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "錆びたネイルピストル! 超楽しい!\n^yellow;出血を付与^reset;"
     }
   ]
 ]

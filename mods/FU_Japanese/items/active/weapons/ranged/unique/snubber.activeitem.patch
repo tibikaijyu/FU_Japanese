@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "ファイアーズ 3 - ダイヤモンドチップラウンドのラウンドバースト。\n^cyan;ピアスバースト^reset;\n^#e43774;ハンティング武器^reset;"
+      "value": "ダイヤモンドの先端を持つ弾を3点バーストで発射する。\n^cyan;貫通バースト射撃^reset;\n^#e43774;狩猟武器^reset;"
     }
   ],
   [
@@ -21,6 +21,18 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "スナブガン"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fires 3-round bursts of diamond-tipped rounds.\r\n^cyan;Piercing bursts^reset;\r\n^#e43774;Hunting Weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ダイヤモンドの先端を持つ弾を3点バーストで発射する。\n^cyan;貫通バースト射撃^reset;\n^#e43774;狩猟武器^reset;"
     }
   ]
 ]

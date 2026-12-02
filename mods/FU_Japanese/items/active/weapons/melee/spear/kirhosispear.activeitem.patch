@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "深宇宙船の船体燃焼に使用。\n^cyan;ハンティング武器^reset;\n^red;出血の原因^reset;"
+      "value": "宇宙空間で敵船に乗り込むため、船体を焼き切るのに使われる。\n^cyan;狩猟武器^reset;\n^red;出血を付与^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "キルホシ遊覧場"
+      "value": "キルホシの移乗用長槍"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Used to burn through ship hulls for deep-space boarding.\r\n^cyan;Hunting weapon^reset;\r\n^red;Inflicts Bleeding^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "宇宙空間で敵船に乗り込むため、船体を焼き切るのに使われる。\n^cyan;狩猟武器^reset;\n^red;出血を付与^reset;"
     }
   ]
 ]

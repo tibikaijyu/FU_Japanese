@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "信じられないほど高密度ですが、非常に柔軟です。 衝撃的なほど楽しい時間。\n^cyan;敵を電化する^reset;"
+      "value": "驚くほど高密度なのに、非常にしなやか。電撃的に楽しい時間を。\n^cyan;敵を帯電させる^reset;"
     }
   ],
   [
@@ -20,7 +20,19 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "デンシニウムホイップ"
+      "value": "デンシニウムのムチ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Incredibly dense, but ultra flexible. A shockingly good time.\r\n^cyan;Electrifies foes^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "驚くほど高密度なのに、非常にしなやか。電撃的に楽しい時間を。\n^cyan;敵を帯電させる^reset;"
     }
   ]
 ]

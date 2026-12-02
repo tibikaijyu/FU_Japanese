@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/turnInDescription",
-      "value": "持ち物 ^red;ケビン^reset; 1 ^orange;オレンジフルーツ^reset;."
+      "value": "^red;ケビン^reset;へ、1個の^orange;オレンジの果実^reset;を届ける。"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/text",
-      "value": "オレンジの果実というものはない。 間違いを証明しなさい。"
+      "value": "オレンジの果実なんてものは存在しない。俺が間違っていると証明してみろ。"
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/title",
-      "value": "この男はいらいらしています。"
+      "value": "こいつは、うっとうしい。"
     }
   ]
 ]
