@@ -1,0 +1,154 @@
+{
+  "schema": "FUJapanese.Protheon-identity-review.v1",
+  "date": "2026-12-04",
+  "basis_source_commit": "4e93f014d96d1f2d6d7efae8f0ea59c08595a559",
+  "source": "Protheon",
+  "before": "プロセオン",
+  "after": "プロテオン",
+  "review_scope": "whole_passage",
+  "whole_groups_read": 6,
+  "whole_occurrences_read": 8,
+  "changed_fields": 2,
+  "retained_fields": 6,
+  "same_currency_identity": "fuprecursorresource",
+  "official_pronunciation_claimed": false,
+  "reviewed_contexts": [
+    {
+      "source_sha256": "66c30281532bd1391316b5385ece549bd5247bf4733a2f8531a7cfbd71925f70",
+      "translation_sha256": "4013963cb3c4fbcfe8627dc97132051691b309653d74c98a7108bd1e15a047e4",
+      "contexts": [
+        [
+          "json",
+          "cinematics/intro/introstage.cinematic",
+          "/panels/26/text",
+          null
+        ]
+      ],
+      "changed": false
+    },
+    {
+      "source_sha256": "6e1547b21bab7fb57a4e8d1a883a9e91b1c381618808dd29282fc80327e17f40",
+      "translation_sha256": "0fe0f65646c851e1b68d1afe6aab513a2032085a974b43a5d847287217939e7b",
+      "contexts": [
+        [
+          "json",
+          "codex/documents/ffguide.codex",
+          "/longContentPages/0",
+          null
+        ],
+        [
+          "runtime_dictionary",
+          "fujp/guide_display.config",
+          "/guides/ffguide/2/translation",
+          null
+        ]
+      ],
+      "changed": false
+    },
+    {
+      "source_sha256": "4a908deeb898a8524fb6d9892ae8336e1c248e3e5dffb9038bfff328d3baacdf",
+      "translation_sha256": "ee1e7a92f6508300f8fb4c1e40f4ea86c1f21d6c1ddd3f94f681b0e9766f48b0",
+      "contexts": [
+        [
+          "json",
+          "codex/documents/randombook19.codex",
+          "/contentPages/0",
+          null
+        ]
+      ],
+      "changed": false
+    },
+    {
+      "source_sha256": "2afea1e0a790344b903914320242b0e9be78a6bb035165d085cb1482e5308815",
+      "translation_sha256": "b45516c2fadb6974edbd41fcda8c364c3737fee7a235ff21c60d4a8f5d34a98a",
+      "contexts": [
+        [
+          "json",
+          "codex/documents/randombook19.codex",
+          "/title",
+          null
+        ]
+      ],
+      "changed": false
+    },
+    {
+      "source_sha256": "e3ede801e429d1ae2f3513ed9a9960eebce83e2015fee08d0cad4d1432bd2495",
+      "translation_sha256": "61135d6363b0893dcf7d4c0878d4a5aec87c2d08d5707198cd5b55bd663752a7",
+      "contexts": [
+        [
+          "json",
+          "items/currency/fuprecursorresource.currency",
+          "/shortdescription",
+          null
+        ],
+        [
+          "json",
+          "zb/researchTree/data.config",
+          "/strings/currencies/fuprecursorresource",
+          null
+        ]
+      ],
+      "changed": true
+    },
+    {
+      "source_sha256": "fae0240cca9a22f8a993a3e916138af4e899601e36eabafc660a30f17069ab71",
+      "translation_sha256": "ad3243a1511e170d4c6db1c4e05e3dd61abc01594c58cf8ab091f2ff74b7fc4b",
+      "contexts": [
+        [
+          "json",
+          "items/generic/crafting/protheonshard.item",
+          "/shortdescription",
+          null
+        ]
+      ],
+      "changed": false
+    }
+  ],
+  "current_English_native_inputs_verified": true,
+  "guide_source_difference_only_LF_CRLF": true,
+  "guarded_fields": [
+    {
+      "asset": "items/currency/fuprecursorresource.currency",
+      "pointer": "/shortdescription"
+    },
+    {
+      "asset": "zb/researchTree/data.config",
+      "pointer": "/strings/currencies/fuprecursorresource"
+    }
+  ],
+  "unit_tests": 54,
+  "strict_review_planner_refusal_cases": 2,
+  "normal_semantic_regeneration_matches": true,
+  "other_JSON_values_types_arrays_preserved": true,
+  "new_ledger_groups": 1,
+  "new_ledger_occurrences": 2,
+  "current_corpus_sha256": "5738d22a86c7434243a9fd25054bc7aee9c31ad4f37a45b287b4162fd373bad6",
+  "current_ledger_sha256": "c6e891ea7dd15b8d96faf7d941eaa03c6903bed30e67d01d4bd4fbd95b94787a",
+  "previous_ledger_sha256": "17fb84efb179905c658303cef3bfbc7f1a22a09513cd792d99215977271ad89b",
+  "corpus_rows": 122867,
+  "projects": {
+    "Japanese": {
+      "total_pairs": 40241,
+      "reviewed_pairs": 40229,
+      "reviewed_occurrences": 51804,
+      "remaining_pairs": 12
+    },
+    "FU": {
+      "total_pairs": 42250,
+      "reviewed_pairs": 42230,
+      "reviewed_occurrences": 66176,
+      "remaining_pairs": 20
+    },
+    "RPG": {
+      "total_pairs": 3398,
+      "reviewed_pairs": 3398,
+      "reviewed_occurrences": 4836,
+      "remaining_pairs": 0
+    }
+  },
+  "game_launched": false,
+  "CI_run": false,
+  "full_FU_build_run": false,
+  "distribution_created": false,
+  "goal_complete": false
+}
