@@ -48,6 +48,8 @@ python source/tools/check_public_repo.py --release-profile particle-repair
 
 開発中のLua表示の改訳は `source/source/lua_literal_semantic_review.json` が正本です。対象の全呼出し元と元・生成ファイルのSHAを固定し、`source/tools/lua_literal_semantic_review.py` で辞書と生成Luaを一緒に照合します。通常のLua生成とcurated辞書の再生成もこの正本を適用します。公開版のチェックサムや過去の動作確認は、これらの開発中の修正を検証した記録ではありません。
 
+通常の文章の修正は `source/source/manual_semantic_review.json` と生成カタログ・パッチへ反映します。[調理台の説明2欄](docs/translation-kitchen-2026-12-03.md)では、道具の数量を示す表現を「束」とした訳を直し、旧生成物からの意味補正でも修正後の内容を再現することを確認しました。
+
 動的表示用の `fujp/lua_display.config` は、`source/source/lua_dynamic_translations.json` と、現在の翻訳カタログ内のペット状態文から生成します。辞書だけを作り直すには `source/tools/lua_localization.py dictionary --project source --output <新規出力先> --report <新規レポート>` を使います。生成元を修正した後も、実際の辞書へ反映されたかを照合してください。
 
 配布リリースはPAK版だけです。Windows版Starboundの公式 `asset_packer.exe` と `asset_unpacker.exe` が必要です。生成には [PAK配布手順](docs/PAK_DISTRIBUTION.md) を使い、`release-artifacts-0.2.4-public.5.json` の `upload_allowlist` にあるZIPだけを公開します。ソースはGitリポジトリで提供し、フォルダ版ZIP・source ZIPは添付しません。[限定修復用のCI・証跡](docs/limited-repair/REPOSITORY_CHECKS.md) は、過去版の全体検証記録と分けて管理します。
