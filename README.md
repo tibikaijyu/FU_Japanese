@@ -64,6 +64,8 @@ python source/tools/check_public_repo.py --release-profile particle-repair
 
 [現在値の証拠と非現行位置の整理](docs/translation-current-source-qualification-2026-12-04.md)では、改行差1,246位置と材料名4欄を既存の全文証拠・再読へ結び付け、現行対象がない138位置を別枠にしました。訳文を変えず、再確認を続ける位置は29です。
 
+[旧Quickstartと場所名の全文確認](docs/translation-quickstart-2026-12-04.md)で7組・11使用先を再読し、旧案内6欄を修正しました。現在の構成では旧クエストの完全定義がないため、非現行として区別しています。
+
 ## 出典・ライセンス
 
 - 原作：Sayterおよび [Frackin' Universeの貢献者](https://github.com/sayterdarkwynd/FrackinUniverse)。公式Steamページは [こちら](https://steamcommunity.com/sharedfiles/filedetails/?id=729480149) です。

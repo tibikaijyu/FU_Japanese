@@ -1,0 +1,821 @@
+{
+  "schema": "FUJapanese.Quickstart-whole-review.v1",
+  "date": "2026-12-04",
+  "basis_commit": "d28a0c5cae955bc466aa800a34f7e2c9edcc9869",
+  "decisions": [
+    {
+      "source": "The tutorial sequence has been skipped, speak to Esther to continue the vanilla questline. Have fun!",
+      "before": "チュートリアルシーケンスはスキップされ、バニラクエストラインを続けるためにエスターに話しかけます。 楽しんでください!",
+      "after": "チュートリアルをスキップしました。本編のクエストを進めるには、エスターに話しかけてください。楽しんで！",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    },
+    {
+      "source": "Interact with SAIL to continue",
+      "before": "SAILと対話し、継続します。",
+      "after": "先に進むにはSAILにアクセスしてください",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    },
+    {
+      "source": "Outpost - The Ark",
+      "before": "序盤-箱舟",
+      "after": "アウトポスト - 箱舟",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    },
+    {
+      "source": "Science Outpost",
+      "before": "科学前哨基地",
+      "after": "科学前哨基地",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    },
+    {
+      "source": "Please interact with SAIL before continuing!",
+      "before": "続行する前に、SAILと対話してください!",
+      "after": "先に進む前に、SAILにアクセスしてください！",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    },
+    {
+      "source": "The tutorial sequence has been skipped, speak to Esther to continue the vanilla questline. Your ship has been repaired, have fun!",
+      "before": "チュートリアルシーケンスはスキップされ、バニラクエストラインを続けるためにエスターに話しかけます。 あなたの船は修理されました、楽しんでください!",
+      "after": "チュートリアルをスキップしました。本編のクエストを進めるには、エスターに話しかけてください。船の修理も完了しました。楽しんで！",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    },
+    {
+      "source": "FU Quickstart",
+      "before": "FUクイックスタート",
+      "after": "FUクイックスタート",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    }
+  ],
+  "references": [
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "f6b353bbecd49286845b",
+      "asset": "interface/scripted/fm_musicplayer/musiclist.config",
+      "pointers": [
+        "/FU/29/name"
+      ],
+      "source": "Science Outpost",
+      "before": "科学前哨基地",
+      "after": "科学前哨基地",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    },
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "a455638199c3138a4b2f",
+      "asset": "interface/warping/fu_outpostteleporter.config",
+      "pointers": [
+        "/bookmarkName"
+      ],
+      "source": "Science Outpost",
+      "before": "科学前哨基地",
+      "after": "科学前哨基地",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    },
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "38fdd503d00047a24a6d",
+      "asset": "quests/story/fuquickstart.questtemplate",
+      "pointers": [
+        "/completionText"
+      ],
+      "source": "The tutorial sequence has been skipped, speak to Esther to continue the vanilla questline. Have fun!",
+      "before": "チュートリアルシーケンスはスキップされ、バニラクエストラインを続けるためにエスターに話しかけます。 楽しんでください!",
+      "after": "チュートリアルをスキップしました。本編のクエストを進めるには、エスターに話しかけてください。楽しんで！",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    },
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "95d132e82168593d70a5",
+      "asset": "quests/story/fuquickstart.questtemplate",
+      "pointers": [
+        "/scriptConfig/descriptions/gaterepair"
+      ],
+      "source": "Interact with SAIL to continue",
+      "before": "SAILと対話し、継続します。",
+      "after": "先に進むにはSAILにアクセスしてください",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    },
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "a661008203a94f74d611",
+      "asset": "quests/story/fuquickstart.questtemplate",
+      "pointers": [
+        "/scriptConfig/outpostBookmark/bookmarkName"
+      ],
+      "source": "Outpost - The Ark",
+      "before": "序盤-箱舟",
+      "after": "アウトポスト - 箱舟",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    },
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "4629daa670ba464821bb",
+      "asset": "quests/story/fuquickstart.questtemplate",
+      "pointers": [
+        "/scriptConfig/outpostBookmark2/bookmarkName"
+      ],
+      "source": "Science Outpost",
+      "before": "科学前哨基地",
+      "after": "科学前哨基地",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    },
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "338d0e2d765e62ba6b23",
+      "asset": "quests/story/fuquickstart.questtemplate",
+      "pointers": [
+        "/scriptConfig/shipRepairMessage"
+      ],
+      "source": "Please interact with SAIL before continuing!",
+      "before": "続行する前に、SAILと対話してください!",
+      "after": "先に進む前に、SAILにアクセスしてください！",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    },
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "f5680bb05f0f497474ba",
+      "asset": "quests/story/fuquickstart.questtemplate",
+      "pointers": [
+        "/scriptConfig/vanillaCompletionText"
+      ],
+      "source": "The tutorial sequence has been skipped, speak to Esther to continue the vanilla questline. Your ship has been repaired, have fun!",
+      "before": "チュートリアルシーケンスはスキップされ、バニラクエストラインを続けるためにエスターに話しかけます。 あなたの船は修理されました、楽しんでください!",
+      "after": "チュートリアルをスキップしました。本編のクエストを進めるには、エスターに話しかけてください。船の修理も完了しました。楽しんで！",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    },
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "7d2a7382dd55040b2db8",
+      "asset": "quests/story/fuquickstart.questtemplate",
+      "pointers": [
+        "/text"
+      ],
+      "source": "The tutorial sequence has been skipped, speak to Esther to continue the vanilla questline. Have fun!",
+      "before": "チュートリアルシーケンスはスキップされ、バニラクエストラインを続けるためにエスターに話しかけます。 楽しんでください!",
+      "after": "チュートリアルをスキップしました。本編のクエストを進めるには、エスターに話しかけてください。楽しんで！",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    },
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "999b6157e835b1c72706",
+      "asset": "quests/story/fuquickstart.questtemplate",
+      "pointers": [
+        "/title"
+      ],
+      "source": "FU Quickstart",
+      "before": "FUクイックスタート",
+      "after": "FUクイックスタート",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    },
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "40895d2cc33250afb410",
+      "asset": "quests/story/gaterepair.questtemplate",
+      "pointers": [
+        "/scriptConfig/outpostBookmark2/bookmarkName"
+      ],
+      "source": "Science Outpost",
+      "before": "科学前哨基地",
+      "after": "科学前哨基地",
+      "review_scope": "whole_passage",
+      "rationale": "全文と全使用先を再読。旧Quickstartは現行定義不在の互換パッチとして扱い、Outpostの序盤という誤訳と案内の命令形を修正。Science Outpostは場所名・音楽名として科学前哨基地を保持。SAILのIDは変更せずアクセスを促す文にする。"
+    }
+  ],
+  "source_inputs": [
+    {
+      "asset": "interface/scripted/fm_musicplayer/musiclist.config",
+      "inputs": [
+        {
+          "layer": "base",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log01_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "japanese",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "jpfix",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log04_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log05_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log06_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "fu",
+          "asset_sha256": "c04600e45593113bb6cd8de976f276b11adfb3fa52a34bcfdf1f58defed1f1be",
+          "patch_sha256": null
+        },
+        {
+          "layer": "PerennialCrops",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "PlantPot",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "beam_up",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "One-Handed-Torch",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "ContainerUITweak",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "Improved-Containers",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "food_stack",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "readable_ui",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log16_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log17_FU_Japanese",
+          "asset_sha256": null,
+          "patch_sha256": "7cabb78508fe19f49f09ed2c8b8163e8250ae9366b8a892cada38fdf06b97e4b"
+        },
+        {
+          "layer": "log18_jpfont",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log19_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log20_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log21_RPGGrowthJP",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log22_user",
+          "asset_sha256": null,
+          "patch_sha256": null
+        }
+      ],
+      "display_context": {
+        "name": "Science Outpost",
+        "directory": "/music/scienceoutpost.ogg"
+      }
+    },
+    {
+      "asset": "interface/warping/fu_outpostteleporter.config",
+      "inputs": [
+        {
+          "layer": "base",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log01_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "japanese",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "jpfix",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log04_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log05_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log06_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "fu",
+          "asset_sha256": "cb45329297c7ca998777e0fc041a0ed45b55b2eec5e853caad8f2d22005d5c12",
+          "patch_sha256": null
+        },
+        {
+          "layer": "PerennialCrops",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "PlantPot",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "beam_up",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "One-Handed-Torch",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "ContainerUITweak",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "Improved-Containers",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "food_stack",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "readable_ui",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log16_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log17_FU_Japanese",
+          "asset_sha256": null,
+          "patch_sha256": "44062a723afd82114b0a23368aecfb6503264f9f5d8f9059c6dfc82c760bd80e"
+        },
+        {
+          "layer": "log18_jpfont",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log19_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log20_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log21_RPGGrowthJP",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log22_user",
+          "asset_sha256": null,
+          "patch_sha256": null
+        }
+      ],
+      "display_context": {
+        "canBookmark": true,
+        "bookmarkName": "Science Outpost",
+        "includePartyMembers": true,
+        "includePlayerBookmarks": true,
+        "destinations": [
+          {
+            "name": "Beam to Ship",
+            "planetName": "",
+            "warpAction": "OwnShip",
+            "icon": "beamup"
+          }
+        ]
+      }
+    },
+    {
+      "asset": "quests/story/fuquickstart.questtemplate",
+      "full_source_absent": true,
+      "inputs": [
+        {
+          "layer": "base",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log01_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "japanese",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "jpfix",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log04_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log05_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log06_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "fu",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "PerennialCrops",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "PlantPot",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "beam_up",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "One-Handed-Torch",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "ContainerUITweak",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "Improved-Containers",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "food_stack",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "readable_ui",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log16_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log17_FU_Japanese",
+          "asset_sha256": null,
+          "patch_sha256": "8b6bebea5904713258658acb53925ad1302dac3facf1b94e9994961e3528ef90"
+        },
+        {
+          "layer": "log18_jpfont",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log19_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log20_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log21_RPGGrowthJP",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log22_user",
+          "asset_sha256": null,
+          "patch_sha256": null
+        }
+      ],
+      "source_evidence": "2026-11-10 original extraction catalog and unchanged exact English guards;not a present game asset"
+    },
+    {
+      "asset": "quests/story/gaterepair.questtemplate",
+      "inputs": [
+        {
+          "layer": "base",
+          "asset_sha256": "d8dc1c270fcf5e0071e0bd4f6e7ca7b372a4a77f969e8bf57ec26520dede35ba",
+          "patch_sha256": null
+        },
+        {
+          "layer": "log01_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "japanese",
+          "asset_sha256": null,
+          "patch_sha256": "1caf3523bf2fd23a01c35b9c88cc37a64273a7a46c09d73de0b74d303734384c"
+        },
+        {
+          "layer": "jpfix",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log04_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log05_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log06_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "fu",
+          "asset_sha256": null,
+          "patch_sha256": "2bfb22c0293b2b0fd90ed297506862e2dc13e02c1d2aca649ee8e4baa3330736"
+        },
+        {
+          "layer": "PerennialCrops",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "PlantPot",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "beam_up",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "One-Handed-Torch",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "ContainerUITweak",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "Improved-Containers",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "food_stack",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "readable_ui",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log16_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log17_FU_Japanese",
+          "asset_sha256": null,
+          "patch_sha256": "675b2cf4c4b68e37379e70230bac025e66e11764a8def43ecb1dacbee2fd7217"
+        },
+        {
+          "layer": "log18_jpfont",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log19_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log20_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log21_RPGGrowthJP",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log22_user",
+          "asset_sha256": null,
+          "patch_sha256": null
+        }
+      ],
+      "display_context": {
+        "bookmarkName": "Science Outpost",
+        "targetName": "",
+        "icon": "scienceoutpost",
+        "target": [
+          "instanceworld:scienceoutpost",
+          "scienceoutpost"
+        ]
+      }
+    }
+  ],
+  "original_extraction_catalog_sha256": "63baaef40f1a553b9740c96cf6936aefa3d9c69a3e4cf1da2ded2be52306ee7c",
+  "verification": {
+    "passed": true,
+    "applied": true,
+    "groups": 7,
+    "occurrences": 11,
+    "display_values_changed": 6,
+    "retained": 5,
+    "manual_entries_added": 7,
+    "catalog_rows_updated": 11,
+    "patch_files_changed": 1,
+    "all_other_catalog_lines_byte_identical": true,
+    "all_other_patch_values_types_and_arrays_preserved": true,
+    "normal_semantic_replay_changes": 0,
+    "strict_changed_guard_refusals": 6,
+    "refusals": [
+      {
+        "pointer": "/completionText",
+        "error": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\quests\\story\\fuquickstart.questtemplate.patch /completionText"
+      },
+      {
+        "pointer": "/scriptConfig/descriptions/gaterepair",
+        "error": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\quests\\story\\fuquickstart.questtemplate.patch /scriptConfig/descriptions/gaterepair"
+      },
+      {
+        "pointer": "/scriptConfig/outpostBookmark/bookmarkName",
+        "error": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\quests\\story\\fuquickstart.questtemplate.patch /scriptConfig/outpostBookmark/bookmarkName"
+      },
+      {
+        "pointer": "/scriptConfig/shipRepairMessage",
+        "error": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\quests\\story\\fuquickstart.questtemplate.patch /scriptConfig/shipRepairMessage"
+      },
+      {
+        "pointer": "/scriptConfig/vanillaCompletionText",
+        "error": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\quests\\story\\fuquickstart.questtemplate.patch /scriptConfig/vanillaCompletionText"
+      },
+      {
+        "pointer": "/text",
+        "error": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\quests\\story\\fuquickstart.questtemplate.patch /text"
+      }
+    ],
+    "legacy_fixture_checks_not_runtime_proof": true,
+    "current_Science_fields_verified": 3,
+    "code_matches_existing_144_test_snapshot": true,
+    "files": [
+      {
+        "path": "FU_Japanese\\source\\source\\translated_catalog.jsonl",
+        "relative": "source/source/translated_catalog.jsonl",
+        "before_sha256": "97c0d4e8872c48a091dd7c10b30277f5947fcfff07b4e40f398359a028c07f3f",
+        "after_sha256": "5b414e9986aa465d2c08c2190c94d8c28982e5374933aab3dc8360eb70e10c7c"
+      },
+      {
+        "path": "FU_Japanese\\mods\\FU_Japanese\\quests\\story\\fuquickstart.questtemplate.patch",
+        "relative": "mods/FU_Japanese/quests/story/fuquickstart.questtemplate.patch",
+        "before_sha256": "8b6bebea5904713258658acb53925ad1302dac3facf1b94e9994961e3528ef90",
+        "after_sha256": "7d7b754076601c6291bcd326acda509a04850d2503a1a3ac891d37598d0ef91b"
+      },
+      {
+        "path": "FU_Japanese\\source\\source\\manual_semantic_review.json",
+        "relative": "source/source/manual_semantic_review.json",
+        "before_sha256": "b44492eedaa0765366821b4983b0741596eaa651cf00b2261a3418b0621fc8c3",
+        "after_sha256": "722bc4b96d5f546b9a5e52bfc74fd8180a5247dfa30bfc42fd0048c28f6c2479"
+      }
+    ],
+    "game_launched": false,
+    "goal_complete": false
+  },
+  "semantic_coverage": {
+    "passed": true,
+    "corpus_sha256": "3a1eee95dc1cab11599d69f6822b70b57e8b25913620c69602e5e08ab1ef9758",
+    "prior_corpus_sha256": "dbe77a46248671870911d991d4a3deedb1972fe388be2df8f6f4c875c86dbb52",
+    "prior_ledger_sha256": "e71c9ebbe13fbafb3f3cb20a37698fba63941fe94d4d3f5c4a2ea1e4de164f1f",
+    "ledger_sha256": "e6144fb35c32b2fdca71c147c137405b18fdd02409284710d58e43d2008c9318",
+    "projects": {
+      "Japanese": {
+        "total_pairs": 40291,
+        "reviewed_pairs": 40279,
+        "reviewed_occurrences": 51854,
+        "remaining_pairs": 12
+      },
+      "FU": {
+        "total_pairs": 42250,
+        "reviewed_pairs": 42237,
+        "reviewed_occurrences": 66187,
+        "remaining_pairs": 13
+      },
+      "RPG": {
+        "total_pairs": 3398,
+        "reviewed_pairs": 3398,
+        "reviewed_occurrences": 4836,
+        "remaining_pairs": 0
+      }
+    },
+    "new_ledger_groups": 7,
+    "new_ledger_occurrences": 11,
+    "replaced_corpus_rows": 11,
+    "changed_display_values": 6,
+    "retained_display_values": 5,
+    "all_other_corpus_rows_byte_identical": true,
+    "remaining_current_FU_positions": 26,
+    "remaining_current_queue_sha256": "4291f081ca0563d54edff73f386f6f513781e6182ad8d22265c2d7c500156672",
+    "code_changes": 0,
+    "goal_complete": false
+  },
+  "current_Quickstart_full_asset_absent": true,
+  "full_FU_build_run": false,
+  "game_launched": false,
+  "distribution_created": false,
+  "goal_complete": false
+}
