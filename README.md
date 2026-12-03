@@ -58,6 +58,8 @@ python source/tools/check_public_repo.py --release-profile particle-repair
 
 配布リリースはPAK版だけです。Windows版Starboundの公式 `asset_packer.exe` と `asset_unpacker.exe` が必要です。生成には [PAK配布手順](docs/PAK_DISTRIBUTION.md) を使い、`release-artifacts-0.2.4-public.5.json` の `upload_allowlist` にあるZIPだけを公開します。ソースはGitリポジトリで提供し、フォルダ版ZIP・source ZIPは添付しません。[限定修復用のCI・証跡](docs/limited-repair/REPOSITORY_CHECKS.md) は、過去版の全体検証記録と分けて管理します。
 
+[フラッファロー類の餌説明](docs/translation-fluffalo-authored-source-2026-12-04.md)は、6個体の説明・名前12欄と成長経路を照合しました。訳は英文の意味に合うため保持し、餌で種類が変わるという原文と実装の不一致を別に記録しています。
+
 ## 出典・ライセンス
 
 - 原作：Sayterおよび [Frackin' Universeの貢献者](https://github.com/sayterdarkwynd/FrackinUniverse)。公式Steamページは [こちら](https://steamcommunity.com/sharedfiles/filedetails/?id=729480149) です。
