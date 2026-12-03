@@ -60,7 +60,7 @@ python source/tools/check_public_repo.py --release-profile particle-repair
 
 [フラッファロー類の餌説明](docs/translation-fluffalo-authored-source-2026-12-04.md)は、6個体の説明・名前12欄と成長経路を照合しました。訳は英文の意味に合うため保持し、餌で種類が変わるという原文と実装の不一致を別に記録しています。
 
-[現在の23ソースとの全体照合](docs/translation-current-source-survey-2026-12-04.md)では、既存カタログの62,894位置を調べ、61,477位置が既存の全文審査と完全一致しました。残りは改行差・原文不在・既知の保留などへ分け、CRLFの完全一致ガードがない武器説明8欄を次に修正します。
+[現在の23ソースとの全体照合](docs/translation-current-source-survey-2026-12-04.md)では、既存カタログの62,894位置を調べ、61,477位置が既存の全文審査と完全一致しました。改行差・原文不在・既知の保留などを分け、続く[武器説明8欄の修正](docs/translation-weapon-crlf-guards-2026-12-04.md)でCRLFの完全一致ガードを補いました。
 
 ## 出典・ライセンス
 

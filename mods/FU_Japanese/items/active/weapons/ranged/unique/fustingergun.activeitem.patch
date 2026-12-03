@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "刺針銃"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A gene-spliced living weapon. Fires boney stingers.\r\n^yellow;Inflicts Slow, ^cyan;Floran^reset;^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "遺伝子を組み換えた生体兵器。骨の針を発射する。\n^yellow;減速を付与、^cyan;フローラン系^reset;^reset;"
+    }
   ]
 ]

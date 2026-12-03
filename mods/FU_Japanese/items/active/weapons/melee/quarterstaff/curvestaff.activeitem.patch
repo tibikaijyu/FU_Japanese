@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "プラズマ・クォータースタッフ"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Kinda swordy, for a staff. Ziiiip zaaaap!\r\n^cyan;Counts as plasma weapon for set bonuses^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "杖にしては、ちょっと剣っぽい。ビュン、バチバチ！\n^cyan;セットボーナスではプラズマ武器として扱う^reset;"
+    }
   ]
 ]

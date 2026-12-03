@@ -10984,7 +10984,79 @@
       "native_source": "Base Damage: 4\r\nFire Rate: 0.4\r\nEnergy per Shot: 7\r\nRange: Mid",
       "native_asset_sha256": "48091190cf6488978770ffe5de611f3aeebbb0c93e855a144fa86067eff323e1",
       "native_patch_sha256": null
+    },
+    {
+      "catalog_id": "c2143c6a0298797820f4",
+      "asset": "items/active/weapons/melee/broadsword/ancientbroadsword.activeitem",
+      "path": "/description",
+      "canonical_source": "Lethal, and ancient beyond measure.\n^cyan;inflicts Defense Debuff^reset;",
+      "native_source": "Lethal, and ancient beyond measure.\r\n^cyan;inflicts Defense Debuff^reset;",
+      "native_asset_sha256": "73ea68bcfe55fc8c6a05f2fc532012bed73e084a215fa7041a9b234429b5cc49",
+      "native_patch_sha256": null
+    },
+    {
+      "catalog_id": "e24a2456dc595fff4e52",
+      "asset": "items/active/weapons/melee/quarterstaff/ancientquarterstaff.activeitem",
+      "path": "/description",
+      "canonical_source": "Ripe with ancient power.\n^cyan;inflicts Defense Debuff^reset;",
+      "native_source": "Ripe with ancient power.\r\n^cyan;inflicts Defense Debuff^reset;",
+      "native_asset_sha256": "26667032bbb86a4c3e222f8c9a5afbedea7cf3a4249001bc630b9d8bc69ff387",
+      "native_patch_sha256": null
+    },
+    {
+      "catalog_id": "a154ac1a4c04825a16f0",
+      "asset": "items/active/weapons/melee/quarterstaff/curvestaff.activeitem",
+      "path": "/description",
+      "canonical_source": "Kinda swordy, for a staff. Ziiiip zaaaap!\n^cyan;Counts as plasma weapon for set bonuses^reset;",
+      "native_source": "Kinda swordy, for a staff. Ziiiip zaaaap!\r\n^cyan;Counts as plasma weapon for set bonuses^reset;",
+      "native_asset_sha256": "3b94a2c0680df24857dd6dc29df785d0c9e8e439e3cc2e4178417ed3730166fe",
+      "native_patch_sha256": null
+    },
+    {
+      "catalog_id": "03af9f9b01bc410a6ddc",
+      "asset": "items/active/weapons/melee/spear/lavaspear.activeitem",
+      "path": "/description",
+      "canonical_source": "Searing heat, and puncture-fresh lethality.\n^orange;Inflicts Burning^reset;\n^cyan;Hunting weapon^reset;",
+      "native_source": "Searing heat, and puncture-fresh lethality.\r\n^orange;Inflicts Burning^reset;\r\n^cyan;Hunting weapon^reset;",
+      "native_asset_sha256": "be2f49ee2e2e1bf2453e096b664dca45755135a3351a4cedec90e9fc89aa920d",
+      "native_patch_sha256": null
+    },
+    {
+      "catalog_id": "51267baa6c937a32eb1e",
+      "asset": "items/active/weapons/ranged/unique/fustingergun.activeitem",
+      "path": "/description",
+      "canonical_source": "A gene-spliced living weapon. Fires boney stingers.\n^yellow;Inflicts Slow, ^cyan;Floran^reset;^reset;",
+      "native_source": "A gene-spliced living weapon. Fires boney stingers.\r\n^yellow;Inflicts Slow, ^cyan;Floran^reset;^reset;",
+      "native_asset_sha256": "c3fa534ffb06c0fb4250e504a315c2c06065f9580c20f2972f8d0ed15ec57404",
+      "native_patch_sha256": null
+    },
+    {
+      "catalog_id": "5d9168d0c756d5615eac",
+      "asset": "items/active/weapons/ranged/unique/theblackmarket/sentryguns/mobiuspistol.activeitem",
+      "path": "/description",
+      "canonical_source": "A pistol with shrouded origins.\n^yellow;Inflicts frozen-fire^reset;",
+      "native_source": "A pistol with shrouded origins.\r\n^yellow;Inflicts frozen-fire^reset;",
+      "native_asset_sha256": "ba2b0f7d3af063a52e957486091f857842a1b08d6415205694d8ce2a894573a9",
+      "native_patch_sha256": null
+    },
+    {
+      "catalog_id": "c0cbfa2760776a75c5c4",
+      "asset": "items/active/weapons/ranged/unique/theblackmarket/sentryguns/mobiusrifle.activeitem",
+      "path": "/description",
+      "canonical_source": "A mainstay of advanced forces. Rivaled by few.\n^yellow;Inflicts frozen-fire^reset;\n^cyan;Summons Shield Drones^reset;",
+      "native_source": "A mainstay of advanced forces. Rivaled by few.\r\n^yellow;Inflicts frozen-fire^reset;\r\n^cyan;Summons Shield Drones^reset;",
+      "native_asset_sha256": "49c884f2664527b528b12124f0e60c008550029964ac1870ade7297749e8487d",
+      "native_patch_sha256": null
+    },
+    {
+      "catalog_id": "67b4d17898b00ebe2b3d",
+      "asset": "items/active/weapons/ranged/unique/theblackmarket/sentryguns/railgun/mobiusrailgun.activeitem",
+      "path": "/description",
+      "canonical_source": "This beast absolutely murders the enemy!\n^yellow;Inflicts frozen-fire^reset;\n^cyan;Summons Assault Drones^reset;",
+      "native_source": "This beast absolutely murders the enemy!\r\n^yellow;Inflicts frozen-fire^reset;\r\n^cyan;Summons Assault Drones^reset;",
+      "native_asset_sha256": "6ab63b18e562949c87ac9f356fd4cbeddfb9944a7ad9807aec007748ca04c11e",
+      "native_patch_sha256": null
     }
   ],
-  "scope": "Only exact current native LF/CRLF variants whose selected full translation failed actual patch application. Eight environment/gas fields and three Capturenaut armor fields are pinned; no broad source normalization."
+  "scope": "Only exact current native LF/CRLF variants whose selected full translation failed actual patch application. Eight environment/gas fields and three Capturenaut armor fields are pinned; no broad source normalization. Eight additional FU6.5.8 weapon description LF/CRLF variants were checked against current source composition in r488;only exact asset/path/source guards are added."
 }

@@ -22,5 +22,17 @@
       "path": "/shortdescription",
       "value": "セントリーレールガン"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "This beast absolutely murders the enemy!\r\n^yellow;Inflicts frozen-fire^reset;\r\n^cyan;Summons Assault Drones^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "こいつは敵を容赦なくなぎ倒す！\n^yellow;凍てつく炎を付与^reset;\n^cyan;アサルトドローンを召喚^reset;"
+    }
   ]
 ]

@@ -34,5 +34,17 @@
       "path": "/shortdescription",
       "value": "コアランス"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Searing heat, and puncture-fresh lethality.\r\n^orange;Inflicts Burning^reset;\r\n^cyan;Hunting weapon^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "焼けつく熱と、突き刺す一撃の殺傷力。\n^orange;炎上を付与^reset;\n^cyan;狩猟武器^reset;"
+    }
   ]
 ]
