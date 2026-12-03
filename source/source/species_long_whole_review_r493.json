@@ -1,0 +1,984 @@
+{
+  "schema": "FUJapanese.Species-long-whole-review.v1",
+  "date": "2026-12-04",
+  "basis_commit": "722ab5d35cf6881cd64ec4d4375659f8acd0641d",
+  "decisions": [
+    {
+      "source": "A diminutive race known for their small stature, pom-poms, and bat-like wings, excelling as machinists and artificers. Renowned for blending magic and mechanics, they harness magicite technology to craft innovative tools and machinery.\n^orange;Diet^reset;: Omnivore\n\n^green;General Perks^reset;:\n  ^gray;Base Stats:^reset; +^green;10^reset;% Energy & Charisma\n  ^gray;Movement:^reset; +^green;20^reset;% Jump, -^green;50^reset;% Fall Damage, +^green;10^reset;% Speed\n  ^gray;Resists:^reset; +^green;30^reset;% Cosmic & Ice, +^green;20^reset;% Electric & Rad, +^green;10^reset;% Poison\n  ^gray;Immunities:^reset; ^cyan;Electrified^reset; & ^cyan;Mud^reset; Tiles\n  ^gray;Tech:^reset; ^yellow;Glide^reset;\n^green;Biome Perks^reset;:\n  ^gray;In low wind:^reset; +^green;15^reset;% Speed, +^green;25^reset;% Jump\n  ^gray;In high wind:^reset; +^green;20^reset;% Speed, +^green;30^reset;% Jump\n^green;Weapon Perks^reset;:\n  ^gray;Dagger/Shortsword:^reset; +^green;10^reset;% Damage, +^green;15^reset;% Crit Chance\n  ^gray;Fist:^reset; +^green;10^reset;% Damage, +^green;1^reset;% Defense\n  ^gray;Pistol/Rifle/Launcher:^reset; Damage +^green;15^reset;% Energy, +^green;100^reset;% Crit Chance\n  ^gray;Wand:^reset; +^green;10^reset;% Damage, +^green;15^reset;% Energy  \n\n^red;Weaknesses^reset;:\n  ^red;Terrible Swimmers^reset;\n  ^gray;Base Stats:^reset; -^red;20^reset;% Health & Stomach Capacity\n  ^gray;Resists:^reset; -^red;40^reset;% Shadow, -^red;20^reset;% Fire & Physical",
+      "before": "小柄な体、ポンポン、コウモリのような翼で知られる種族。機械工や魔法の道具を作る職人として優れ、魔法と機械技術を融合させることで名高い。魔石の技術を駆使して、革新的な道具や機械を作る。\n^orange;食性^reset; : 雑食\n\n^green;基本特性^reset;:\n  ^gray;基礎能力：^reset; +^green;10^reset;% エネルギーとカリスマ\n  ^gray;移動：^reset;ジャンプ力+^green;20^reset;%、落下ダメージ-^green;50^reset;%、移動速度+^green;10^reset;%\n  ^gray;耐性：^reset;宇宙・氷+^green;30^reset;%、電気・放射線+^green;20^reset;%、毒+^green;10^reset;%\n  ^gray;免疫:^reset; ^cyan;帯電^reset; & ^cyan;泥^reset; タイル\n  ^gray;テック：^reset; ^yellow;滑空^reset;\n^green;環境特性^reset;:\n  ^gray;風が弱ければ^reset; +^green;15^reset;% スピード +^green;25^reset;% ジャンプ\n  ^gray;強風の中^reset; +^green;20^reset;% スピード +^green;30^reset;% ジャンプ\n^green;武器の特性^reset;：\n  ^gray;ダガー／ショートソード：^reset;ダメージ+^green;10^reset;%、クリティカル率+^green;15^reset;%\n  ^gray;拳：^reset;ダメージ+^green;10^reset;%、防御力+^green;1^reset;%\n  ^gray;ピストル/ライフル/ランチャー: ^reset;ダメージ +^green;15^reset;%エネルギー、+^green;100^reset;%クリティカルチャンス。\n  ^gray;ワンド：^reset;ダメージ+^green;10^reset;%、エネルギー+^green;15^reset;%  \n\n^red;弱点^reset;:\n  ^red;泳ぎが大の苦手^reset;\n  ^gray;基礎能力：^reset;体力・最大満腹度-^red;20^reset;%\n  ^gray;耐性^reset; -^red;40^reset;% 影 -^red;20^reset;% 火と物理",
+      "after": "小柄な体、ポンポン、コウモリのような翼で知られる種族。機械工や魔法の道具を作る職人として優れ、魔法と機械技術を融合させることで名高い。魔石の技術を駆使して、革新的な道具や機械を作る。\n^orange;食性^reset; : 雑食\n\n^green;基本特性^reset;:\n  ^gray;基礎能力：^reset; +^green;10^reset;% エネルギーとカリスマ\n  ^gray;移動：^reset;ジャンプ力+^green;20^reset;%、落下ダメージ-^green;50^reset;%、移動速度+^green;10^reset;%\n  ^gray;耐性：^reset;宇宙・氷+^green;30^reset;%、電気・放射線+^green;20^reset;%、毒+^green;10^reset;%\n  ^gray;免疫:^reset; ^cyan;帯電^reset; & ^cyan;泥^reset; タイル\n  ^gray;テック：^reset; ^yellow;滑空^reset;\n^green;環境特性^reset;:\n  ^gray;風が弱ければ^reset; +^green;15^reset;% スピード +^green;25^reset;% ジャンプ\n  ^gray;強風の中^reset; +^green;20^reset;% スピード +^green;30^reset;% ジャンプ\n^green;武器の特性^reset;：\n  ^gray;ダガー／ショートソード：^reset;ダメージ+^green;10^reset;%、クリティカル率+^green;15^reset;%\n  ^gray;拳：^reset;ダメージ+^green;10^reset;%、防御力+^green;1^reset;%\n  ^gray;ピストル／ライフル／ランチャー：^reset;エネルギー+^green;15^reset;%、クリティカル率+^green;100^reset;%\n  ^gray;ワンド：^reset;ダメージ+^green;10^reset;%、エネルギー+^green;15^reset;%  \n\n^red;弱点^reset;:\n  ^red;泳ぎが大の苦手^reset;\n  ^gray;基礎能力：^reset;体力・最大満腹度-^red;20^reset;%\n  ^gray;耐性^reset; -^red;40^reset;% 影 -^red;20^reset;% 火と物理",
+      "review_scope": "whole_passage",
+      "rationale": "全文を再読。銃/弓の壊れたDamage +15% Energyは対応するraceeffectのmaxEnergy倍率1.15とdamage修飾の不在を根拠にエネルギー+15%と解釈。原文の+100%クリティカル率等の数値・色は保持し、実機の能力値や単位の整合まで認定しない。"
+    },
+    {
+      "source": "Known as the People of the Wood, Viera are tall, leporine warriors, adept as fencers, archers and spellcasters alike.\n^orange;Diet^reset;: Omnivore\n\n^green;General Perks^reset;:\n  ^gray;Base Stats:^reset; +^green;20^reset;% Energy, +^green;2^reset;% Stomach Capacity\n  ^gray;Movement:^reset; +^green;25^reset;% Jump, -^green;40^reset;% Fall Damage, +^green;15^reset;% Speed\n  ^gray;Resists:^reset; +^green;30^reset;% Cosmic\n  ^gray;Immunities:^reset; ^cyan;Slime^reset;, ^cyan;Mud^reset;, & ^cyan;Jungle^reset; Tiles\n^green;Biome Perks^reset;:\n  ^gray;Forest/Jungle/Primeval:^reset; +^green;10^reset;%; Health, +^green;15^reset;% Energy, +^green;18^reset;% Speed\n^green;Weapon Perks^reset;:\n  ^gray;Rapier/Katana/Shortsword:^reset; +^green;10^reset;% Damage, +^green;15^reset;% Crit Chance\n  ^gray;Mace/Hammer:^reset; +^green;10^reset;% Damage, +^green;1^reset;% Defense\n  ^gray;Bow:^reset; Damage +^green;15^reset;% Energy, +^green;100^reset;% Crit Chance\n  ^gray;Staff/Wand:^reset; +^green;10^reset;% Damage, +^green;15^reset;% Energy  \n  ^green;5^reset;% chance to shoot Mystic Blasts during ^cyan;\n  Rapier/Katana/Shortsword^reset; combos.)\n\n^red;Weaknesses^reset;:\n  ^gray;Base Stats:^reset; -^red;20^reset;% Health\n  ^gray;Resists:^reset; -^red;30^reset;% Shadow  \n^red;Biome Weaknesses^reset;:\n  ^gray;Atropus/Lightless/Industiralized:^reset; -^red;15^reset%; Health, -^green;25^reset;% Energy",
+      "before": "「森の民」として知られるヴィエラは、背の高いウサギに似た戦士の種族。剣術・弓術・魔法のいずれにも長けている。\n^orange;食性^reset;：雑食\n\n^green;基本特性^reset;：\n  ^gray;基礎能力：^reset;エネルギー+^green;20^reset;%、最大満腹度+^green;2^reset;%\n  ^gray;移動：^reset;ジャンプ力+^green;25^reset;%、落下ダメージ-^green;40^reset;%、移動速度+^green;15^reset;%\n  ^gray;耐性：^reset;宇宙+^green;30^reset;%\n  ^gray;地形の効果を無効化：^reset;^cyan;スライム^reset;・^cyan;泥^reset;・^cyan;密林^reset;の地面\n^green;バイオームの特性^reset;：\n  ^gray;森林／密林／原生林：^reset;体力+^green;10^reset;%、エネルギー+^green;15^reset;%、移動速度+^green;18^reset;%\n^green;武器の特性^reset;：\n  ^gray;レイピア／刀／ショートソード：^reset;ダメージ+^green;10^reset;%、クリティカル率+^green;15^reset;%\n  ^gray;メイス／ハンマー：^reset;ダメージ+^green;10^reset;%、防御力+^green;1^reset;%\n  ^gray;ボー:^reset;ダメージ+^green;15^reset;%エネルギー、+^green;100^reset;%クリティカルチャンス。\n  ^gray;スタッフ／ワンド：^reset;ダメージ+^green;10^reset;%、エネルギー+^green;15^reset;%\n  ^green;5^reset;%の確率で、^cyan;\n  レイピア／刀／ショートソード^reset;のコンボ中に神秘の衝撃波を放つ\n\n^red;弱点^reset;：\n  ^gray;基礎能力：^reset;体力-^red;20^reset;%\n  ^gray;耐性：^reset;闇-^red;30^reset;%\n^red;バイオームによる弱点^reset;：\n  ^gray;アトロプス／無光／工業地帯：^reset;体力-^red;15^reset;%、エネルギー-^green;25^reset;%",
+      "after": "「森の民」として知られるヴィエラは、背の高いウサギに似た戦士の種族。剣術・弓術・魔法のいずれにも長けている。\n^orange;食性^reset;：雑食\n\n^green;基本特性^reset;：\n  ^gray;基礎能力：^reset;エネルギー+^green;20^reset;%、最大満腹度+^green;2^reset;%\n  ^gray;移動：^reset;ジャンプ力+^green;25^reset;%、落下ダメージ-^green;40^reset;%、移動速度+^green;15^reset;%\n  ^gray;耐性：^reset;宇宙+^green;30^reset;%\n  ^gray;地形の効果を無効化：^reset;^cyan;スライム^reset;・^cyan;泥^reset;・^cyan;密林^reset;の地面\n^green;バイオームの特性^reset;：\n  ^gray;森林／密林／原生林：^reset;体力+^green;10^reset;%、エネルギー+^green;15^reset;%、移動速度+^green;18^reset;%\n^green;武器の特性^reset;：\n  ^gray;レイピア／刀／ショートソード：^reset;ダメージ+^green;10^reset;%、クリティカル率+^green;15^reset;%\n  ^gray;メイス／ハンマー：^reset;ダメージ+^green;10^reset;%、防御力+^green;1^reset;%\n  ^gray;弓：^reset;エネルギー+^green;15^reset;%、クリティカル率+^green;100^reset;%\n  ^gray;スタッフ／ワンド：^reset;ダメージ+^green;10^reset;%、エネルギー+^green;15^reset;%\n  ^green;5^reset;%の確率で、^cyan;\n  レイピア／刀／ショートソード^reset;のコンボ中に神秘の衝撃波を放つ\n\n^red;弱点^reset;：\n  ^gray;基礎能力：^reset;体力-^red;20^reset;%\n  ^gray;耐性：^reset;闇-^red;30^reset;%\n^red;バイオームによる弱点^reset;：\n  ^gray;アトロプス／無光／工業地帯：^reset;体力-^red;15^reset;%、エネルギー-^green;25^reset;%",
+      "review_scope": "whole_passage",
+      "rationale": "全文を再読。銃/弓の壊れたDamage +15% Energyは対応するraceeffectのmaxEnergy倍率1.15とdamage修飾の不在を根拠にエネルギー+15%と解釈。原文の+100%クリティカル率等の数値・色は保持し、実機の能力値や単位の整合まで認定しない。"
+    },
+    {
+      "source": "Strange spider-people clones from a totally different and maddened universe. Webbers are spider-human beings who were cloned by mistake, improperly. All throughout their \"race\", defects run wild. They are instinctively afraid of the dark.\n\n  ^orange;Diet^reset;: Omnivore, can eat raw meat.\n\n^orange;Perks^reset;:\n  ^green;Resist^reset;: +^green;20% Poison, +20% Cold\n  +^green;10^reset;% Speed\n  ^cyan;Immune^reset;: Webs\n  ^green;In mod: Produces silk when wearing silk collection packs and immunity to plagued food.^reset;\n\n^orange;Environment^reset;:\n  ^orange;Nyctophobic (run 10% faster while losing 5% max health and power in darkness)^reset;\n  Lush, Forest, Rainforest and Savannah biomes: x^green;1.05^reset;, +^green;10^reset;% E. Regen\n  Cold biomes: Health x^green;1.2^reset;, -^red;50^reset;% E. Regen\n  Radioactive and proto planets: Health x^red;0.9^reset;, +^green;20^reset;% E. Regen\n\n^orange;Weapons^reset;:\n  Spears/Machine Pistols/Assault Rifles: Damage x^green;1.1^reset;\n  Bows/Pistols: Damage x^green;1.2^reset;\n\n^red;Weaknesses:\n  ^red;Resist^reset;: -^red;40^reset;% Shadow, -^red;20^reset;% Fire, -^red;30^reset;% Electric",
+      "before": "まったく異なる、狂気に満ちた宇宙から来た、奇妙なクモ人間のクローン。ウェバーは、手違いで不完全に複製されたクモとヒューマンの存在だ。その「種族」全体に欠陥が蔓延している。本能的に暗闇を恐れる。\n\n  ^orange;食性^reset;：雑食。生肉も食べられる\n\n^orange;特性^reset;：\n  ^green;耐性^reset;：毒+^green;20%、冷気+20%\n  移動速度+^green;10^reset;%\n  ^cyan;無効化^reset;：クモの糸\n  ^green;種族MODの機能：絹回収パックの装備時に絹を生産し、病気の食べ物を無効化する。^reset;\n\n^orange;環境^reset;：\n  ^orange;暗所恐怖症（暗闇では走行速度が10%上がるが、最大体力と攻撃力が5%下がる）^reset;\n  緑豊かな地・森林・熱帯雨林・サバンナのバイオーム：x^green;1.05^reset;、エネルギー再生+^green;10^reset;%\n  寒冷バイオーム：体力 x^green;1.2^reset;、エネルギー再生-^red;50^reset;%\n  放射線・プロト惑星：体力 x^red;0.9^reset;、エネルギー再生+^green;20^reset;%\n\n^orange;武器^reset;：\n  槍／マシンピストル／アサルトライフル：ダメージ x^green;1.1^reset;\n  弓／ピストル：ダメージ x^green;1.2^reset;\n\n^red;弱点：\n  ^red;耐性^reset;：闇-^red;40^reset;%、炎-^red;20^reset;%、電気-^red;30^reset;%",
+      "after": "まったく異なる、狂気に満ちた宇宙から来た、奇妙なクモ人間のクローン。ウェバーは、手違いで不完全に複製されたクモとヒューマンの存在だ。その「種族」全体に欠陥が蔓延している。本能的に暗闇を恐れる。\n\n  ^orange;食性^reset;：雑食。生肉も食べられる\n\n^orange;特性^reset;：\n  ^green;耐性^reset;：毒+^green;20%、冷気+20%\n  移動速度+^green;10^reset;%\n  ^cyan;無効化^reset;：クモの糸\n  ^green;種族MODの機能：絹回収パックの装備時に絹を生産し、汚染された食べ物に免疫を持つ。^reset;\n\n^orange;環境^reset;：\n  ^orange;暗所恐怖症（暗闇では走行速度が10%上がるが、最大体力と攻撃力が5%下がる）^reset;\n  緑豊かな地・森林・熱帯雨林・サバンナのバイオーム：x^green;1.05^reset;、エネルギー再生+^green;10^reset;%\n  寒冷バイオーム：体力 x^green;1.2^reset;、エネルギー再生-^red;50^reset;%\n  放射線・プロト惑星：体力 x^red;0.9^reset;、エネルギー再生+^green;20^reset;%\n\n^orange;武器^reset;：\n  槍／マシンピストル／アサルトライフル：ダメージ x^green;1.1^reset;\n  弓／ピストル：ダメージ x^green;1.2^reset;\n\n^red;弱点：\n  ^red;耐性^reset;：闇-^red;40^reset;%、炎-^red;20^reset;%、電気-^red;30^reset;%",
+      "review_scope": "whole_passage",
+      "rationale": "全文を再読。plagued foodへの免疫を、食べ物そのものを無効化する表現からプレイヤーの免疫として明確化。環境の対象がないx1.05は原文の欠落として対象を補わず保持。raceeffect不在のため特定能力の倍率とは断定しない。"
+    }
+  ],
+  "line_changes": [
+    {
+      "species": "moogle",
+      "before": "  ^gray;ピストル/ライフル/ランチャー: ^reset;ダメージ +^green;15^reset;%エネルギー、+^green;100^reset;%クリティカルチャンス。",
+      "after": "  ^gray;ピストル／ライフル／ランチャー：^reset;エネルギー+^green;15^reset;%、クリティカル率+^green;100^reset;%",
+      "all_other_Japanese_text_preserved": true
+    },
+    {
+      "species": "viera",
+      "before": "  ^gray;ボー:^reset;ダメージ+^green;15^reset;%エネルギー、+^green;100^reset;%クリティカルチャンス。",
+      "after": "  ^gray;弓：^reset;エネルギー+^green;15^reset;%、クリティカル率+^green;100^reset;%",
+      "all_other_Japanese_text_preserved": true
+    },
+    {
+      "species": "webber",
+      "before": "  ^green;種族MODの機能：絹回収パックの装備時に絹を生産し、病気の食べ物を無効化する。^reset;",
+      "after": "  ^green;種族MODの機能：絹回収パックの装備時に絹を生産し、汚染された食べ物に免疫を持つ。^reset;",
+      "all_other_Japanese_text_preserved": true
+    }
+  ],
+  "source_context": [
+    {
+      "species": "moogle",
+      "full_species_definition_absent_across23": true,
+      "inputs": [
+        {
+          "layer": "base",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log01_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "japanese",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "jpfix",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log04_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log05_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log06_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "fu",
+          "full_asset_sha256": null,
+          "patch_sha256": "568722ab1678cadb2428bd478eaf9d0907528080d3e0e74f7cb0a5ad0d1d09ff"
+        },
+        {
+          "layer": "PerennialCrops",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "PlantPot",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "beam_up",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "One-Handed-Torch",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "ContainerUITweak",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "Improved-Containers",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "food_stack",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "readable_ui",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log16_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log17_FU_Japanese",
+          "full_asset_sha256": null,
+          "patch_sha256": "54a4df53c6717f46e5c73cf3011b2de831fd55a4658ca50bff91e42471fd2436"
+        },
+        {
+          "layer": "log18_jpfont",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log19_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log20_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log21_RPGGrowthJP",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log22_user",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        }
+      ],
+      "native_raceeffect_asset": "species/moogle.raceeffect",
+      "native_raceeffect_sha256": "e7fc56bc376268a9642e113032e3b5ec3d0e75c0aac501be5941654587b74806",
+      "native_raceeffect": {
+        "stats": [
+          {
+            "stat": "maxFood",
+            "effectiveMultiplier": 0.8
+          },
+          {
+            "stat": "maxHealth",
+            "effectiveMultiplier": 0.8
+          },
+          {
+            "stat": "maxEnergy",
+            "effectiveMultiplier": 1.1
+          },
+          {
+            "stat": "physicalResistance",
+            "amount": -0.2
+          },
+          {
+            "stat": "iceResistance",
+            "amount": 0.3
+          },
+          {
+            "stat": "fireResistance",
+            "amount": -0.2
+          },
+          {
+            "stat": "poisonResistance",
+            "amount": 0.1
+          },
+          {
+            "stat": "radiationResistance",
+            "amount": 0.2
+          },
+          {
+            "stat": "electricResistance",
+            "amount": 0.2
+          },
+          {
+            "stat": "cosmicResistance",
+            "amount": 0.3
+          },
+          {
+            "stat": "shadowResistance",
+            "amount": -0.4
+          },
+          {
+            "stat": "electricStatusImmunity",
+            "amount": 1
+          },
+          {
+            "stat": "fumudslowImmunity",
+            "amount": 1
+          },
+          {
+            "stat": "fallDamageMultiplier",
+            "effectiveMultiplier": 0.5
+          },
+          {
+            "stat": "fuCharisma",
+            "baseMultiplier": 1.1
+          }
+        ],
+        "diet": "omnivore",
+        "controlModifiers": {
+          "speedModifier": 1.1,
+          "airJumpModifier": 1.2,
+          "liquidForce": 20
+        },
+        "weaponEffects": [
+          {
+            "weapons": [
+              "dagger",
+              "shortsword"
+            ],
+            "stats": [
+              {
+                "stat": "powerMultiplier",
+                "effectiveMultiplier": 1.1
+              },
+              {
+                "stat": "critChance",
+                "amount": 0.15
+              }
+            ]
+          },
+          {
+            "weapons": [
+              "fist"
+            ],
+            "stats": [
+              {
+                "stat": "powerMultiplier",
+                "effectiveMultiplier": 1.1
+              },
+              {
+                "stat": "protection",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "weapons": [
+              "pistol",
+              "battlerifle",
+              "assaultrifle",
+              "sniperrifle",
+              "rocketlauncher"
+            ],
+            "stats": [
+              {
+                "stat": "maxEnergy",
+                "effectiveMultiplier": 1.15
+              },
+              {
+                "stat": "critChance",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "weapons": [
+              "wand"
+            ],
+            "stats": [
+              {
+                "stat": "powerMultiplier",
+                "effectiveMultiplier": 1.1
+              },
+              {
+                "stat": "maxEnergy",
+                "effectiveMultiplier": 1.15
+              }
+            ]
+          }
+        ],
+        "aerialEffect": {
+          "windEffects": {
+            "windLow": {
+              "speed": 70,
+              "controlModifiers": {
+                "speedModifier": 1.15,
+                "airJumpModifier": 1.25
+              }
+            },
+            "windHigh": {
+              "speed": 7,
+              "controlModifiers": {
+                "speedModifier": 1.2,
+                "airJumpModifier": 1.3
+              }
+            }
+          }
+        },
+        "tech": [
+          "flight_moogle"
+        ]
+      },
+      "selected_weapon_entry": {
+        "weapons": [
+          "pistol",
+          "battlerifle",
+          "assaultrifle",
+          "sniperrifle",
+          "rocketlauncher"
+        ],
+        "stats": [
+          {
+            "stat": "maxEnergy",
+            "effectiveMultiplier": 1.15
+          },
+          {
+            "stat": "critChance",
+            "amount": 1
+          }
+        ]
+      },
+      "optional_species_runtime_not_executed": true
+    },
+    {
+      "species": "viera",
+      "full_species_definition_absent_across23": true,
+      "inputs": [
+        {
+          "layer": "base",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log01_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "japanese",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "jpfix",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log04_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log05_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log06_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "fu",
+          "full_asset_sha256": null,
+          "patch_sha256": "48a18c058f1cd3e5c624cdeaa45e0732bbd2b1c9841ac13283f9648158c37fd2"
+        },
+        {
+          "layer": "PerennialCrops",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "PlantPot",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "beam_up",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "One-Handed-Torch",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "ContainerUITweak",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "Improved-Containers",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "food_stack",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "readable_ui",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log16_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log17_FU_Japanese",
+          "full_asset_sha256": null,
+          "patch_sha256": "d9dad9101336257e9628f679cec729bbaa1de9d42bdab2da00a04030ed630690"
+        },
+        {
+          "layer": "log18_jpfont",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log19_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log20_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log21_RPGGrowthJP",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log22_user",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        }
+      ],
+      "native_raceeffect_asset": "species/viera.raceeffect",
+      "native_raceeffect_sha256": "aeb0d4bb0c87ef9477ddf00fad8fceb09122c6e0c616b137e0fe0a794579b0a1",
+      "native_raceeffect": {
+        "stats": [
+          {
+            "stat": "maxFood",
+            "effectiveMultiplier": 1.02
+          },
+          {
+            "stat": "maxHealth",
+            "effectiveMultiplier": 0.8
+          },
+          {
+            "stat": "maxEnergy",
+            "effectiveMultiplier": 1.2
+          },
+          {
+            "stat": "cosmicResistance",
+            "amount": 0.3
+          },
+          {
+            "stat": "shadowResistance",
+            "amount": -0.3
+          },
+          {
+            "stat": "slimestickImmunity",
+            "amount": 1
+          },
+          {
+            "stat": "slimefrictionImmunity",
+            "amount": 1
+          },
+          {
+            "stat": "fujungleslowImmunity",
+            "amount": 1
+          },
+          {
+            "stat": "fumudslowImmunity",
+            "amount": 1
+          },
+          {
+            "stat": "fallDamageMultiplier",
+            "effectiveMultiplier": 0.6
+          }
+        ],
+        "diet": "omnivore",
+        "controlModifiers": {
+          "speedModifier": 1.15,
+          "airJumpModifier": 1.25
+        },
+        "envEffects": [
+          {
+            "biomes": [
+              "lush",
+              "arboreal",
+              "arborealunderground",
+              "forest",
+              "birchforest",
+              "pineforest",
+              "snowyforest",
+              "vieramajesticforest",
+              "primevalforest",
+              "rainforest",
+              "jungle",
+              "thickjungle",
+              "thickjungleunderground",
+              "eden"
+            ],
+            "stats": [
+              {
+                "stat": "maxEnergy",
+                "effectiveMultiplier": 1.15
+              },
+              {
+                "stat": "protection",
+                "effectiveMultiplier": 1.1
+              }
+            ],
+            "controlModifiers": {
+              "speedModifier": 1.18
+            }
+          },
+          {
+            "biomes": [
+              "shadow",
+              "moon_shadow",
+              "midnight",
+              "penumbra",
+              "lightless",
+              "atropus",
+              "tentacle",
+              "bloodstonesea",
+              "bloodstoneseafloor",
+              "strangesea",
+              "strangeseafloor",
+              "kelpforestdark",
+              "deepseaventdark",
+              "coralreefdark",
+              "estuarydark",
+              "snowdark",
+              "arcticdark",
+              "desertwastesdark",
+              "magmadark",
+              "volcanicdark",
+              "tundradark",
+              "sulphuricdark",
+              "icewastedark",
+              "infernusdark",
+              "atropusdark",
+              "metaljungle",
+              "metallicunderground",
+              "metalworks",
+              "metalworks2",
+              "metalworks3",
+              "metalworks4",
+              "metalworksunderground",
+              "metalworksunderground2",
+              "metalworksunderground3",
+              "metalworksunderground4",
+              "scorchedcity",
+              "metallicmoon"
+            ],
+            "stats": [
+              {
+                "stat": "energyRegenPercentageRate",
+                "amount": 0.75
+              },
+              {
+                "stat": "protection",
+                "effectiveMultiplier": 0.85
+              }
+            ],
+            "controlModifiers": {
+              "speedModifier": 1.12
+            }
+          }
+        ],
+        "weaponEffects": [
+          {
+            "weapons": [
+              "rapier",
+              "katana",
+              "shortsword"
+            ],
+            "stats": [
+              {
+                "stat": "powerMultiplier",
+                "effectiveMultiplier": 1.1
+              },
+              {
+                "stat": "critChance",
+                "amount": 0.15
+              }
+            ]
+          },
+          {
+            "weapons": [
+              "hammer",
+              "mace"
+            ],
+            "stats": [
+              {
+                "stat": "powerMultiplier",
+                "effectiveMultiplier": 1.1
+              },
+              {
+                "stat": "protection",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "weapons": [
+              "bow"
+            ],
+            "stats": [
+              {
+                "stat": "maxEnergy",
+                "effectiveMultiplier": 1.15
+              },
+              {
+                "stat": "critChance",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "weapons": [
+              "staff",
+              "wand"
+            ],
+            "stats": [
+              {
+                "stat": "powerMultiplier",
+                "effectiveMultiplier": 1.1
+              },
+              {
+                "stat": "maxEnergy",
+                "effectiveMultiplier": 1.15
+              }
+            ]
+          }
+        ],
+        "weaponScripts": [
+          {
+            "weapons": [
+              "rapier",
+              "katana",
+              "shortsword"
+            ],
+            "script": "/scripts/fr_weaponscripts/randprojectile.lua",
+            "contexts": [
+              "meleecombo-fire"
+            ],
+            "args": {
+              "projectile": "meleelash",
+              "chance": 5,
+              "params": {
+                "power": 7,
+                "speed": 25,
+                "damageKind": "cosmic"
+              }
+            }
+          }
+        ]
+      },
+      "selected_weapon_entry": {
+        "weapons": [
+          "bow"
+        ],
+        "stats": [
+          {
+            "stat": "maxEnergy",
+            "effectiveMultiplier": 1.15
+          },
+          {
+            "stat": "critChance",
+            "amount": 1
+          }
+        ]
+      },
+      "optional_species_runtime_not_executed": true
+    },
+    {
+      "species": "webber",
+      "full_species_definition_absent_across23": true,
+      "inputs": [
+        {
+          "layer": "base",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log01_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "japanese",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "jpfix",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log04_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log05_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log06_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "fu",
+          "full_asset_sha256": null,
+          "patch_sha256": "90a835381f23e8f088caaa0c9b4ef0e5788ce8c05b84d9a2490d55fbb5db2def"
+        },
+        {
+          "layer": "PerennialCrops",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "PlantPot",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "beam_up",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "One-Handed-Torch",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "ContainerUITweak",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "Improved-Containers",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "food_stack",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "readable_ui",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log16_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log17_FU_Japanese",
+          "full_asset_sha256": null,
+          "patch_sha256": "f5008d588a62d42d3968f522b909dfd6707c44d690e76415622d4c98fe486046"
+        },
+        {
+          "layer": "log18_jpfont",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log19_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log20_contents",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log21_RPGGrowthJP",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log22_user",
+          "full_asset_sha256": null,
+          "patch_sha256": null
+        }
+      ],
+      "native_raceeffect_asset": "species/webber.raceeffect",
+      "native_raceeffect_sha256": null,
+      "native_raceeffect": null,
+      "selected_weapon_entry": null,
+      "optional_species_runtime_not_executed": true
+    }
+  ],
+  "verification": {
+    "passed": true,
+    "applied": true,
+    "groups": 3,
+    "occurrences": 6,
+    "files": [
+      {
+        "path": "FU_Japanese\\source\\source\\translated_catalog.jsonl",
+        "relative": "source/source/translated_catalog.jsonl",
+        "before_sha256": "b1e0021a1f8fc7659d139c101c7d3000c07eeb26c16e46c35a7b8b92b29d0862",
+        "after_sha256": "e1e677667f3f13cea17831a1347f911b18a704fa8f63b1c441efad264b0d24e4"
+      },
+      {
+        "path": "FU_Japanese\\mods\\FU_Japanese\\species\\moogle.species.patch",
+        "relative": "mods/FU_Japanese/species/moogle.species.patch",
+        "before_sha256": "54a4df53c6717f46e5c73cf3011b2de831fd55a4658ca50bff91e42471fd2436",
+        "after_sha256": "962e0d3e3510ff274994ac2a42c8cc0384bbdb56a4ba55f0884f0962d53f6c9d"
+      },
+      {
+        "path": "FU_Japanese\\mods\\FU_Japanese\\species\\viera.species.patch",
+        "relative": "mods/FU_Japanese/species/viera.species.patch",
+        "before_sha256": "d9dad9101336257e9628f679cec729bbaa1de9d42bdab2da00a04030ed630690",
+        "after_sha256": "f42bb83ccbb336930434e9f8beaa2d57b3e0fe794be3f1c6bf105c838e5f3293"
+      },
+      {
+        "path": "FU_Japanese\\mods\\FU_Japanese\\species\\webber.species.patch",
+        "relative": "mods/FU_Japanese/species/webber.species.patch",
+        "before_sha256": "f5008d588a62d42d3968f522b909dfd6707c44d690e76415622d4c98fe486046",
+        "after_sha256": "bb525e37f1747dc42f6ac22691fb7a668d87d8a80d32d040f78d0d07e8686206"
+      },
+      {
+        "path": "FU_Japanese\\source\\source\\manual_semantic_review.json",
+        "relative": "source/source/manual_semantic_review.json",
+        "before_sha256": "3e0e3802793c6ef59dbec9c78aacdb6a933f2a61431761869a2b4f320cfb60ac",
+        "after_sha256": "e685758cecae83103a5d0c43ac95d0fb2ee881ee8f443ca0d7ea53330e987ee3"
+      },
+      {
+        "path": "FU_Japanese\\mods\\FU_Japanese\\fujp\\species_display.config",
+        "relative": "mods/FU_Japanese/fujp/species_display.config",
+        "before_sha256": "59e96764dcd13ed0de2ec08ae7cbbd383c90fc4e9536eaa5fdd53c30a36feee7",
+        "after_sha256": "1dc90acb9779f164912fb56b7e1166a871902f70ab4a1e10dc2da1f5a8ed8843"
+      }
+    ],
+    "manual_entries": 23445,
+    "manual_entries_changed": 3,
+    "catalog_rows_changed": 3,
+    "runtime_dictionary_fields_changed": 3,
+    "all_other_catalog_lines_byte_identical": true,
+    "all_other_JSON_values_types_arrays_preserved": true,
+    "all_other_Japanese_text_preserved": true,
+    "numbers_and_colors_preserved": true,
+    "normal_semantic_replay_changes": 0,
+    "strict_changed_guard_refusals": [
+      {
+        "asset": "species/moogle.species",
+        "error": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\species\\moogle.species.patch /charCreationTooltip/description"
+      },
+      {
+        "asset": "species/viera.species",
+        "error": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\species\\viera.species.patch /charCreationTooltip/description"
+      },
+      {
+        "asset": "species/webber.species",
+        "error": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\species\\webber.species.patch /charCreationTooltip/description"
+      }
+    ],
+    "fixture_checks": [
+      {
+        "asset": "species/moogle.species",
+        "one_display_value_changed": true,
+        "exact_LF_and_CRLF_source_guards_checked": 2,
+        "idempotent": true,
+        "altered_source_skipped": true,
+        "fixture_from_guarded_extracted_English_not_current_full_asset": true
+      },
+      {
+        "asset": "species/viera.species",
+        "one_display_value_changed": true,
+        "exact_LF_and_CRLF_source_guards_checked": 2,
+        "idempotent": true,
+        "altered_source_skipped": true,
+        "fixture_from_guarded_extracted_English_not_current_full_asset": true
+      },
+      {
+        "asset": "species/webber.species",
+        "one_display_value_changed": true,
+        "exact_LF_and_CRLF_source_guards_checked": 2,
+        "idempotent": true,
+        "altered_source_skipped": true,
+        "fixture_from_guarded_extracted_English_not_current_full_asset": true
+      }
+    ],
+    "full_species_assets_absent_across_current23": true,
+    "unscoped_Webber_multiplier_subject_not_invented": true,
+    "authored_numbers_not_certified_runtime_effects": true,
+    "code_matches_existing_144_test_snapshot": true,
+    "game_launched": false,
+    "goal_complete": false
+  },
+  "semantic_coverage": {
+    "passed": true,
+    "corpus_sha256": "e9571d12f4a00fa4ffed4dad5618485ee18658b4c7ccbfbfe1b332c316dc5c5c",
+    "prior_corpus_sha256": "6945a14653f2aa7d29d3bd4089069b4aeedb8fe617dad0750eba65ef4835e7f9",
+    "prior_ledger_sha256": "ab6f46c14c6c888585d56a88bd876c229871096f13fc449066244a6854c0f703",
+    "ledger_sha256": "1b41ee3b3c9feca2488f25cba93825674339a55969f861c2a593b78b5015f13f",
+    "projects": {
+      "Japanese": {
+        "total_pairs": 40291,
+        "reviewed_pairs": 40279,
+        "reviewed_occurrences": 51854,
+        "remaining_pairs": 12
+      },
+      "FU": {
+        "total_pairs": 42250,
+        "reviewed_pairs": 42249,
+        "reviewed_occurrences": 66214,
+        "remaining_pairs": 1
+      },
+      "RPG": {
+        "total_pairs": 3398,
+        "reviewed_pairs": 3398,
+        "reviewed_occurrences": 4836,
+        "remaining_pairs": 0
+      }
+    },
+    "new_ledger_groups": 3,
+    "new_ledger_occurrences": 6,
+    "replaced_corpus_rows": 6,
+    "all_other_corpus_rows_byte_identical": true,
+    "no_new_flags": true,
+    "remaining_current_FU_positions": 4,
+    "legacy_species_fields_not_current_game_proof": true,
+    "unscoped_Webber_multiplier_subject_not_invented": true,
+    "goal_complete": false
+  },
+  "whole_groups": 3,
+  "whole_occurrences": 6,
+  "source_English_unchanged": true,
+  "all_authored_numbers_and_colors_preserved": true,
+  "source_gameplay_discrepancies_not_certified_or_changed": true,
+  "game_launched": false,
+  "full_FU_build_run": false,
+  "distribution_created": false,
+  "goal_complete": false
+}

@@ -70,6 +70,8 @@ python source/tools/check_public_repo.py --release-profile particle-repair
 
 [原文の不備を踏まえた訳文修正](docs/translation-source-typos-2026-12-04.md)で、6組・8欄を修正しました。原文の欠落を文脈で補った箇所は、編集上の解釈として理由を記録しています。
 
+[長い種族説明の全文確認](docs/translation-long-species-2026-12-04.md)で3組・6使用先を確認し、武器のエネルギー増加と食べ物への免疫を明確にしました。原文にない能力名や、未確認の実機動作は補っていません。
+
 ## 出典・ライセンス
 
 - 原作：Sayterおよび [Frackin' Universeの貢献者](https://github.com/sayterdarkwynd/FrackinUniverse)。公式Steamページは [こちら](https://steamcommunity.com/sharedfiles/filedetails/?id=729480149) です。
