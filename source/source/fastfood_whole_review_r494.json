@@ -1,0 +1,345 @@
+{
+  "schema": "FUJapanese.Fastfood-whole-review.v1",
+  "date": "2026-12-04",
+  "basis_commit": "2e445b43d37ee887cb4def46bef6735d58ea1ebd",
+  "decision": {
+    "source": "I'll take a Double Triple Bossy Deluxe on a raft, 4x4 animal style, extra shingles with a shimmy and a squeeze, light axle grease; make it cry, burn it, and let it swim.",
+    "before": "いかだに乗ってダブルトリプルボッシーデラックスを、4x4動物スタイル、シミーと絞った余分な帯状骨、軽いアクスルグリースで取ります。",
+    "after": "ダブルトリプル・ボッシーデラックスをトーストにのせて、4x4アニマルスタイルで。ジャム付きトーストも追加、スクイーズも付けて。バターは控えめ、タマネギで泣かせて、よく焼いて、最後に泳がせてくれ。",
+    "review_scope": "whole_passage",
+    "rationale": "全文と食堂カウンターの描写を確認。料理人向け紙の俗語欄を参考にトースト・ジャム・バター・タマネギとして解釈。メニュー名と4x4を保持し、動物スタイルと帯状骨の誤訳、後半の省略を修正。squeezeはスクイーズ、let it swimは泳がせてという曖昧な呼称/比喩を残し、特定の飲料・ソース・持ち帰りに決めない。公式の吹替やレシピを再現したとは主張しない。"
+  },
+  "source_context": {
+    "passed": true,
+    "asset": "objects/themed/fastfood/fastfoodshopcounter/fastfoodshopcounter.object",
+    "inputs": [
+      {
+        "layer": "base",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "log01_contents",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "japanese",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "jpfix",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "log04_contents",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "log05_contents",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "log06_contents",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "fu",
+        "asset_sha256": "534e4d312a853ad0b78c6aef6554c61c3ee59f7607f6d605c2ff389c1bf0d327",
+        "patch_sha256": null
+      },
+      {
+        "layer": "PerennialCrops",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "PlantPot",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "beam_up",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "One-Handed-Torch",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "ContainerUITweak",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "Improved-Containers",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "food_stack",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "readable_ui",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "log16_contents",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "log17_FU_Japanese",
+        "asset_sha256": null,
+        "patch_sha256": "ae9647921d62402603a337a91a11222fc510b762e891b4c75481f0d383a67300"
+      },
+      {
+        "layer": "log18_jpfont",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "log19_contents",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "log20_contents",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "log21_RPGGrowthJP",
+        "asset_sha256": null,
+        "patch_sha256": null
+      },
+      {
+        "layer": "log22_user",
+        "asset_sha256": null,
+        "patch_sha256": null
+      }
+    ],
+    "English": {
+      "objectName": "fastfoodshopcounter",
+      "printable": false,
+      "colonyTags": [
+        "fastfood",
+        "commerce",
+        "cooking"
+      ],
+      "rarity": "Common",
+      "description": "Order up!",
+      "shortdescription": "Burger Fool Shop Counter",
+      "race": "generic",
+      "category": "furniture",
+      "price": 250,
+      "objectType": "loungeable",
+      "sitFlipDirection": false,
+      "apexDescription": "Fake smiles meant to serve those with power over them. I can't say I don't relate.",
+      "avianDescription": "By Kluex, who would make their employees demean themselves like this?",
+      "floranDescription": "Ooh! Floran wants trictusss toy with their meal!",
+      "glitchDescription": "Concerned. The pain in my fellow Glitches' eyes is near palpable. ",
+      "humanDescription": "I'll take a Double Triple Bossy Deluxe on a raft, 4x4 animal style, extra shingles with a shimmy and a squeeze, light axle grease; make it cry, burn it, and let it swim.",
+      "hylotlDescription": "The employees here always look so pained... Do the Glitch have workforce unions?",
+      "novakidDescription": "I wanna tell the poor cashiers here they don't gotta put on the act, but I reckon it'd just get 'em in trouble.",
+      "inventoryIcon": "fastfoodshopcountericon.png",
+      "orientations": [
+        {
+          "image": "fastfoodshopcounter.png:<color>",
+          "sitCoverImage": "/objects/themed/fastfood/fastfoodshopcounter/fastfoodshopcounter.png",
+          "imagePosition": [
+            -16,
+            0
+          ],
+          "direction": "left",
+          "flipImages": true,
+          "sitPositions": [
+            [
+              -8,
+              22
+            ]
+          ],
+          "spaceScan": 0.1,
+          "anchors": [
+            "bottom"
+          ]
+        },
+        {
+          "image": "fastfoodshopcounter.png:<color>",
+          "sitCoverImage": "/objects/themed/fastfood/fastfoodshopcounter/fastfoodshopcounter.png",
+          "imagePosition": [
+            -16,
+            0
+          ],
+          "direction": "right",
+          "sitPositions": [
+            [
+              0,
+              22
+            ]
+          ],
+          "spaceScan": 0.1,
+          "anchors": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    "primary_references": [
+      {
+        "url": "https://thesagethymes.wordpress.com/wp-content/uploads/2012/09/https___ciamainmenu-culinary-edu_campuslife_sagetimes_documents_sagethymesissue2vol1.pdf#page=15",
+        "publication": "Sage Thymes",
+        "issue_date": "2008-10-24",
+        "page": 15,
+        "read_text_evidence": "turn895view0 lines665-700;PDF screenshot failed with inaccessible URL,not visually verified",
+        "findings": "食堂の俗語欄はトースト、ジャム、バター、タマネギを使う注文表現を掲載。今回の台詞への対応は文脈による解釈で、アニメ作者によるレシピ指定ではない。"
+      },
+      {
+        "url": "https://www.in-n-out.com/menu/not-so-secret-menu",
+        "read_text_evidence": "turn895view1 lines46-58",
+        "findings": "4x4とAnimal Styleは実際のメニュー呼称。動物スタイルという逐語訳を避け、呼称として音写する。架空のDouble Tripleと掛け算して肉の枚数を追加しない。"
+      }
+    ],
+    "opaque_source_terms_retained": {
+      "squeeze": "スクイーズという呼称を保持。特定の飲み物やソースには決めない。",
+      "let_it_swim": "泳がせてという比喩を保持。ソース追加や持ち帰りに決めない。"
+    },
+    "official_Japanese_dub_or_recipe_not_claimed": true,
+    "applied": false,
+    "goal_complete": false
+  },
+  "verification": {
+    "passed": true,
+    "applied": true,
+    "basis_commit": "2e445b43d37ee887cb4def46bef6735d58ea1ebd",
+    "decision": {
+      "source": "I'll take a Double Triple Bossy Deluxe on a raft, 4x4 animal style, extra shingles with a shimmy and a squeeze, light axle grease; make it cry, burn it, and let it swim.",
+      "before": "いかだに乗ってダブルトリプルボッシーデラックスを、4x4動物スタイル、シミーと絞った余分な帯状骨、軽いアクスルグリースで取ります。",
+      "after": "ダブルトリプル・ボッシーデラックスをトーストにのせて、4x4アニマルスタイルで。ジャム付きトーストも追加、スクイーズも付けて。バターは控えめ、タマネギで泣かせて、よく焼いて、最後に泳がせてくれ。",
+      "review_scope": "whole_passage",
+      "rationale": "全文と食堂カウンターの描写を確認。料理人向け紙の俗語欄を参考にトースト・ジャム・バター・タマネギとして解釈。メニュー名と4x4を保持し、動物スタイルと帯状骨の誤訳、後半の省略を修正。squeezeはスクイーズ、let it swimは泳がせてという曖昧な呼称/比喩を残し、特定の飲料・ソース・持ち帰りに決めない。公式の吹替やレシピを再現したとは主張しない。"
+    },
+    "references": [
+      {
+        "catalog": "translated_catalog.jsonl",
+        "id": "34c43af8db29094905e7",
+        "asset": "objects/themed/fastfood/fastfoodshopcounter/fastfoodshopcounter.object",
+        "pointers": [
+          "/humanDescription"
+        ],
+        "source": "I'll take a Double Triple Bossy Deluxe on a raft, 4x4 animal style, extra shingles with a shimmy and a squeeze, light axle grease; make it cry, burn it, and let it swim.",
+        "before": "いかだに乗ってダブルトリプルボッシーデラックスを、4x4動物スタイル、シミーと絞った余分な帯状骨、軽いアクスルグリースで取ります。",
+        "after": "ダブルトリプル・ボッシーデラックスをトーストにのせて、4x4アニマルスタイルで。ジャム付きトーストも追加、スクイーズも付けて。バターは控えめ、タマネギで泣かせて、よく焼いて、最後に泳がせてくれ。",
+        "review_scope": "whole_passage",
+        "rationale": "全文と食堂カウンターの描写を確認。料理人向け紙の俗語欄を参考にトースト・ジャム・バター・タマネギとして解釈。メニュー名と4x4を保持し、動物スタイルと帯状骨の誤訳、後半の省略を修正。squeezeはスクイーズ、let it swimは泳がせてという曖昧な呼称/比喩を残し、特定の飲料・ソース・持ち帰りに決めない。公式の吹替やレシピを再現したとは主張しない。"
+      }
+    ],
+    "context_sha256": "1941c63b2c66471c4db56022c5155432238e145612fb5a5dc1422674efa8f5f8",
+    "primary_references": [
+      {
+        "url": "https://thesagethymes.wordpress.com/wp-content/uploads/2012/09/https___ciamainmenu-culinary-edu_campuslife_sagetimes_documents_sagethymesissue2vol1.pdf#page=15",
+        "publication": "Sage Thymes",
+        "issue_date": "2008-10-24",
+        "page": 15,
+        "read_text_evidence": "turn895view0 lines665-700;PDF screenshot failed with inaccessible URL,not visually verified",
+        "findings": "食堂の俗語欄はトースト、ジャム、バター、タマネギを使う注文表現を掲載。今回の台詞への対応は文脈による解釈で、アニメ作者によるレシピ指定ではない。"
+      },
+      {
+        "url": "https://www.in-n-out.com/menu/not-so-secret-menu",
+        "read_text_evidence": "turn895view1 lines46-58",
+        "findings": "4x4とAnimal Styleは実際のメニュー呼称。動物スタイルという逐語訳を避け、呼称として音写する。架空のDouble Tripleと掛け算して肉の枚数を追加しない。"
+      }
+    ],
+    "opaque_source_terms_retained": {
+      "squeeze": "スクイーズという呼称を保持。特定の飲み物やソースには決めない。",
+      "let_it_swim": "泳がせてという比喩を保持。ソース追加や持ち帰りに決めない。"
+    },
+    "official_dub_or_recipe_not_claimed": true,
+    "whole_groups": 1,
+    "whole_occurrences": 1,
+    "manual_entries": 23446,
+    "only_one_display_value_and_catalog_row_changed": true,
+    "all_other_catalog_lines_byte_identical": true,
+    "all_other_JSON_values_types_arrays_preserved": true,
+    "current23_input_hashes_reverified": true,
+    "current_final_value_checked": true,
+    "idempotent": true,
+    "changed_source_skipped": true,
+    "strict_changed_guard_refusal": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\objects\\themed\\fastfood\\fastfoodshopcounter\\fastfoodshopcounter.object.patch /humanDescription",
+    "normal_replay_changes": 0,
+    "code_matches_existing_144_test_snapshot": true,
+    "files": [
+      {
+        "path": "FU_Japanese\\source\\source\\translated_catalog.jsonl",
+        "relative": "source/source/translated_catalog.jsonl",
+        "before_sha256": "e1e677667f3f13cea17831a1347f911b18a704fa8f63b1c441efad264b0d24e4",
+        "after_sha256": "b8ef2020b7a882bdf5c3b844b1b0b614bec57b91e1d3120b1e1cd5fabf355801"
+      },
+      {
+        "path": "FU_Japanese\\mods\\FU_Japanese\\objects\\themed\\fastfood\\fastfoodshopcounter\\fastfoodshopcounter.object.patch",
+        "relative": "mods/FU_Japanese/objects/themed/fastfood/fastfoodshopcounter/fastfoodshopcounter.object.patch",
+        "before_sha256": "ae9647921d62402603a337a91a11222fc510b762e891b4c75481f0d383a67300",
+        "after_sha256": "3d9048d9b9527d9b6be8818d520150d75608055ade613727b5d6991bbb37dd7b"
+      },
+      {
+        "path": "FU_Japanese\\source\\source\\manual_semantic_review.json",
+        "relative": "source/source/manual_semantic_review.json",
+        "before_sha256": "e685758cecae83103a5d0c43ac95d0fb2ee881ee8f443ca0d7ea53330e987ee3",
+        "after_sha256": "ee7e0644dc017b8e0bf3ab80e74a5635cb931c93a9b35bf7e05bb6a120fe830f"
+      }
+    ],
+    "game_launched": false,
+    "goal_complete": false
+  },
+  "semantic_coverage": {
+    "passed": true,
+    "corpus_sha256": "9c31a1e321f1ea5e67471cec46490b5a2bc47ca04d0d836630c9eaba2462ed34",
+    "prior_corpus_sha256": "e9571d12f4a00fa4ffed4dad5618485ee18658b4c7ccbfbfe1b332c316dc5c5c",
+    "prior_ledger_sha256": "1b41ee3b3c9feca2488f25cba93825674339a55969f861c2a593b78b5015f13f",
+    "ledger_sha256": "2ba46b5b251a99e1b7d6eb7de8483115c2985d57856b8f05ec22e07f6711241d",
+    "projects": {
+      "Japanese": {
+        "total_pairs": 40291,
+        "reviewed_pairs": 40279,
+        "reviewed_occurrences": 51854,
+        "remaining_pairs": 12
+      },
+      "FU": {
+        "total_pairs": 42250,
+        "reviewed_pairs": 42250,
+        "reviewed_occurrences": 66215,
+        "remaining_pairs": 0
+      },
+      "RPG": {
+        "total_pairs": 3398,
+        "reviewed_pairs": 3398,
+        "reviewed_occurrences": 4836,
+        "remaining_pairs": 0
+      }
+    },
+    "new_ledger_groups": 1,
+    "new_ledger_occurrences": 1,
+    "replaced_corpus_rows": 1,
+    "all_other_corpus_rows_byte_identical": true,
+    "no_new_flags": true,
+    "remaining_current_FU_positions": 3,
+    "remaining_current_queue_sha256": "7240e3fc42223503df21a40a2dea1728d858cbd69f87c99e23065439594c04ac",
+    "FU_existing_inventory_whole_pairs_complete": true,
+    "FU_unextracted_and_current_dynamic_scope_not_complete": true,
+    "goal_complete": false
+  },
+  "game_launched": false,
+  "full_FU_build_run": false,
+  "distribution_created": false,
+  "goal_complete": false
+}

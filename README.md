@@ -72,6 +72,8 @@ python source/tools/check_public_repo.py --release-profile particle-repair
 
 [長い種族説明の全文確認](docs/translation-long-species-2026-12-04.md)で3組・6使用先を確認し、武器のエネルギー増加と食べ物への免疫を明確にしました。原文にない能力名や、未確認の実機動作は補っていません。
 
+[食堂の台詞の修正](docs/translation-fastfood-2026-12-04.md)で、既存のFU監査データ42,250組・66,215使用先の全文確認が一巡しました。現在のパス差3位置や動的・未抽出の表示形式は、引き続き調査します。
+
 ## 出典・ライセンス
 
 - 原作：Sayterおよび [Frackin' Universeの貢献者](https://github.com/sayterdarkwynd/FrackinUniverse)。公式Steamページは [こちら](https://steamcommunity.com/sharedfiles/filedetails/?id=729480149) です。
