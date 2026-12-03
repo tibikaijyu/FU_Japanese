@@ -1,0 +1,255 @@
+{
+  "schema": "StarboundJapanese.FU-current-source-survey.v1",
+  "date": "2026-12-04",
+  "status": "current_source_survey_recorded_rechecks_pending",
+  "basis_FU_source_commit": "4e021a57724226a9ab1fd9274815689ab00d3987",
+  "basis_Japanese_source_commit": "e1152bb8668e952ec30f6e02951261a5283212fb",
+  "assets": 14329,
+  "catalog_rows": 62902,
+  "unique_pointers": 62894,
+  "by_status": {
+    "line_endings_only_variant_requires_qualification": 1238,
+    "matches_existing_whole_review": 61477,
+    "translation_or_existing_partial_review_requires_recheck": 26,
+    "current_english_field_missing": 141,
+    "untranslated_static_value_requires_runtime_lookup_recheck": 8,
+    "English_source_or_pointer_drift_requires_review": 4
+  },
+  "pending_fields": 1417,
+  "pending_by_category": {
+    "_FUcredits.config": 1,
+    "_FUversioning.config": 3,
+    "_ZBversioning.config": 4,
+    "ai": 1,
+    "codex": 73,
+    "dialog": 14,
+    "interface": 6,
+    "items": 1145,
+    "objects": 45,
+    "quests": 9,
+    "species": 115,
+    "stats": 1
+  },
+  "composition_error_assets": 0,
+  "unsupported_assets": 0,
+  "independent_FU_validator_recompositions": 12,
+  "CRLF_exact_source_guards_missing": [
+    {
+      "asset": "items/active/weapons/melee/broadsword/ancientbroadsword.activeitem",
+      "pointer": "/description",
+      "catalog_id": "c2143c6a0298797820f4",
+      "current_source": "Lethal, and ancient beyond measure.\r\n^cyan;inflicts Defense Debuff^reset;",
+      "reviewed_target": "高い殺傷力を持つ、計り知れないほど古い武器。\n^cyan;防御力低下を付与^reset;"
+    },
+    {
+      "asset": "items/active/weapons/melee/quarterstaff/ancientquarterstaff.activeitem",
+      "pointer": "/description",
+      "catalog_id": "e24a2456dc595fff4e52",
+      "current_source": "Ripe with ancient power.\r\n^cyan;inflicts Defense Debuff^reset;",
+      "reviewed_target": "古代の力に満ちている。\n^cyan;防御力低下を付与^reset;"
+    },
+    {
+      "asset": "items/active/weapons/melee/quarterstaff/curvestaff.activeitem",
+      "pointer": "/description",
+      "catalog_id": "a154ac1a4c04825a16f0",
+      "current_source": "Kinda swordy, for a staff. Ziiiip zaaaap!\r\n^cyan;Counts as plasma weapon for set bonuses^reset;",
+      "reviewed_target": "杖にしては、ちょっと剣っぽい。ビュン、バチバチ！\n^cyan;セットボーナスではプラズマ武器として扱う^reset;"
+    },
+    {
+      "asset": "items/active/weapons/melee/spear/lavaspear.activeitem",
+      "pointer": "/description",
+      "catalog_id": "03af9f9b01bc410a6ddc",
+      "current_source": "Searing heat, and puncture-fresh lethality.\r\n^orange;Inflicts Burning^reset;\r\n^cyan;Hunting weapon^reset;",
+      "reviewed_target": "焼けつく熱と、突き刺す一撃の殺傷力。\n^orange;炎上を付与^reset;\n^cyan;狩猟武器^reset;"
+    },
+    {
+      "asset": "items/active/weapons/ranged/unique/fustingergun.activeitem",
+      "pointer": "/description",
+      "catalog_id": "51267baa6c937a32eb1e",
+      "current_source": "A gene-spliced living weapon. Fires boney stingers.\r\n^yellow;Inflicts Slow, ^cyan;Floran^reset;^reset;",
+      "reviewed_target": "遺伝子を組み換えた生体兵器。骨の針を発射する。\n^yellow;減速を付与、^cyan;フローラン系^reset;^reset;"
+    },
+    {
+      "asset": "items/active/weapons/ranged/unique/theblackmarket/sentryguns/mobiuspistol.activeitem",
+      "pointer": "/description",
+      "catalog_id": "5d9168d0c756d5615eac",
+      "current_source": "A pistol with shrouded origins.\r\n^yellow;Inflicts frozen-fire^reset;",
+      "reviewed_target": "出自が謎に包まれたピストル。\n^yellow;凍てつく炎を付与^reset;"
+    },
+    {
+      "asset": "items/active/weapons/ranged/unique/theblackmarket/sentryguns/mobiusrifle.activeitem",
+      "pointer": "/description",
+      "catalog_id": "c0cbfa2760776a75c5c4",
+      "current_source": "A mainstay of advanced forces. Rivaled by few.\r\n^yellow;Inflicts frozen-fire^reset;\r\n^cyan;Summons Shield Drones^reset;",
+      "reviewed_target": "先進的な軍隊の主力兵器。肩を並べるものは少ない。\n^yellow;凍てつく炎を付与^reset;\n^cyan;シールドドローンを召喚^reset;"
+    },
+    {
+      "asset": "items/active/weapons/ranged/unique/theblackmarket/sentryguns/railgun/mobiusrailgun.activeitem",
+      "pointer": "/description",
+      "catalog_id": "67b4d17898b00ebe2b3d",
+      "current_source": "This beast absolutely murders the enemy!\r\n^yellow;Inflicts frozen-fire^reset;\r\n^cyan;Summons Assault Drones^reset;",
+      "reviewed_target": "こいつは敵を容赦なくなぎ倒す！\n^yellow;凍てつく炎を付与^reset;\n^cyan;アサルトドローンを召喚^reset;"
+    }
+  ],
+  "source_names": [
+    "base",
+    "log01_contents",
+    "japanese",
+    "jpfix",
+    "log04_contents",
+    "log05_contents",
+    "log06_contents",
+    "fu",
+    "PerennialCrops",
+    "PlantPot",
+    "beam_up",
+    "One-Handed-Torch",
+    "ContainerUITweak",
+    "Improved-Containers",
+    "food_stack",
+    "readable_ui",
+    "log16_contents",
+    "log17_FU_Japanese",
+    "log18_jpfont",
+    "log19_contents",
+    "log20_contents",
+    "log21_RPGGrowthJP",
+    "log22_user"
+  ],
+  "English_source_names": [
+    "base",
+    "log01_contents",
+    "log04_contents",
+    "log05_contents",
+    "log06_contents",
+    "fu",
+    "PerennialCrops",
+    "PlantPot",
+    "beam_up",
+    "One-Handed-Torch",
+    "ContainerUITweak",
+    "Improved-Containers",
+    "food_stack",
+    "readable_ui",
+    "log16_contents",
+    "log18_jpfont",
+    "log19_contents",
+    "log20_contents",
+    "log22_user"
+  ],
+  "current_profile_sha256": "fe486418782b18983956be644e83fa58a65cbbff287063b135ed41ba0e087703",
+  "english_profile_sha256": "afd42eaa1584821206f4ab064baf222c115f0874743925ec3248644bb427195c",
+  "source_indices": {
+    "base": {
+      "entries": 50387,
+      "paths_sha256": "98dc5cea57898d05d965b8442e1743321570d81b0271e7c38598e6d5e3d583fd"
+    },
+    "log01_contents": {
+      "entries": 147,
+      "paths_sha256": "b7594f5cafa04cb58581ac3288d65cd02c1f0752263373562af88e6c1ec9e85c"
+    },
+    "japanese": {
+      "entries": 6707,
+      "paths_sha256": "55068359a6b8b1b5567556d302cf175e2a3f35e669b2af151c543688cf999bee"
+    },
+    "jpfix": {
+      "entries": 219,
+      "paths_sha256": "ac38304bf972c711b58a7f1a659af63d34b47c4c02d5f7463434ba32e5420ed2"
+    },
+    "log04_contents": {
+      "entries": 2,
+      "paths_sha256": "ea90479629ae63752f5ad7c68870254ec8dba776180557170c5fb0ea4a610b5d"
+    },
+    "log05_contents": {
+      "entries": 4,
+      "paths_sha256": "14f73bc387b09a5f86c574287dd94e94d912a09868bca415d77f4aa0c05ba35a"
+    },
+    "log06_contents": {
+      "entries": 57,
+      "paths_sha256": "6ec2fc97b8055cf5204bbe493715f2f85db9127f8dc7f8937dafd389edc83e84"
+    },
+    "fu": {
+      "entries": 78240,
+      "paths_sha256": "c24e6db9e945f6d0f913463d4be29fa7c521bdc12ffcc7f3e23882df4113299b"
+    },
+    "PerennialCrops": {
+      "entries": 64,
+      "paths_sha256": "cbcbcc2a81621e844a21053bc3b9d17101be24bfce9277581b519e15a79b5244"
+    },
+    "PlantPot": {
+      "entries": 28,
+      "paths_sha256": "c35bd3652b8e1063fafafa0f1f2e8c0e838e892f83f797ff4c291fddceeb8995"
+    },
+    "beam_up": {
+      "entries": 1,
+      "paths_sha256": "a54c576300cfa1004e801379257488847745b06d603c5d543de428e396f218a5"
+    },
+    "One-Handed-Torch": {
+      "entries": 3,
+      "paths_sha256": "591840b3c4e6be675ff43327c753935ff04350e9f5838b256b5a1512912de2ec"
+    },
+    "ContainerUITweak": {
+      "entries": 2,
+      "paths_sha256": "0ef40ceeeaef51c626da2fc8079258b5c8242b28afbef8258b1dead3bbc23d0a"
+    },
+    "Improved-Containers": {
+      "entries": 572,
+      "paths_sha256": "4cf86db3613b97418efafd8a2066abf62ba3bed21e9ff1d8ee2be229ed146249"
+    },
+    "food_stack": {
+      "entries": 482,
+      "paths_sha256": "b43daf8862575ad8dcf433b8eb222e59af9b22f88411d8d1e0dcb81b74e24cfb"
+    },
+    "readable_ui": {
+      "entries": 2,
+      "paths_sha256": "36182e99b0e8cf16367d48b63036b5d2a27e83c40b9b4e9e573a616c39fd7c97"
+    },
+    "log16_contents": {
+      "entries": 44,
+      "paths_sha256": "b72cbc27b1c939d6fa2c3126befe880e5b5fac1c1c4df7a32ba9007ceceaa3da"
+    },
+    "log17_FU_Japanese": {
+      "entries": 14527,
+      "paths_sha256": "4114e4806bc98c8467f355ea363576bebdfe9d7658afb6bfd8d692a852ea2bad"
+    },
+    "log18_jpfont": {
+      "entries": 1,
+      "paths_sha256": "63531e836a05b1b5471008678bcffa68a2d9de3de5d154de614fde298b78f959"
+    },
+    "log19_contents": {
+      "entries": 6479,
+      "paths_sha256": "2c5d15dfeeab99ddbb119ed52c890373f2c75df0e85b380dde7e7e0f75778475"
+    },
+    "log20_contents": {
+      "entries": 34,
+      "paths_sha256": "7ed6818cae4c55bbed4443580fe7980eac629485e556ccb0efb91fd3e96f2e93"
+    },
+    "log21_RPGGrowthJP": {
+      "entries": 855,
+      "paths_sha256": "5290a06aa0f130b0ff340ae08698fc3596dc369a31b7035529ef3981dc28865a"
+    },
+    "log22_user": {
+      "entries": 63,
+      "paths_sha256": "bd81c697d3d0b355fe585b8bca10fe58e3753fca058029af718b778a15d64d06"
+    }
+  },
+  "asset_input_proof_digest_sha256": "71a8f6a16309f755de8dcc8391a133ecf5c25be6a9649de366105d616a2878c8",
+  "current_overlay_profiles_sha256": {
+    "quest-complete-effective-profile-20261204-r476.json": "f42e161c4640f00e4aa52ab8dc08dadbee7a1835b5345b17abc176db869d77c1",
+    "fenerox-effective-display-profile-20261204-r486.json": "0b5f8501ebb357ec026ce52071d84ddc3e907300e23262645230820f6444e813"
+  },
+  "summary_sha256": "792fd5b8164c1c84813cf5b50dda8333f02a100a1a19fb297b68b404fb01b915",
+  "field_matrix_sha256": "5f85f5157b2edba1ab715af93e45874b076b9dd7c63e37735830625b52c606ee",
+  "pending_fields_sha256": "075bac0b307656d720ea2076912bb517b616227e5bf8396e8d7f1244e4b19b3d",
+  "asset_inputs_sha256": "347cf2fc94604306004423f3e2de3b96b934dd2091c84eefc8b0f40c924cf605",
+  "independent_verification_sha256": "fcaa83cdf5708b7dcb140e6509796175eb404c9c83129baaacc877c073f49b68",
+  "corpus_sha256": "dbe77a46248671870911d991d4a3deedb1972fe388be2df8f6f4c875c86dbb52",
+  "ledger_sha256": "e71c9ebbe13fbafb3f3cb20a37698fba63941fe94d4d3f5c4a2ea1e4de164f1f",
+  "scope": "All62894distinct ordinary FU JSON catalog pointers from14329assets;62902catalog rows. This is a snapshot comparison against exact prior whole context evidence,not new semantic approval. Append dynamic positions,Lua,images andunextracted raw display schemas need separate surveys. Intentional protected name/control exclusions are not extraction defects. A static English value can be localized by a runtime lookup and is only a review lead. Casefold counterparts recorded but not applied as engine proof.",
+  "new_translation_changes": 0,
+  "new_ledger_approvals": 0,
+  "code_unchanged_since_Japanese310_FU144_tests": true,
+  "game_launched": false,
+  "distribution_created": false,
+  "goal_complete": false
+}
