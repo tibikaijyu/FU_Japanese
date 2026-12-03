@@ -62,6 +62,8 @@ python source/tools/check_public_repo.py --release-profile particle-repair
 
 [現在の23ソースとの全体照合](docs/translation-current-source-survey-2026-12-04.md)では、既存カタログの62,894位置を調べ、61,477位置が既存の全文審査と完全一致しました。改行差・原文不在・既知の保留などを分け、続く[武器説明8欄の修正](docs/translation-weapon-crlf-guards-2026-12-04.md)でCRLFの完全一致ガードを補いました。
 
+[現在値の証拠と非現行位置の整理](docs/translation-current-source-qualification-2026-12-04.md)では、改行差1,246位置と材料名4欄を既存の全文証拠・再読へ結び付け、現行対象がない138位置を別枠にしました。訳文を変えず、再確認を続ける位置は29です。
+
 ## 出典・ライセンス
 
 - 原作：Sayterおよび [Frackin' Universeの貢献者](https://github.com/sayterdarkwynd/FrackinUniverse)。公式Steamページは [こちら](https://steamcommunity.com/sharedfiles/filedetails/?id=729480149) です。

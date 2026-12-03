@@ -1,0 +1,1395 @@
+{
+  "schema": "FUJapanese.current-source-qualification.v1",
+  "date": "2026-12-04",
+  "status": "snapshot_qualified_remaining_rechecks_pending",
+  "source_survey_summary_sha256": "64a433f8a1453384fb9911ec0cbccb7a9ac96023d640586fc2a4562917fc3fe8",
+  "source_field_matrix_sha256": "96d1a7da8ed9c9d85f59073f5a329cb172849fabef9c93bf88b1de5f5339e1ac",
+  "original_pending_fields": 1417,
+  "CRLF_LF_only_same_prior_whole_context": 1246,
+  "current_alias_fields_whole_read_and_retained": 4,
+  "absent_full_asset_fields": 135,
+  "absent_full_assets": 128,
+  "absent_source_layer_checks": 2944,
+  "absent_casefold_checks": 2944,
+  "obsolete_Quickbar_pointer_fields": 3,
+  "noncurrent_positions": 138,
+  "current_positions_with_qualified_whole_evidence": 62727,
+  "remaining_positions": 29,
+  "remaining_translation_or_prior_partial_positions": 26,
+  "remaining_casefold_source_positions": 3,
+  "direct_read_case_differences_kept_pending": [
+    {
+      "source": "japanese",
+      "asset": "objects/ship/techstationtier0/techstationTier0.object",
+      "indexed_full_sha256": null,
+      "direct_full_sha256": null,
+      "indexed_patch_sha256": null,
+      "direct_patch_sha256": "c3384c92c1f70f4a2a79ee177291f6116378ccd1516fdde5ad7ef33d8e73152e",
+      "classification": "unqualified_casefold_source_remains_pending"
+    }
+  ],
+  "existing_exact_whole_matches": 61477,
+  "source_survey_positions": 62894,
+  "current_sources_and_absences_freshly_rechecked": true,
+  "selected_assets_rechecked": 1323,
+  "translation_changes": 0,
+  "new_ledger_approvals": 0,
+  "corpus_sha256": "dbe77a46248671870911d991d4a3deedb1972fe388be2df8f6f4c875c86dbb52",
+  "ledger_sha256": "e71c9ebbe13fbafb3f3cb20a37698fba63941fe94d4d3f5c4a2ea1e4de164f1f",
+  "limits": "CRLF-only proofs requalify exact prior full text at the same asset/pointer,not new semantic approvals or a global normalizer. Four current material captions were actually read. Inactive means no full asset or old pointer in this selected snapshot;external patches remain. Index/direct-read case differences are explicitly kept pending rather than approved. Engine casefold policy,entire replacement GUI,raw unextracted schemas,dynamic append/Lua/images andgame rendering remain outside this classification.",
+  "game_launched": false,
+  "distribution_created": false,
+  "goal_complete": false,
+  "equivalent-fields.jsonl_sha256": "b842ced0acebadb2e2689e72168d44e1f3775d3728663f526a5de50cddcfcd76",
+  "inactive-fields.jsonl_sha256": "d7ba3868475c2d0b78b4e799eabb87641461218fe24c763aa8e2bcbd7393e55d",
+  "accepted-aliases.jsonl_sha256": "d83b73108e3ef95e7747bdd265f4ddb01a68b70d18b51a4c501eaa3e2dad27a6",
+  "remaining-fields.jsonl_sha256": "63b8734278cc95afad0309f97c73c4418fbe9949accd0f67422aeec956b3dc0f",
+  "basis_source_commit": "427fd33e24e94e62e1b121a7e19d91e7ccb92415",
+  "qualification_summary_sha256": "f0de0c5a957b5be68918b3e8aa80f38057e9c297a80d86f14630b654c986bbf4",
+  "independent_verification_sha256": "f264ba3f25639b54bcde027a768233f945ff0ada813ced097fabce8aab5bb47b",
+  "accepted_current_material_names": [
+    {
+      "asset": "items/materials/fukirhosstairs.matitem",
+      "pointer": "/shortdescription",
+      "source": "Alloy stairs",
+      "translation": "合金階段",
+      "verdict": "accepted",
+      "review_scope": "whole_passage",
+      "whole_source_and_translation_actually_read": true,
+      "whole_read_evidence": [
+        "47b47c"
+      ],
+      "input_proof_sha256": "b72f58460ff82c35537e646e50b18c9077f61c1139b7eb911d119f4a72e89590",
+      "reason": "現在の材料名は合金階段・赤い合金階段・影の土・影の石を表し、日本語は意味に合う。現在の4名称を全文で照合して保持し、旧カタログ原文や内部アイテムIDを書き換えない。",
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/materials/fukirhosstairs2.matitem",
+      "pointer": "/shortdescription",
+      "source": "Alloy red stairs",
+      "translation": "赤い合金階段",
+      "verdict": "accepted",
+      "review_scope": "whole_passage",
+      "whole_source_and_translation_actually_read": true,
+      "whole_read_evidence": [
+        "47b47c"
+      ],
+      "input_proof_sha256": "cf9e54af17862bcf445c4b3b2a8e3a0284fbedfc99fec04712863fcd592aa01a",
+      "reason": "現在の材料名は合金階段・赤い合金階段・影の土・影の石を表し、日本語は意味に合う。現在の4名称を全文で照合して保持し、旧カタログ原文や内部アイテムIDを書き換えない。",
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/materials/penumbradirtmaterial.matitem",
+      "pointer": "/shortdescription",
+      "source": "Umbral dirt",
+      "translation": "影の土",
+      "verdict": "accepted",
+      "review_scope": "whole_passage",
+      "whole_source_and_translation_actually_read": true,
+      "whole_read_evidence": [
+        "47b47c"
+      ],
+      "input_proof_sha256": "14f60807789d44616d594486fa7272ba92afc7242c1ea7aed07d1bf3a7ed36a7",
+      "reason": "現在の材料名は合金階段・赤い合金階段・影の土・影の石を表し、日本語は意味に合う。現在の4名称を全文で照合して保持し、旧カタログ原文や内部アイテムIDを書き換えない。",
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/materials/penumbrastonematerial.matitem",
+      "pointer": "/shortdescription",
+      "source": "Umbral stone",
+      "translation": "影の石",
+      "verdict": "accepted",
+      "review_scope": "whole_passage",
+      "whole_source_and_translation_actually_read": true,
+      "whole_read_evidence": [
+        "47b47c"
+      ],
+      "input_proof_sha256": "d2118eb8ca7b67ab4ae5f753fb43083ef5eac86d30afc05eed97ba5b9c49f40e",
+      "reason": "現在の材料名は合金階段・赤い合金階段・影の土・影の石を表し、日本語は意味に合う。現在の4名称を全文で照合して保持し、旧カタログ原文や内部アイテムIDを書き換えない。",
+      "new_ledger_approvals": 0
+    }
+  ],
+  "noncurrent_positions_detail": [
+    {
+      "asset": "interface/scripted/mmupgrade/mmupgradegui.config",
+      "pointer": "/upgrades/size1/description",
+      "input_proof_sha256": "124399c272fb21a52bdf1650f901a1c2c9a66a0130ce15edafff9264929a13a9",
+      "classification": "old_pointer_absent_in_selected_Quickbar_GUI",
+      "current_entire_GUI_not_claimed_reviewed": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "interface/scripted/mmupgrade/mmupgradegui.config",
+      "pointer": "/upgrades/size2/description",
+      "input_proof_sha256": "124399c272fb21a52bdf1650f901a1c2c9a66a0130ce15edafff9264929a13a9",
+      "classification": "old_pointer_absent_in_selected_Quickbar_GUI",
+      "current_entire_GUI_not_claimed_reviewed": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "interface/scripted/mmupgrade/mmupgradegui.config",
+      "pointer": "/upgrades/size3/description",
+      "input_proof_sha256": "124399c272fb21a52bdf1650f901a1c2c9a66a0130ce15edafff9264929a13a9",
+      "classification": "old_pointer_absent_in_selected_Quickbar_GUI",
+      "current_entire_GUI_not_claimed_reviewed": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/generic/drinks/chestojuice/chestojuice.consumable",
+      "pointer": "/description",
+      "input_proof_sha256": "1298e681492a42ee0e42e1abd83d1ad9d9d6adc38e686b953648f1cc8755a931",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/generic/drinks/pechajuice/pechajuice.consumable",
+      "pointer": "/description",
+      "input_proof_sha256": "0d5e991326320abd7353e073146486a52f7f0792c4060ce651bad8f9ef38c4bf",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/generic/food/tier1/oilstew.consumable",
+      "pointer": "/description",
+      "input_proof_sha256": "a9cdbeffb0264141ea48e3b027341d37f0bebf5c1b8206208ff08b2f7494918d",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/generic/food/tier2/rustchowder.consumable",
+      "pointer": "/description",
+      "input_proof_sha256": "853852bfb0c808a0bdda993e76e08b24c3516742ac6ce5f9eef1b336208b77e7",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/generic/mechparts/body/mechbodyapex.glitch.item",
+      "pointer": "/description",
+      "input_proof_sha256": "65657890342b0e3ffaa97c73a2e65e25d04276d09aae10075d2cebdf5501b955",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/generic/mechparts/body/mechbodydvamech.item",
+      "pointer": "/description",
+      "input_proof_sha256": "1047a191335526b0cdcf2aa9f96fa33860be767a8d715695ee1d873cf60bda9e",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/generic/mechparts/body/mechbodyxsm_elitesigma.item",
+      "pointer": "/description",
+      "input_proof_sha256": "529bf215293af9757a742a1b5743576060dfd5b030f68f1eacf592ead2504740",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/generic/mechparts/body/mechbodyxsm_piraterhomech.item",
+      "pointer": "/description",
+      "input_proof_sha256": "07c9f25fdff0a641e315b4895a36d28715ae7ab5a698a6a355c6f617569097e1",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/generic/mechparts/body/mechbodyxsm_rhomech.item",
+      "pointer": "/description",
+      "input_proof_sha256": "3875bbf0b13d5b2af4d59e6ecd56c0b740c4071f390d63a25eb432d126fc6b23",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/generic/mechparts/body/mechbodyxsm_roninrhomech.item",
+      "pointer": "/description",
+      "input_proof_sha256": "2845359baf73653341d9fe619e7c22e4f7855c86cc30b52b98e4b3ac610d9816",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/generic/mechparts/body/mechbodyxsm_sigma.item",
+      "pointer": "/description",
+      "input_proof_sha256": "f0a910b17582b3478d4eda386d9562225a15ccc596f0da217453e01511252bf2",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/generic/mechparts/body/mechbodyxsm_thetamech.item",
+      "pointer": "/description",
+      "input_proof_sha256": "a2c761762d2b158ecf8a6886035b608552979c40870b0f807c8e34402102990c",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/generic/produce/chestoberry.consumable",
+      "pointer": "/description",
+      "input_proof_sha256": "bf0585f3b0373fd2fa977552b7dae410dac4ad84057f13ce75ac78cf490921ce",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/generic/produce/pechaberry.consumable",
+      "pointer": "/description",
+      "input_proof_sha256": "5e10bd64dd7c77a638f7c157b429157f4fb91816a1f7afe64eb2c51fdea07e0c",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/liquids/akkimariacid.liqitem",
+      "pointer": "/description",
+      "input_proof_sha256": "9abfa2c3e52fbdf4eb468686cb5dc166162c1183b9e735fbf6539a60394da488",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/liquids/centensianliquid.liqitem",
+      "pointer": "/description",
+      "input_proof_sha256": "310d904af30fdf4d9d457a6c6ea74560a88c5bcdba24ff81fe83320cd3416d04",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/materials/ferron.matitem",
+      "pointer": "/description",
+      "input_proof_sha256": "f8aaa7b9cf3caa11372917cb98041833337b24fe53ca773d5919bc7b5a8b05c4",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "items/materials/ironfilings.matitem",
+      "pointer": "/description",
+      "input_proof_sha256": "57408437db49e24cf7f5d4038cf6270109d051650030e6cf22bc904b3767ea98",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "objects/floran/championspeardisplay/championspeardisplay.object",
+      "pointer": "/slimepersonDescription",
+      "input_proof_sha256": "044cb5e1ec3904ca60036d0b370d5e0b943ce0f1634d61e614c8ef7c53ed1c56",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "objects/floran/floranhunterpainting/floranhunterpainting.object",
+      "pointer": "/slimepersonDescription",
+      "input_proof_sha256": "07a21e33370badfc2d52440e2df1c5cf5eacd484bbcfc6291d3ba58485b111ca",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "objects/floran/ixolingpike/ixolingpike.object",
+      "pointer": "/slimepersonDescription",
+      "input_proof_sha256": "17ae3452c3d97271608ce65ade809049a4c9436b6e670e25956039fe2484cf42",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "objects/glitch/glitchchess/glitchchess.object",
+      "pointer": "/slimepersonDescription",
+      "input_proof_sha256": "c1eb4080a93aaae3cb6e82a75f6b6fa1bf8eb637a6041e87b92bf81acbac9d5a",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "objects/hylotl/pagodaaquarium/pagodaaquarium.object",
+      "pointer": "/slimepersonDescription",
+      "input_proof_sha256": "0bc27494b5a8130eae68d609784c4f5ef6af313d265201acf3104f796b368084",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratelobbylockers2/protectoratelobbylockers2.object",
+      "pointer": "/slimepersonDescription",
+      "input_proof_sha256": "e408a294fdc2de92cb6dbf89a4e8f9843c577877ca2ac4a3d9280190c61b21eb",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "quests/story/fuquickstart.questtemplate",
+      "pointer": "/completionText",
+      "input_proof_sha256": "f52d36e9e6e03f26662bc2c6a4a464e02c965b61b496fab5ec0bd145f7bbb49d",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "quests/story/fuquickstart.questtemplate",
+      "pointer": "/scriptConfig/descriptions/gaterepair",
+      "input_proof_sha256": "f52d36e9e6e03f26662bc2c6a4a464e02c965b61b496fab5ec0bd145f7bbb49d",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "quests/story/fuquickstart.questtemplate",
+      "pointer": "/scriptConfig/outpostBookmark/bookmarkName",
+      "input_proof_sha256": "f52d36e9e6e03f26662bc2c6a4a464e02c965b61b496fab5ec0bd145f7bbb49d",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "quests/story/fuquickstart.questtemplate",
+      "pointer": "/scriptConfig/outpostBookmark2/bookmarkName",
+      "input_proof_sha256": "f52d36e9e6e03f26662bc2c6a4a464e02c965b61b496fab5ec0bd145f7bbb49d",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "quests/story/fuquickstart.questtemplate",
+      "pointer": "/scriptConfig/shipRepairMessage",
+      "input_proof_sha256": "f52d36e9e6e03f26662bc2c6a4a464e02c965b61b496fab5ec0bd145f7bbb49d",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "quests/story/fuquickstart.questtemplate",
+      "pointer": "/scriptConfig/vanillaCompletionText",
+      "input_proof_sha256": "f52d36e9e6e03f26662bc2c6a4a464e02c965b61b496fab5ec0bd145f7bbb49d",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "quests/story/fuquickstart.questtemplate",
+      "pointer": "/text",
+      "input_proof_sha256": "f52d36e9e6e03f26662bc2c6a4a464e02c965b61b496fab5ec0bd145f7bbb49d",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "quests/story/fuquickstart.questtemplate",
+      "pointer": "/title",
+      "input_proof_sha256": "f52d36e9e6e03f26662bc2c6a4a464e02c965b61b496fab5ec0bd145f7bbb49d",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/aegi.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "30e42a1d614e6d37cb17fc3725ee4268dd6c9d99551df51e646a3dd85cf3cb0c",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/akkimari.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "acf42134273e78120dcf7654a4cf1693f80fe744c3b5f822da9e3f8bdc8942e1",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/alicorn.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "690f19461ad3746a451b7e9cdf2ad12d51f00c7fd7db17dbceb6f99f5b5acf3c",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/alrune.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "993d0d3f772911309f9a4df7c477b27cd075845fcbbc9286cf75f159e501bdce",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/arachne.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "f3f2dfbab6bc8ea36d1ed214acb9aa2111eb449e5506586a2bcaf12ae0ddf977",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/arcanian.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "b2c54f8db01589b0ee6865f0d33610330a999b0acc8a72215f6a9ff14020593f",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/argonian.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "8b7fe1fddee5ab2290c9b000538130effca79365dda029a193bc2a712da89c2c",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/attarran.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "cd9f04c86bf1ea9ed34fcd7fd288a348cc4e5a8504f735e7fb5bfa78ff306583",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/avali.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "abfad2bc2c527730df0074f75b22044ef483f8bc99a10ad369080980bca2fd18",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/avikan.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "c95d60a0baf00cd144f9bbdf8b8aabe46124094956a4704e85fff357a5f83bf7",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/batpony.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "c1871df3bdc2db6824f1ac1451d1c8ef5941bc6fa34e87fb0434ee711ca3ad5e",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/bunnine.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "fe4617c2a7965495e11f19763e4f7893231478293e4e0a102f42f0d7a1ca7c45",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/bunnykin.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "9f061321c24b34c3410bf29e93697b44c70c24a4b049e6c63dffd45b2a44cb88",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/calliotes.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "40659252123f4b893754a8b39ef60994964d2e8bb009521ff83767d2caeeea90",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/callistan.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "bd271266fefd5a6ea52618119c0a06fee910d99d321bca5fb7206d34a3bf6a99",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/calskies.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "49a0ccb7ccd53c14c6fc569683c98701da6b4f9945479fd57fa24fa2cfb322d7",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/candavaswebber.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "6092ab99c9a1e5845720251d0f7e179af3a1bc2fbc6e527be681992f911ec1f5",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/carakinox.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "da9b62eff587be711b76aac13a605c2bc6e74d0877ef9789ddc06e73a15fe233",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/changeling.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "c09bbcd78775ba6a80adcb58a8be438d5405091701a84d7598f7cbcd8d2d39c9",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/changenykt.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "ab4061b372c1e4baf0b43abbd544a5ce6b67e08bb5276290f199cebba60a230e",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/deerfolk.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "1d3060b4ad244b5478adedfcb7d8df7a757d3153ce274a34762b4a782db42260",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/deerkin.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "21bd4fe9deaefe93f9aa25da00273ce1484a058bb37988dbb97a9b477e1bb954",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/demon.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "3ae0d61ff602cabf31ffe88bcc94703cc847e91c79734dadad95f891b035977e",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/dragon.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "c7b972a9e5e7126e3ca865350365aa7219f89772b16dd3974a9ed6a187690b10",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/droden.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "7595df2e3b20b209fd82773e4986589ebebc0112b14f973471c90a9ef7a6f93a",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/eevee.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "d5c8bff8563cf9cbc25f2dba9e46768c26b5a20e09b7eea4951e60a685aadf80",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/elunite.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "3074332a99bec04be16994deb9a6cfdb89dfe555248dcb31c21515c7c72e09eb",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/elysian.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "495cd73573fa5eb5af9b2e12da8d5e50359833e1aee4c20ad190c8b49c3cd322",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/everis.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "9b1ebfc46e1a4d8acbfbc7df3855cdd9c9485093272e483ced8336e2f8b1845d",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/familiar.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "9433a61cf9280b2b4492761d5c2110479be21d85d2a9543cbff75436ed7a08bf",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/felin.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "53c22f3d1e4428df2f37151573646a7a837322aeffb4cde7a50203b428827261",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/fennix.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "de77676f2d741ba2577925002f23f74a535261b4dad188b3db82cb1d80f72faa",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/fragmentedruin.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "a7759539162946a792d86a7c38330610f3e3d2639182e7f8f640578616513660",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/gardevan.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "2aed6397e054b27fefb11abe498ae8c1a969cc1f21754f144d20a04386f23fc3",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/greckan.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "751a01907b67d18309644af90e0c5cff8395fc13662aa65cacf2103b3b09e8b3",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/gyrusen.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "96064f490c6e88f8efb5674c7fb66f27b05f5578b437c1d898c93ea6be55dd4c",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/harpy.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "6670882c443709aebf9458a6792f3914fb3ce5d468c9b55b7064d063cdd760f2",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/hippogriff.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "573e23b53400ba0a611872bf63d6c313031b5f15584f8d35f3f3aeb1ac3c975b",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/indix.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "440db03044bc8d57441d8f118e365f5223b9ea8fd9e66d48b91f3722c69ec1ac",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/inkling.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "471e47b81984b152f64f197263dfe09d610f45450a8ccd7a9d974185a377359d",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/irken.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "db0ab5f97f5d436e6c26b22994eaeaee9e3509c60c73216cf2566b7526066b22",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/kazdra.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "b9e976270ad5a2692b2eb391a30ccc49a4aea45723e326bd3b3b07189cf4db02",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/kemono.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "dd8187f95f4f6dc0c3237ca63fc90f8853e2c90af08af81aeff8472ed143eae7",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/kineptic.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "3f480f1879b33e1595a7e7557e4f861acb4611a53cafc7567bc38f423df9e42c",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/kirhos.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "17ccb59c4972c2eee0e2b2ca3dbaadf6dca27a92f280c19caf00a304480b1d99",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/kitsune.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "48f3f7e665e15947873a1cebbab370aad53d7dd2f1e7fee9f13f9a6379700492",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/kyani.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "50f4b13d6a3a2fa2d171d9a12178bf655eabfa164c18e629a3059924c70f0a30",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/lamia.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "14b2cf2d3e744de7585aaabfaf3cb505dc18ef3a45dc398cd57f67f662c91d86",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/lastree.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "e400914c80ae56137e8658e3c8545e73cfd6893716cde752f0e47fea71b2c84d",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/lombax_pointed.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "dba4fb960019fdbfb870609717b373ecfd6ed6ddc07d4bb5331917e1f9b5aa18",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/lombax_striped.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "01776b2336e4b4e8adfeb1c5a5d5c082be962e5a18ad3a40b1fae0aadc55dce5",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/lucario.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "b3d0b642de1554c7c66c9fb4853c03a3f6b0d58afcc33ed7853ef8ca96386e67",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/lutrin.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "def044315e14f2921c6d7d02d6832ec36a30755981dfdda6b131a77e81bcbd04",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/lyru.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "f57be1f5cf904439240a996b45f8e1c00f2f6eb0c76afe940b29a4715d68074b",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/mantid.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "f7edbc6574185383ab5c1243f203608709869b028568ba283bd9ef3e8e21b842",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/mantizi.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "4422f6b703206ea2fd72876934487c9126e62abc6791e9de3abb864f9bdd17f4",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/mauskin.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "a32d2cbf7f34a6106118e54805ea4a3555ac93fd8206b3c8a4b36739a613e935",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/mechineki.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "db0e7889d8f167a92dcfb33c85192f9d79d2d067da8ba928ffe871710bb81230",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/merrkin.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "53a3af50cc9deca365df8eb278f90cd86499d98d171f4e3c51a88be1df31caaf",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/mindflayer.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "b6099787d603b3caac4adcb79b74407aa404689452d29fa688b8c94f121bfb11",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/moogle.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "2da7fdb47f9ed547ae8b6cbe15dc5f8e9673024c3f09738a6d4cd1227c84be98",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/munari.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "4c2289f39f7010ff20ae5fae013b8f68f228d919d7e8444d8b64a547a973a63f",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/neko.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "73de7fe051db863fa87fe88740d39a266bcfa6f8d05aa8cd22e0d4807399d997",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/ningen.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "d5589b5021a63317ae09c66abfee64986d844eb17310d0fedc51d1ccfec1a048",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/novali.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "d4fa9dfafbe200b526767a4a47368303aec76f09665d970c2e6cef69ebac35e8",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/octoling.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "e929fdd6853a3ce576f27ea580afcad8930eba9d08d6f1d55e38c5125aba9769",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/orcana.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "67e08997bd7bb1f253ce4c02f7fd26fe6735b007a51b73fc64f974a54c774043",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/pegasus.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "43d59a997c2dec5affcefe81b69586168609dc4e28d42b019b298bea1c308b1c",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/peglaci.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "3fd71871d18462d81fcefd9cdef087ed53ed54842998b4170b4f1e1f740435e1",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/phox.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "d37589f415d975a4c5c033c9bcf5a56926d515a2f5ea6befc835ef852e799dd7",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/ponex.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "60c87dcecbd47206424ea5b98e80438de913d8cf4c2307f8bb7e42be1ccb83f8",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/pony.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "08394c96b95093308a92dd6f7d052336da06a197213582a70ace033524dad9ec",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/protogenrace1.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "acbc7d80758eefe1ec8c0cb03138ecffd640d833a79b1089253dfbf271dcab9e",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/pygs.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "0822c80597240b9ab92483c5ba50b25261d5764a5cf952fc00d89d01400c885d",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/remorian.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "7ad65deedda5ead0178e266b2ac3de7e5e9832bbe53c20e5b851b270985f1968",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/satkyterran.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "2625e259143e16d3fd88b7db3158299f14935558aee5a46c32b31e5550e29729",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/saturn.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "16990acd4709f073e84d54c6e8621d5b9c4c852e70216ed233c169955b00c43e",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/saturn2.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "9175c9cb74f0284df93c5628a26fd5c7c002bbe46085c90aaa5ee100ae69e6f9",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/scyphojel.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "f0a39190f54dfa14677e11b2328bb0330398da7fbe1cd462aadacc2bdae957ac",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/sergal.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "215ecae4af1280f912344b7101742680bf02caad53aa427a2a7293646f6912cb",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/shade.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "0f7fb6e70aab48bf4ec587d86bd80a6a6b6dc52a6dda76f7d9c3913383f04b86",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/shoggoth.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "a30841dc685b7a2ce518fb53bd565e786100d9328ff1114352f29706d837409b",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/skelekin.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "87d038f12f4810a9b5cf0d8b44398a57eb56405cca29564baa7f2ec19eeed01f",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/smolavali.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "76f8c3baee5b8747ba90ea5af808c41ac2978c357731ab7f7fd3b0beb0eaafeb",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/spiritguardian.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "c186dea01d6b7429cd244bc18dacbaf9523ac23d0c91a172e9f6c33feec417a7",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/spirittree.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "931c500b2f6dc11c1a44c1f813402b4a5f8f7b90b90656747a019414bc4dfc9b",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/squamaeft.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "a52b60f76829780b908524d28cdcd28ce4d538747d70e60fe754f34d714fc18a",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/tauren.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "ec0709fd8de87f8086e89cb0e6e73f296a819d88e4abe87137ae16469e236c92",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/taurikin.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "846fc1c685b2a87d8a7fcd6911cf34a92655e9df06a9cb09b89d254828346aaa",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/terrakin.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "0b162f7b52923d63fb7a4ccc093aa5f0f21f2b1a3546f32a24f14121c67fbcd3",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/tirastrolls.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "01f0c27cf4636a83860c0cfca18777f99861a7f6427e6c54b529764852705d2e",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/trink.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "6a594012b3ee66d0fffd9e623498d4a94b3808731287f2107de71150a2976f52",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/unicorn.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "8aee1569f736539bec18c2ee6a97d06956c99b4bdf55ab505f4c45a114d36bb6",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/vashknaaren.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "1cb8667ac53ef20b8a7c2942975ebb2724a83678045a2e56fda73fb31de61f34",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/vashknaarenbiped.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "33e98479dd9b1216369686f3a6389b3b442d3041d774ba48040abf76c4092320",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/vespoid.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "fdd806bba3e60ff28aa8ab70dd658a1ac7299d418952e2b01b77f75093a968a9",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/viera.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "4d79bb4d0fdccdafbb9df0ddd9bc000c142652b71e699fcc1f5a211a3cf1c891",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/vulpes.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "8e142d0934f9c791e3ab6bb52a9283cf5ed7a2d2e75bc96d334032834923c507",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/wasphive.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "75453f3b433fd13d7702034315767ea8461a4a817e30588af66ddcaa5a8196b3",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/webber.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "fbe1fbd0d27c20b8dcc387c9a30d3b06ebc762752b46c9ce0ff2df9fad9616ba",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/woggle.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "daf3bbf928e70656db62c688f670084fd69f98f085019dd3fb7aea3355def8d0",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/zombie.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "ea66dc2f0c2324bac11c7ff1ba06423314afd498a991267d4bc13ca047fe2685",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    },
+    {
+      "asset": "species/zoroark.species",
+      "pointer": "/charCreationTooltip/description",
+      "input_proof_sha256": "6ba0cdd39905a2253bd9a2739ec59e24cafb4874eaa1b4c41f37bc9412df62d0",
+      "classification": "no_full_asset_in_selected23_sources",
+      "external_compatibility_patches_preserved": true,
+      "new_ledger_approvals": 0
+    }
+  ],
+  "remaining_positions_brief": [
+    {
+      "asset": "dialog/converse.config",
+      "pointer": "/converse/fumantizi/floran/11",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "f5f03d4d8f4b818ebb5afbf0c3c02601d9b61c1f215f3a8a36b4eee0a5a02449"
+    },
+    {
+      "asset": "dialog/converse.config",
+      "pointer": "/converse/fumantizi/fumantizi/6",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "f5f03d4d8f4b818ebb5afbf0c3c02601d9b61c1f215f3a8a36b4eee0a5a02449"
+    },
+    {
+      "asset": "dialog/converse.config",
+      "pointer": "/converse/fumantizi/mantizi/6",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "f5f03d4d8f4b818ebb5afbf0c3c02601d9b61c1f215f3a8a36b4eee0a5a02449"
+    },
+    {
+      "asset": "dialog/converse.config",
+      "pointer": "/converse/fumantizi/thelusian/11",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "f5f03d4d8f4b818ebb5afbf0c3c02601d9b61c1f215f3a8a36b4eee0a5a02449"
+    },
+    {
+      "asset": "dialog/converse.config",
+      "pointer": "/converse/fumantizi/thelusian/2",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "f5f03d4d8f4b818ebb5afbf0c3c02601d9b61c1f215f3a8a36b4eee0a5a02449"
+    },
+    {
+      "asset": "dialog/converse.config",
+      "pointer": "/converse/fumantizi/thelusian/3",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "f5f03d4d8f4b818ebb5afbf0c3c02601d9b61c1f215f3a8a36b4eee0a5a02449"
+    },
+    {
+      "asset": "dialog/converse.config",
+      "pointer": "/converse/mantizi/floran/11",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "f5f03d4d8f4b818ebb5afbf0c3c02601d9b61c1f215f3a8a36b4eee0a5a02449"
+    },
+    {
+      "asset": "dialog/converse.config",
+      "pointer": "/converse/mantizi/fumantizi/6",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "f5f03d4d8f4b818ebb5afbf0c3c02601d9b61c1f215f3a8a36b4eee0a5a02449"
+    },
+    {
+      "asset": "dialog/converse.config",
+      "pointer": "/converse/mantizi/mantizi/6",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "f5f03d4d8f4b818ebb5afbf0c3c02601d9b61c1f215f3a8a36b4eee0a5a02449"
+    },
+    {
+      "asset": "dialog/converse.config",
+      "pointer": "/converse/mantizi/thelusian/11",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "f5f03d4d8f4b818ebb5afbf0c3c02601d9b61c1f215f3a8a36b4eee0a5a02449"
+    },
+    {
+      "asset": "dialog/converse.config",
+      "pointer": "/converse/mantizi/thelusian/2",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "f5f03d4d8f4b818ebb5afbf0c3c02601d9b61c1f215f3a8a36b4eee0a5a02449"
+    },
+    {
+      "asset": "dialog/converse.config",
+      "pointer": "/converse/mantizi/thelusian/3",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "f5f03d4d8f4b818ebb5afbf0c3c02601d9b61c1f215f3a8a36b4eee0a5a02449"
+    },
+    {
+      "asset": "dialog/converse.config",
+      "pointer": "/converse/thelusian/default/12",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "f5f03d4d8f4b818ebb5afbf0c3c02601d9b61c1f215f3a8a36b4eee0a5a02449"
+    },
+    {
+      "asset": "dialog/towndrunk.config",
+      "pointer": "/converse/human/glitch/0",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "ca1988f88db6b3d1064a2bfe2be839c458c9a0deaf9ff72404bfee3447612ccb"
+    },
+    {
+      "asset": "interface/scripted/fm_musicplayer/musiclist.config",
+      "pointer": "/FU/29/name",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "b266b358ec9a11ee27e7cea661f3e8fd354c8d7e101d7588d2668a4355186ff5"
+    },
+    {
+      "asset": "interface/scripted/sbvn/games/cthululove/deepone.sbvn",
+      "pointer": "/scenes/song6g/text",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "c1fec9ce7ed8bf42e9769af4324e9d3499516bb48bcaff2e57127c90798bc89b"
+    },
+    {
+      "asset": "interface/warping/fu_outpostteleporter.config",
+      "pointer": "/bookmarkName",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "4f8468cf1bec38393d6b7613d00b7fa4295172875c663458e3e76cd9f1d6bc92"
+    },
+    {
+      "asset": "objects/effigium/effigiummirror.object",
+      "pointer": "/avianDescription",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "91e2cbb77a93f091e086983c7fadaf925438e65e08eaac745165ff5ca2e895eb"
+    },
+    {
+      "asset": "objects/generic/flagmantizi/flagmantizi.object",
+      "pointer": "/avianDescription",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "c05ed9332cf9d3c7512a91dd91091fd4d424bfb02f3bfe2e326faf9d7555b444"
+    },
+    {
+      "asset": "objects/mantizi2/imppitcher1.object",
+      "pointer": "/hylotlDescription",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "e6e29408aa7bc9355d2456e782516d788ba48a9bf74dab7c3dca98361a4d7317"
+    },
+    {
+      "asset": "objects/mantizi2/imppitcher2.object",
+      "pointer": "/hylotlDescription",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "c2e30c352a26837345f75025b2e57954fd7e0b895003d1c7fcf1f0dcb2e9e1c6"
+    },
+    {
+      "asset": "objects/mantizi2/imppitcher3.object",
+      "pointer": "/hylotlDescription",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "a50c0e7aa193a384840f014684a14969379cf74ff7a6b7210e61096557c0d3a9"
+    },
+    {
+      "asset": "objects/ship/techstationtier0/techstationTier0.object",
+      "pointer": "/fukirhosDescription",
+      "status": "current_english_field_missing",
+      "input_proof_sha256": "078b74ac27a308aebc8b071953c8caeb535fb97393c3ca65dc38441be919fa9d"
+    },
+    {
+      "asset": "objects/ship/techstationtier0/techstationTier0.object",
+      "pointer": "/radienDescription",
+      "status": "current_english_field_missing",
+      "input_proof_sha256": "078b74ac27a308aebc8b071953c8caeb535fb97393c3ca65dc38441be919fa9d"
+    },
+    {
+      "asset": "objects/ship/techstationtier0/techstationTier0.object",
+      "pointer": "/thelusianDescription",
+      "status": "current_english_field_missing",
+      "input_proof_sha256": "078b74ac27a308aebc8b071953c8caeb535fb97393c3ca65dc38441be919fa9d"
+    },
+    {
+      "asset": "objects/themed/fastfood/fastfoodshopcounter/fastfoodshopcounter.object",
+      "pointer": "/humanDescription",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "ef60afb740b4779f260b0f9c00106cd55ccb7bc0b24fae1e54c88b4f5f5851a0"
+    },
+    {
+      "asset": "objects/walldecor/hangingcoatrack/hangingcoatrack.object",
+      "pointer": "/hylotlDescription",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "6e93e372c22dfcb54731e1efa94545076221523b924523cd56d5752ec2206d75"
+    },
+    {
+      "asset": "quests/story/gaterepair.questtemplate",
+      "pointer": "/scriptConfig/outpostBookmark2/bookmarkName",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "7435dca165a54700ddc396206068d0ca7c24c34e46ba02cc1f781a09977eb767"
+    },
+    {
+      "asset": "stats/effects/thorns/nova.statuseffect",
+      "pointer": "/label",
+      "status": "translation_or_existing_partial_review_requires_recheck",
+      "input_proof_sha256": "3b3a0a13938d01f23c1f634b1fb728ae7734f873c2f41e6ae5bb7ffa99676231"
+    }
+  ],
+  "code_unchanged_since_Japanese310_FU144_tests": true
+}
