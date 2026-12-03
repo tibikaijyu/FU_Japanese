@@ -68,6 +68,8 @@ python source/tools/check_public_repo.py --release-profile particle-repair
 
 [呼称と状態名の再確認](docs/translation-sefton-thorns-2026-12-04.md)で、Seftonの3組・13使用先と現在表示の「トゲ」を確認し、現訳を保持しました。FUの全文審査の保留は10組、現行位置の再確認キューは12です。
 
+[原文の不備を踏まえた訳文修正](docs/translation-source-typos-2026-12-04.md)で、6組・8欄を修正しました。原文の欠落を文脈で補った箇所は、編集上の解釈として理由を記録しています。
+
 ## 出典・ライセンス
 
 - 原作：Sayterおよび [Frackin' Universeの貢献者](https://github.com/sayterdarkwynd/FrackinUniverse)。公式Steamページは [こちら](https://steamcommunity.com/sharedfiles/filedetails/?id=729480149) です。

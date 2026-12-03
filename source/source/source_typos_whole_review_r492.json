@@ -1,0 +1,1365 @@
+{
+  "schema": "FUJapanese.Source-typo-editorial-review.v1",
+  "date": "2026-12-04",
+  "basis_commit": "8904b8ea2dcf19b5ccaf821186313f73c94ded7b",
+  "decisions": [
+    {
+      "source": "Matey, you duuu.",
+      "before": "なあ、相棒。おまえ、duuu。",
+      "after": "なあ、相棒。おまえ、どぅぅぅ……。",
+      "review_scope": "whole_passage",
+      "rationale": "意味を確定できないduuuは、酔った人物の発声として音を写す。新しい罵倒語や意味を補わない。英字の訳し残しだけを解消する。",
+      "editorial_source_repair": true,
+      "author_correction_confirmed": false
+    },
+    {
+      "source": "\"Lone Octopus, hesong fatigued, because his crush, is out of his league.\"",
+      "before": "「孤独なタコ、hesong、疲れ果てている。恋のお相手は、高嶺の花だから」",
+      "after": "「孤独なタコはくたびれ果てた。恋のお相手は、高嶺の花だから」",
+      "review_scope": "whole_passage",
+      "rationale": "前後と同じ歌の一節。hesongを固有名詞とする根拠はなく、文として成立するタコの疲労と手の届かない片思いを訳す。壊れた連結部分は主語と述語をつなぐ形に編集上補完。作者がhe is等へ訂正したと断定しない。",
+      "editorial_source_repair": true,
+      "author_correction_confirmed": false
+    },
+    {
+      "source": "A fancy looking end mirror.",
+      "before": "派手な端鏡。",
+      "after": "見た目が豪華な鏡だ。",
+      "review_scope": "whole_passage",
+      "rationale": "同じ鏡のApex説明A fancy mirror、家具カテゴリと全種族の鏡という描写を参照。端鏡という誤訳を除く。孤立したendを位置や機能の情報として補わない編集判断。",
+      "editorial_source_repair": true,
+      "author_correction_confirmed": false
+    },
+    {
+      "source": "I don't this Mantizi symbol at all.",
+      "before": "私はこのマンチジのシンボルは全くありません。",
+      "after": "このマンティジの印は、さっぱり分からないな。",
+      "review_scope": "whole_passage",
+      "rationale": "原文には動詞が欠落。旗の帝国紋章という文脈と否定を残すため、分からないと編集上補完。recognize/understand/likeのいずれが作者の意図かは未確認。種族名は既存のマンティジに統一。",
+      "editorial_source_repair": true,
+      "author_correction_confirmed": false
+    },
+    {
+      "source": "It strikes me that almost all sentient species have used for the same utensils.",
+      "before": "ほとんどすべての感覚的な種が同じ器具に使用されていることは印象的です。",
+      "after": "ほとんどの知的種族が同じような道具を使っていることに、改めて気づかされます。",
+      "review_scope": "whole_passage",
+      "rationale": "水差し3種の全文と共通の食器・容器という周辺描写を確認。感覚的な種と道具に使用されるという逆転を修正。崩れたhave used forは知的種族に共通する道具の使用として編集上補完。",
+      "editorial_source_repair": true,
+      "author_correction_confirmed": false
+    },
+    {
+      "source": "Hylotl clothing is more or less made for wet weather, so racks such as these are absolute.",
+      "before": "ハイロットの衣服は多かれ少なかれ雨天のために作られていますので、このようなラックは絶対です。",
+      "after": "ハイロトルの服はもともと雨を想定した作りなので、こうしたコート掛けはあまり必要ありません。",
+      "review_scope": "whole_passage",
+      "rationale": "原文absoluteはこの文脈では意味が成立しない。雨に対応する服、濡れたコート、屋内の雨宿りという周辺描写からobsoleteの誤記を想定し、必要性が低いと編集上解釈。作者による訂正確認ではなく、反対の意味になり得る語の補完を明示する。種族名を既存のハイロトルに統一。",
+      "editorial_source_repair": true,
+      "author_correction_confirmed": false
+    }
+  ],
+  "references": [
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "a39b1283c592ccb7c56c",
+      "asset": "dialog/towndrunk.config",
+      "pointers": [
+        "/converse/human/glitch/0"
+      ],
+      "source": "Matey, you duuu.",
+      "before": "なあ、相棒。おまえ、duuu。",
+      "after": "なあ、相棒。おまえ、どぅぅぅ……。",
+      "review_scope": "whole_passage",
+      "rationale": "意味を確定できないduuuは、酔った人物の発声として音を写す。新しい罵倒語や意味を補わない。英字の訳し残しだけを解消する。"
+    },
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "72fbd7d9eebb97e33285",
+      "asset": "interface/scripted/sbvn/games/cthululove/deepone.sbvn",
+      "pointers": [
+        "/scenes/song6g/text"
+      ],
+      "source": "\"Lone Octopus, hesong fatigued, because his crush, is out of his league.\"",
+      "before": "「孤独なタコ、hesong、疲れ果てている。恋のお相手は、高嶺の花だから」",
+      "after": "「孤独なタコはくたびれ果てた。恋のお相手は、高嶺の花だから」",
+      "review_scope": "whole_passage",
+      "rationale": "前後と同じ歌の一節。hesongを固有名詞とする根拠はなく、文として成立するタコの疲労と手の届かない片思いを訳す。壊れた連結部分は主語と述語をつなぐ形に編集上補完。作者がhe is等へ訂正したと断定しない。"
+    },
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "936f742ae1bf9f93e79a",
+      "asset": "objects/effigium/effigiummirror.object",
+      "pointers": [
+        "/avianDescription"
+      ],
+      "source": "A fancy looking end mirror.",
+      "before": "派手な端鏡。",
+      "after": "見た目が豪華な鏡だ。",
+      "review_scope": "whole_passage",
+      "rationale": "同じ鏡のApex説明A fancy mirror、家具カテゴリと全種族の鏡という描写を参照。端鏡という誤訳を除く。孤立したendを位置や機能の情報として補わない編集判断。"
+    },
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "e10001c0a68744977996",
+      "asset": "objects/generic/flagmantizi/flagmantizi.object",
+      "pointers": [
+        "/avianDescription"
+      ],
+      "source": "I don't this Mantizi symbol at all.",
+      "before": "私はこのマンチジのシンボルは全くありません。",
+      "after": "このマンティジの印は、さっぱり分からないな。",
+      "review_scope": "whole_passage",
+      "rationale": "原文には動詞が欠落。旗の帝国紋章という文脈と否定を残すため、分からないと編集上補完。recognize/understand/likeのいずれが作者の意図かは未確認。種族名は既存のマンティジに統一。"
+    },
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "e768ec5897248e0ff734",
+      "asset": "objects/mantizi2/imppitcher1.object",
+      "pointers": [
+        "/hylotlDescription"
+      ],
+      "source": "It strikes me that almost all sentient species have used for the same utensils.",
+      "before": "ほとんどすべての感覚的な種が同じ器具に使用されていることは印象的です。",
+      "after": "ほとんどの知的種族が同じような道具を使っていることに、改めて気づかされます。",
+      "review_scope": "whole_passage",
+      "rationale": "水差し3種の全文と共通の食器・容器という周辺描写を確認。感覚的な種と道具に使用されるという逆転を修正。崩れたhave used forは知的種族に共通する道具の使用として編集上補完。"
+    },
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "fcec71573c09ed744fe1",
+      "asset": "objects/mantizi2/imppitcher2.object",
+      "pointers": [
+        "/hylotlDescription"
+      ],
+      "source": "It strikes me that almost all sentient species have used for the same utensils.",
+      "before": "ほとんどすべての感覚的な種が同じ器具に使用されていることは印象的です。",
+      "after": "ほとんどの知的種族が同じような道具を使っていることに、改めて気づかされます。",
+      "review_scope": "whole_passage",
+      "rationale": "水差し3種の全文と共通の食器・容器という周辺描写を確認。感覚的な種と道具に使用されるという逆転を修正。崩れたhave used forは知的種族に共通する道具の使用として編集上補完。"
+    },
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "01a7315a7af618d3d62b",
+      "asset": "objects/mantizi2/imppitcher3.object",
+      "pointers": [
+        "/hylotlDescription"
+      ],
+      "source": "It strikes me that almost all sentient species have used for the same utensils.",
+      "before": "ほとんどすべての感覚的な種が同じ器具に使用されていることは印象的です。",
+      "after": "ほとんどの知的種族が同じような道具を使っていることに、改めて気づかされます。",
+      "review_scope": "whole_passage",
+      "rationale": "水差し3種の全文と共通の食器・容器という周辺描写を確認。感覚的な種と道具に使用されるという逆転を修正。崩れたhave used forは知的種族に共通する道具の使用として編集上補完。"
+    },
+    {
+      "catalog": "translated_catalog.jsonl",
+      "id": "bcdc88a87f9e68da5385",
+      "asset": "objects/walldecor/hangingcoatrack/hangingcoatrack.object",
+      "pointers": [
+        "/hylotlDescription"
+      ],
+      "source": "Hylotl clothing is more or less made for wet weather, so racks such as these are absolute.",
+      "before": "ハイロットの衣服は多かれ少なかれ雨天のために作られていますので、このようなラックは絶対です。",
+      "after": "ハイロトルの服はもともと雨を想定した作りなので、こうしたコート掛けはあまり必要ありません。",
+      "review_scope": "whole_passage",
+      "rationale": "原文absoluteはこの文脈では意味が成立しない。雨に対応する服、濡れたコート、屋内の雨宿りという周辺描写からobsoleteの誤記を想定し、必要性が低いと編集上解釈。作者による訂正確認ではなく、反対の意味になり得る語の補完を明示する。種族名を既存のハイロトルに統一。"
+    }
+  ],
+  "whole_groups": 6,
+  "whole_occurrences": 8,
+  "upstream_reference": {
+    "repo": "sayterdarkwynd/FrackinUniverse",
+    "commit": "17868d86c9bb7bc00f92038fb78b48cebd1b41b8",
+    "file_sha256": {
+      "objects/walldecor/hangingcoatrack/hangingcoatrack.object": "e9cca67aa5f51405e42e1575c213c5195ecf3d3e1d211e256add7519b5418bac",
+      "objects/effigium/effigiummirror.object": "f7d922936d15fa7a8d92f72af5756f670f46d86ec84c90b80534f0b1728ab13e",
+      "objects/generic/flagmantizi/flagmantizi.object": "1730958310dc6f360ee9833680da21c5063e1c379c22e6e03690f54c7a9a0265",
+      "objects/mantizi2/imppitcher1.object": "bdeba9daf27329d8f397f551cc1e43230fc9d01b22b72e0b8bd498f033e71488",
+      "interface/scripted/sbvn/games/cthululove/deepone.sbvn": "368421c5c88955cfd49b75833b61157baf0155c87b492e5188e242429b3d8fbd",
+      "dialog/towndrunk.config": "cc0927f455468e42ba428f4f4b4506301809e9923bb97add4eae22114f80b971"
+    },
+    "installed_snapshot_not_replaced": true
+  },
+  "upstream_reference_urls": [
+    "https://github.com/sayterdarkwynd/FrackinUniverse/blob/17868d86c9bb7bc00f92038fb78b48cebd1b41b8/objects/walldecor/hangingcoatrack/hangingcoatrack.object",
+    "https://github.com/sayterdarkwynd/FrackinUniverse/blob/17868d86c9bb7bc00f92038fb78b48cebd1b41b8/objects/effigium/effigiummirror.object",
+    "https://github.com/sayterdarkwynd/FrackinUniverse/blob/17868d86c9bb7bc00f92038fb78b48cebd1b41b8/objects/generic/flagmantizi/flagmantizi.object",
+    "https://github.com/sayterdarkwynd/FrackinUniverse/blob/17868d86c9bb7bc00f92038fb78b48cebd1b41b8/objects/mantizi2/imppitcher1.object",
+    "https://github.com/sayterdarkwynd/FrackinUniverse/blob/17868d86c9bb7bc00f92038fb78b48cebd1b41b8/interface/scripted/sbvn/games/cthululove/deepone.sbvn",
+    "https://github.com/sayterdarkwynd/FrackinUniverse/blob/17868d86c9bb7bc00f92038fb78b48cebd1b41b8/dialog/towndrunk.config"
+  ],
+  "source_context_evidence_sha256": {
+    "fu-held-context-r490.json": "8e80dc8e75feecab9784f4f94a5f96b7de05f43648020c23907e88fc02425157",
+    "fu-upstream-reference-r492.json": "8b3e93219076038b78b96232cc1a4d31ddcd21810fafc16eeef1eacc27c46989"
+  },
+  "verification": {
+    "passed": true,
+    "applied": true,
+    "groups": 6,
+    "fields": 8,
+    "files": [
+      {
+        "path": "FU_Japanese\\source\\source\\translated_catalog.jsonl",
+        "relative": "source/source/translated_catalog.jsonl",
+        "before_sha256": "5b414e9986aa465d2c08c2190c94d8c28982e5374933aab3dc8360eb70e10c7c",
+        "after_sha256": "b1e0021a1f8fc7659d139c101c7d3000c07eeb26c16e46c35a7b8b92b29d0862"
+      },
+      {
+        "path": "FU_Japanese\\mods\\FU_Japanese\\dialog\\towndrunk.config.patch",
+        "relative": "mods/FU_Japanese/dialog/towndrunk.config.patch",
+        "before_sha256": "aa7313cd887bb83f5b17843860c8b1d8956197c92988755dc15bf62d065c330c",
+        "after_sha256": "13a032a1601456c9a9042649d12ccc11e1fc6773468c69b30f8675dbab2895c2"
+      },
+      {
+        "path": "FU_Japanese\\mods\\FU_Japanese\\interface\\scripted\\sbvn\\games\\cthululove\\deepone.sbvn.patch",
+        "relative": "mods/FU_Japanese/interface/scripted/sbvn/games/cthululove/deepone.sbvn.patch",
+        "before_sha256": "71182cb417acc742ec3d5b3ce4e5c563c8aa23f03788278d1403634a23463d7c",
+        "after_sha256": "5b1ccbfac5411d2c35bd048c453ea0159310f6be7055211f4f7a7fafd4c513f3"
+      },
+      {
+        "path": "FU_Japanese\\mods\\FU_Japanese\\objects\\effigium\\effigiummirror.object.patch",
+        "relative": "mods/FU_Japanese/objects/effigium/effigiummirror.object.patch",
+        "before_sha256": "2fa79c5a9c6fad172ced57acd8fa3ae907ce2aec21157578629d9a2be26c62c1",
+        "after_sha256": "9dd33de01d63636d03ed91a4a38600ecf97ea3e3b0bcb6cc8b92befc6f33f3b5"
+      },
+      {
+        "path": "FU_Japanese\\mods\\FU_Japanese\\objects\\generic\\flagmantizi\\flagmantizi.object.patch",
+        "relative": "mods/FU_Japanese/objects/generic/flagmantizi/flagmantizi.object.patch",
+        "before_sha256": "2c6597d8fd79ac112ff5dc4b6ddcfe72934a5abd00c1424556857d25edcbcbe0",
+        "after_sha256": "c139f43b84968445368785385384838b92f52099f0531f88b3ea704e228a2a68"
+      },
+      {
+        "path": "FU_Japanese\\mods\\FU_Japanese\\objects\\mantizi2\\imppitcher1.object.patch",
+        "relative": "mods/FU_Japanese/objects/mantizi2/imppitcher1.object.patch",
+        "before_sha256": "bd233683eef53b8ad0e16a1323a4f69b7265c3d5cece8f53326b3ebfe535fadf",
+        "after_sha256": "28383f7650667af30835576fd04b678597d8f145e54c83b9c7b5f39249bcdbe3"
+      },
+      {
+        "path": "FU_Japanese\\mods\\FU_Japanese\\objects\\mantizi2\\imppitcher2.object.patch",
+        "relative": "mods/FU_Japanese/objects/mantizi2/imppitcher2.object.patch",
+        "before_sha256": "9aa23eb9c876f9757c844e515956e7033724f1469f230c40f01baee34d14a0d4",
+        "after_sha256": "4588ddae29834ecb754528e506565792036871692b2e79fa42aeda52106225f1"
+      },
+      {
+        "path": "FU_Japanese\\mods\\FU_Japanese\\objects\\mantizi2\\imppitcher3.object.patch",
+        "relative": "mods/FU_Japanese/objects/mantizi2/imppitcher3.object.patch",
+        "before_sha256": "bd233683eef53b8ad0e16a1323a4f69b7265c3d5cece8f53326b3ebfe535fadf",
+        "after_sha256": "28383f7650667af30835576fd04b678597d8f145e54c83b9c7b5f39249bcdbe3"
+      },
+      {
+        "path": "FU_Japanese\\mods\\FU_Japanese\\objects\\walldecor\\hangingcoatrack\\hangingcoatrack.object.patch",
+        "relative": "mods/FU_Japanese/objects/walldecor/hangingcoatrack/hangingcoatrack.object.patch",
+        "before_sha256": "aecabde46f02dd3aae6b47ee75100b0308d8048fe73749f24af64bda1f5ec61f",
+        "after_sha256": "4d71860be874e04232f8367e9c8b296436e8704b506023e00b27a9ad82a7efa7"
+      },
+      {
+        "path": "FU_Japanese\\source\\source\\manual_semantic_review.json",
+        "relative": "source/source/manual_semantic_review.json",
+        "before_sha256": "722bc4b96d5f546b9a5e52bfc74fd8180a5247dfa30bfc42fd0048c28f6c2479",
+        "after_sha256": "3e0e3802793c6ef59dbec9c78aacdb6a933f2a61431761869a2b4f320cfb60ac"
+      }
+    ],
+    "manual_entries_added": 4,
+    "manual_entries_now": 23445,
+    "catalog_rows_changed": 8,
+    "all_other_catalog_lines_byte_identical": true,
+    "all_other_patch_and_composed_values_types_arrays_preserved": true,
+    "normal_semantic_replay_changes": 0,
+    "strict_changed_guard_refusals": [
+      {
+        "asset": "dialog/towndrunk.config",
+        "error": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\dialog\\towndrunk.config.patch /converse/human/glitch/0"
+      },
+      {
+        "asset": "objects/walldecor/hangingcoatrack/hangingcoatrack.object",
+        "error": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\objects\\walldecor\\hangingcoatrack\\hangingcoatrack.object.patch /hylotlDescription"
+      },
+      {
+        "asset": "objects/mantizi2/imppitcher1.object",
+        "error": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\objects\\mantizi2\\imppitcher1.object.patch /hylotlDescription"
+      },
+      {
+        "asset": "objects/mantizi2/imppitcher3.object",
+        "error": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\objects\\mantizi2\\imppitcher3.object.patch /hylotlDescription"
+      },
+      {
+        "asset": "objects/effigium/effigiummirror.object",
+        "error": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\objects\\effigium\\effigiummirror.object.patch /avianDescription"
+      },
+      {
+        "asset": "objects/mantizi2/imppitcher2.object",
+        "error": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\objects\\mantizi2\\imppitcher2.object.patch /hylotlDescription"
+      },
+      {
+        "asset": "objects/generic/flagmantizi/flagmantizi.object",
+        "error": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\objects\\generic\\flagmantizi\\flagmantizi.object.patch /avianDescription"
+      },
+      {
+        "asset": "interface/scripted/sbvn/games/cthululove/deepone.sbvn",
+        "error": "Expected one exact guarded replacement, got 0: FU_Japanese\\mods\\FU_Japanese\\interface\\scripted\\sbvn\\games\\cthululove\\deepone.sbvn.patch /scenes/song6g/text"
+      }
+    ],
+    "composed_checks": [
+      {
+        "asset": "dialog/towndrunk.config",
+        "pointer": "/converse/human/glitch/0",
+        "inputs": [
+          {
+            "layer": "base",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log01_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "japanese",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "jpfix",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log04_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log05_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log06_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "fu",
+            "asset_sha256": "2f29ff100fdc25e34f06ada5fe399d4b6d5c3522108b46388b856836655a27e6",
+            "patch_sha256": null
+          },
+          {
+            "layer": "PerennialCrops",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "PlantPot",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "beam_up",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "One-Handed-Torch",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "ContainerUITweak",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "Improved-Containers",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "food_stack",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "readable_ui",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log16_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log17_FU_Japanese",
+            "asset_sha256": null,
+            "patch_sha256": "aa7313cd887bb83f5b17843860c8b1d8956197c92988755dc15bf62d065c330c"
+          },
+          {
+            "layer": "log18_jpfont",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log19_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log20_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log21_RPGGrowthJP",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log22_user",
+            "asset_sha256": null,
+            "patch_sha256": null
+          }
+        ],
+        "English_source": "Matey, you duuu.",
+        "before": "なあ、相棒。おまえ、duuu。",
+        "after": "なあ、相棒。おまえ、どぅぅぅ……。",
+        "only_one_composed_value_changed": true,
+        "idempotent": true,
+        "altered_source_skipped": true
+      },
+      {
+        "asset": "interface/scripted/sbvn/games/cthululove/deepone.sbvn",
+        "pointer": "/scenes/song6g/text",
+        "inputs": [
+          {
+            "layer": "base",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log01_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "japanese",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "jpfix",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log04_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log05_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log06_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "fu",
+            "asset_sha256": "fd8ff62eb357184bb8ce56922822af7a6310ba11d054e6e537df2a5fae20bfc4",
+            "patch_sha256": null
+          },
+          {
+            "layer": "PerennialCrops",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "PlantPot",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "beam_up",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "One-Handed-Torch",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "ContainerUITweak",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "Improved-Containers",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "food_stack",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "readable_ui",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log16_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log17_FU_Japanese",
+            "asset_sha256": null,
+            "patch_sha256": "71182cb417acc742ec3d5b3ce4e5c563c8aa23f03788278d1403634a23463d7c"
+          },
+          {
+            "layer": "log18_jpfont",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log19_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log20_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log21_RPGGrowthJP",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log22_user",
+            "asset_sha256": null,
+            "patch_sha256": null
+          }
+        ],
+        "English_source": "\"Lone Octopus, hesong fatigued, because his crush, is out of his league.\"",
+        "before": "「孤独なタコ、hesong、疲れ果てている。恋のお相手は、高嶺の花だから」",
+        "after": "「孤独なタコはくたびれ果てた。恋のお相手は、高嶺の花だから」",
+        "only_one_composed_value_changed": true,
+        "idempotent": true,
+        "altered_source_skipped": true
+      },
+      {
+        "asset": "objects/effigium/effigiummirror.object",
+        "pointer": "/avianDescription",
+        "inputs": [
+          {
+            "layer": "base",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log01_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "japanese",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "jpfix",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log04_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log05_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log06_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "fu",
+            "asset_sha256": "a29197a8543d23bf80ab1abcdfeda10bbb626058e35b21727ff4da9fb407520f",
+            "patch_sha256": null
+          },
+          {
+            "layer": "PerennialCrops",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "PlantPot",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "beam_up",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "One-Handed-Torch",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "ContainerUITweak",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "Improved-Containers",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "food_stack",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "readable_ui",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log16_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log17_FU_Japanese",
+            "asset_sha256": null,
+            "patch_sha256": "2fa79c5a9c6fad172ced57acd8fa3ae907ce2aec21157578629d9a2be26c62c1"
+          },
+          {
+            "layer": "log18_jpfont",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log19_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log20_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log21_RPGGrowthJP",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log22_user",
+            "asset_sha256": null,
+            "patch_sha256": null
+          }
+        ],
+        "English_source": "A fancy looking end mirror.",
+        "before": "派手な端鏡。",
+        "after": "見た目が豪華な鏡だ。",
+        "only_one_composed_value_changed": true,
+        "idempotent": true,
+        "altered_source_skipped": true
+      },
+      {
+        "asset": "objects/generic/flagmantizi/flagmantizi.object",
+        "pointer": "/avianDescription",
+        "inputs": [
+          {
+            "layer": "base",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log01_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "japanese",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "jpfix",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log04_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log05_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log06_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "fu",
+            "asset_sha256": "5aa67e2ea11e93945fba41fe92805905513526d8804ce9276ee2bb81c295dc57",
+            "patch_sha256": null
+          },
+          {
+            "layer": "PerennialCrops",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "PlantPot",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "beam_up",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "One-Handed-Torch",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "ContainerUITweak",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "Improved-Containers",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "food_stack",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "readable_ui",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log16_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log17_FU_Japanese",
+            "asset_sha256": null,
+            "patch_sha256": "2c6597d8fd79ac112ff5dc4b6ddcfe72934a5abd00c1424556857d25edcbcbe0"
+          },
+          {
+            "layer": "log18_jpfont",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log19_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log20_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log21_RPGGrowthJP",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log22_user",
+            "asset_sha256": null,
+            "patch_sha256": null
+          }
+        ],
+        "English_source": "I don't this Mantizi symbol at all.",
+        "before": "私はこのマンチジのシンボルは全くありません。",
+        "after": "このマンティジの印は、さっぱり分からないな。",
+        "only_one_composed_value_changed": true,
+        "idempotent": true,
+        "altered_source_skipped": true
+      },
+      {
+        "asset": "objects/mantizi2/imppitcher1.object",
+        "pointer": "/hylotlDescription",
+        "inputs": [
+          {
+            "layer": "base",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log01_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "japanese",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "jpfix",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log04_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log05_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log06_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "fu",
+            "asset_sha256": "bdeba9daf27329d8f397f551cc1e43230fc9d01b22b72e0b8bd498f033e71488",
+            "patch_sha256": null
+          },
+          {
+            "layer": "PerennialCrops",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "PlantPot",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "beam_up",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "One-Handed-Torch",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "ContainerUITweak",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "Improved-Containers",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "food_stack",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "readable_ui",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log16_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log17_FU_Japanese",
+            "asset_sha256": null,
+            "patch_sha256": "bd233683eef53b8ad0e16a1323a4f69b7265c3d5cece8f53326b3ebfe535fadf"
+          },
+          {
+            "layer": "log18_jpfont",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log19_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log20_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log21_RPGGrowthJP",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log22_user",
+            "asset_sha256": null,
+            "patch_sha256": null
+          }
+        ],
+        "English_source": "It strikes me that almost all sentient species have used for the same utensils.",
+        "before": "ほとんどすべての感覚的な種が同じ器具に使用されていることは印象的です。",
+        "after": "ほとんどの知的種族が同じような道具を使っていることに、改めて気づかされます。",
+        "only_one_composed_value_changed": true,
+        "idempotent": true,
+        "altered_source_skipped": true
+      },
+      {
+        "asset": "objects/mantizi2/imppitcher2.object",
+        "pointer": "/hylotlDescription",
+        "inputs": [
+          {
+            "layer": "base",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log01_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "japanese",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "jpfix",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log04_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log05_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log06_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "fu",
+            "asset_sha256": "f318d6de199cd44b3e8a76d4df8c54445ec9de9b0927f0a3715c171b1a878214",
+            "patch_sha256": null
+          },
+          {
+            "layer": "PerennialCrops",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "PlantPot",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "beam_up",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "One-Handed-Torch",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "ContainerUITweak",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "Improved-Containers",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "food_stack",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "readable_ui",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log16_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log17_FU_Japanese",
+            "asset_sha256": null,
+            "patch_sha256": "9aa23eb9c876f9757c844e515956e7033724f1469f230c40f01baee34d14a0d4"
+          },
+          {
+            "layer": "log18_jpfont",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log19_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log20_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log21_RPGGrowthJP",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log22_user",
+            "asset_sha256": null,
+            "patch_sha256": null
+          }
+        ],
+        "English_source": "It strikes me that almost all sentient species have used for the same utensils.",
+        "before": "ほとんどすべての感覚的な種が同じ器具に使用されていることは印象的です。",
+        "after": "ほとんどの知的種族が同じような道具を使っていることに、改めて気づかされます。",
+        "only_one_composed_value_changed": true,
+        "idempotent": true,
+        "altered_source_skipped": true
+      },
+      {
+        "asset": "objects/mantizi2/imppitcher3.object",
+        "pointer": "/hylotlDescription",
+        "inputs": [
+          {
+            "layer": "base",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log01_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "japanese",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "jpfix",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log04_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log05_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log06_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "fu",
+            "asset_sha256": "b3042b8a89343916b2977dac6f6cd46f6efed140e61635b4eafe06281b07fff7",
+            "patch_sha256": null
+          },
+          {
+            "layer": "PerennialCrops",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "PlantPot",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "beam_up",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "One-Handed-Torch",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "ContainerUITweak",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "Improved-Containers",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "food_stack",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "readable_ui",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log16_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log17_FU_Japanese",
+            "asset_sha256": null,
+            "patch_sha256": "bd233683eef53b8ad0e16a1323a4f69b7265c3d5cece8f53326b3ebfe535fadf"
+          },
+          {
+            "layer": "log18_jpfont",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log19_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log20_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log21_RPGGrowthJP",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log22_user",
+            "asset_sha256": null,
+            "patch_sha256": null
+          }
+        ],
+        "English_source": "It strikes me that almost all sentient species have used for the same utensils.",
+        "before": "ほとんどすべての感覚的な種が同じ器具に使用されていることは印象的です。",
+        "after": "ほとんどの知的種族が同じような道具を使っていることに、改めて気づかされます。",
+        "only_one_composed_value_changed": true,
+        "idempotent": true,
+        "altered_source_skipped": true
+      },
+      {
+        "asset": "objects/walldecor/hangingcoatrack/hangingcoatrack.object",
+        "pointer": "/hylotlDescription",
+        "inputs": [
+          {
+            "layer": "base",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log01_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "japanese",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "jpfix",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log04_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log05_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log06_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "fu",
+            "asset_sha256": "175bdc041a43afab7576a4cd1394def58b8708421ce88afcb851bc1bdd84c00e",
+            "patch_sha256": null
+          },
+          {
+            "layer": "PerennialCrops",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "PlantPot",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "beam_up",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "One-Handed-Torch",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "ContainerUITweak",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "Improved-Containers",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "food_stack",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "readable_ui",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log16_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log17_FU_Japanese",
+            "asset_sha256": null,
+            "patch_sha256": "aecabde46f02dd3aae6b47ee75100b0308d8048fe73749f24af64bda1f5ec61f"
+          },
+          {
+            "layer": "log18_jpfont",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log19_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log20_contents",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log21_RPGGrowthJP",
+            "asset_sha256": null,
+            "patch_sha256": null
+          },
+          {
+            "layer": "log22_user",
+            "asset_sha256": null,
+            "patch_sha256": null
+          }
+        ],
+        "English_source": "Hylotl clothing is more or less made for wet weather, so racks such as these are absolute.",
+        "before": "ハイロットの衣服は多かれ少なかれ雨天のために作られていますので、このようなラックは絶対です。",
+        "after": "ハイロトルの服はもともと雨を想定した作りなので、こうしたコート掛けはあまり必要ありません。",
+        "only_one_composed_value_changed": true,
+        "idempotent": true,
+        "altered_source_skipped": true
+      }
+    ],
+    "editorial_source_repairs_not_author_confirmed": true,
+    "code_matches_previous_144_test_snapshot": true,
+    "game_launched": false,
+    "goal_complete": false
+  },
+  "semantic_coverage": {
+    "passed": true,
+    "corpus_sha256": "6945a14653f2aa7d29d3bd4089069b4aeedb8fe617dad0750eba65ef4835e7f9",
+    "prior_corpus_sha256": "3a1eee95dc1cab11599d69f6822b70b57e8b25913620c69602e5e08ab1ef9758",
+    "prior_ledger_sha256": "7dbfed9c8f247f032feca85a05644a7109bfba0db64f7d8243a37849c72e16db",
+    "ledger_sha256": "ab6f46c14c6c888585d56a88bd876c229871096f13fc449066244a6854c0f703",
+    "projects": {
+      "Japanese": {
+        "total_pairs": 40291,
+        "reviewed_pairs": 40279,
+        "reviewed_occurrences": 51854,
+        "remaining_pairs": 12
+      },
+      "FU": {
+        "total_pairs": 42250,
+        "reviewed_pairs": 42246,
+        "reviewed_occurrences": 66208,
+        "remaining_pairs": 4
+      },
+      "RPG": {
+        "total_pairs": 3398,
+        "reviewed_pairs": 3398,
+        "reviewed_occurrences": 4836,
+        "remaining_pairs": 0
+      }
+    },
+    "new_ledger_groups": 6,
+    "new_ledger_occurrences": 8,
+    "replaced_corpus_rows": 8,
+    "all_other_corpus_rows_byte_identical": true,
+    "remaining_current_FU_positions": 4,
+    "remaining_current_queue_sha256": "0f10d54c2b1dc73a0b9fecc825cf8bf820a002cf290924b555af49392d3949ef",
+    "editorial_source_emendations_not_author_confirmed": true,
+    "goal_complete": false
+  },
+  "English_originals_unchanged": true,
+  "author_intent_not_confirmed": true,
+  "game_launched": false,
+  "full_FU_build_run": false,
+  "distribution_created": false,
+  "goal_complete": false
+}
