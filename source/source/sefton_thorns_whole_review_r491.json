@@ -1,0 +1,510 @@
+{
+  "schema": "FUJapanese.Sefton-Thorns-whole-review.v1",
+  "date": "2026-12-04",
+  "basis_commit": "024476d599aea8afd63d2279709f0b5b54d980dc",
+  "decisions": [
+    {
+      "source": "Move it, Sefton, I've nowt to say to youse.",
+      "translation": "どけよ、セフトン。おまえに話すことなんざ何もねえ。",
+      "rationale": "退去を促す命令と、話すことが何もないという拒絶を保っている。Seftonは原文の呼びかけとして音写し、未確認の侮蔑語や人物像を付け加えない。"
+    },
+    {
+      "source": "How did our glorious and dolly Empire end up being ruled by a gaggle of dizzy, gelt-crazed Seftons?",
+      "translation": "栄光ある、すばらしいおれたちの帝国が、どうして金に狂った頭の悪いセフトンどもに支配される羽目になったんだ？",
+      "rationale": "帝国への肯定的な修飾と、集団による統治への不満・金への執着・侮蔑的な調子を保っている。Seftonsの複数は「ども」に反映。呼称の由来や公式発音を断定しない。"
+    },
+    {
+      "source": "Here be nisht fer' yer ogles to see, Sefton.",
+      "translation": "ここに、おまえの目で見るようなもんは何もねえぜ、セフトン。",
+      "rationale": "見るものが何もないという否定と相手への呼びかけを保持。原文のくだけた口調を日本語の口調で表す。呼称の意味を推測で置き換えない。"
+    }
+  ],
+  "current_source_contexts": [
+    {
+      "asset": "dialog/converse.config",
+      "inputs": [
+        {
+          "layer": "base",
+          "asset_sha256": "e08b3512dc94e0c5abe51aa9216b8163a3c3501c3f4d6156f29c4a599ca06760",
+          "patch_sha256": null
+        },
+        {
+          "layer": "log01_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "japanese",
+          "asset_sha256": null,
+          "patch_sha256": "b1b31de32555043ab36ae0294da931e24bae5fee4d5d2e4144ef3c38678b918e"
+        },
+        {
+          "layer": "jpfix",
+          "asset_sha256": null,
+          "patch_sha256": "a153017a6068dc9c9c18d7d3cb37cae3246b36ea8be49b49753a98e066b9a69f"
+        },
+        {
+          "layer": "log04_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log05_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log06_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "fu",
+          "asset_sha256": null,
+          "patch_sha256": "c135cf287d56fd3188d028501e02607e2c2fa6a0845b66ba0a36f3616858ed1e"
+        },
+        {
+          "layer": "PerennialCrops",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "PlantPot",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "beam_up",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "One-Handed-Torch",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "ContainerUITweak",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "Improved-Containers",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "food_stack",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "readable_ui",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log16_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log17_FU_Japanese",
+          "asset_sha256": null,
+          "patch_sha256": "9cc3110e50094fd4c3352ebd1f86fa0a82e83d5ac5f2c26423360e7fdaa44602"
+        },
+        {
+          "layer": "log18_jpfont",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log19_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log20_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log21_RPGGrowthJP",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log22_user",
+          "asset_sha256": null,
+          "patch_sha256": null
+        }
+      ],
+      "skipped": [],
+      "fields": [
+        {
+          "pointer": "/converse/fumantizi/floran/11",
+          "source": "Move it, Sefton, I've nowt to say to youse.",
+          "translation": "どけよ、セフトン。おまえに話すことなんざ何もねえ。",
+          "surrounding_English_lines": [
+            "Hail Barbatus! he be the one that keeps yer kind in its place!",
+            "Move it, Sefton, I've nowt to say to youse."
+          ]
+        },
+        {
+          "pointer": "/converse/fumantizi/fumantizi/6",
+          "source": "How did our glorious and dolly Empire end up being ruled by a gaggle of dizzy, gelt-crazed Seftons?",
+          "translation": "栄光ある、すばらしいおれたちの帝国が、どうして金に狂った頭の悪いセフトンどもに支配される羽目になったんだ？",
+          "surrounding_English_lines": [
+            "Just how many Pixels have youse salted away in your Sherman, anyway?",
+            "How did our glorious and dolly Empire end up being ruled by a gaggle of dizzy, gelt-crazed Seftons?",
+            "We're not makin' enough saucepans to cover the burton and jarry, yet the Senate wants to raise taxes."
+          ]
+        },
+        {
+          "pointer": "/converse/fumantizi/mantizi/6",
+          "source": "How did our glorious and dolly Empire end up being ruled by a gaggle of dizzy, gelt-crazed Seftons?",
+          "translation": "栄光ある、すばらしいおれたちの帝国が、どうして金に狂った頭の悪いセフトンどもに支配される羽目になったんだ？",
+          "surrounding_English_lines": [
+            "Just how many Pixels have youse salted away in your Sherman, anyway?",
+            "How did our glorious and dolly Empire end up being ruled by a gaggle of dizzy, gelt-crazed Seftons?",
+            "We're not makin' enough saucepans to cover the burton and jarry, yet the Senate wants to raise taxes."
+          ]
+        },
+        {
+          "pointer": "/converse/fumantizi/thelusian/11",
+          "source": "Move it, Sefton, I've nowt to say to youse.",
+          "translation": "どけよ、セフトン。おまえに話すことなんざ何もねえ。",
+          "surrounding_English_lines": [
+            "Hail Barbatus! he be the one that keeps yer kind in its place!",
+            "Move it, Sefton, I've nowt to say to youse."
+          ]
+        },
+        {
+          "pointer": "/converse/fumantizi/thelusian/2",
+          "source": "Move it, Sefton, I've nowt to say to youse.",
+          "translation": "どけよ、セフトン。おまえに話すことなんざ何もねえ。",
+          "surrounding_English_lines": [
+            "Hail Barbatus! he be the one that keeps yer kind in its place!",
+            "Move it, Sefton, I've nowt to say to youse.",
+            "Here be nisht fer' yer ogles to see, Sefton."
+          ]
+        },
+        {
+          "pointer": "/converse/fumantizi/thelusian/3",
+          "source": "Here be nisht fer' yer ogles to see, Sefton.",
+          "translation": "ここに、おまえの目で見るようなもんは何もねえぜ、セフトン。",
+          "surrounding_English_lines": [
+            "Move it, Sefton, I've nowt to say to youse.",
+            "Here be nisht fer' yer ogles to see, Sefton.",
+            "So how many corns have youse stolen of late from the Plebs?"
+          ]
+        },
+        {
+          "pointer": "/converse/mantizi/floran/11",
+          "source": "Move it, Sefton, I've nowt to say to youse.",
+          "translation": "どけよ、セフトン。おまえに話すことなんざ何もねえ。",
+          "surrounding_English_lines": [
+            "Hail Barbatus! he be the one that keeps yer kind in its place!",
+            "Move it, Sefton, I've nowt to say to youse."
+          ]
+        },
+        {
+          "pointer": "/converse/mantizi/fumantizi/6",
+          "source": "How did our glorious and dolly Empire end up being ruled by a gaggle of dizzy, gelt-crazed Seftons?",
+          "translation": "栄光ある、すばらしいおれたちの帝国が、どうして金に狂った頭の悪いセフトンどもに支配される羽目になったんだ？",
+          "surrounding_English_lines": [
+            "Just how many Pixels have youse salted away in your Sherman, anyway?",
+            "How did our glorious and dolly Empire end up being ruled by a gaggle of dizzy, gelt-crazed Seftons?",
+            "We're not makin' enough saucepans to cover the burton and jarry, yet the Senate wants to raise taxes."
+          ]
+        },
+        {
+          "pointer": "/converse/mantizi/mantizi/6",
+          "source": "How did our glorious and dolly Empire end up being ruled by a gaggle of dizzy, gelt-crazed Seftons?",
+          "translation": "栄光ある、すばらしいおれたちの帝国が、どうして金に狂った頭の悪いセフトンどもに支配される羽目になったんだ？",
+          "surrounding_English_lines": [
+            "Just how many Pixels have youse salted away in your Sherman, anyway?",
+            "How did our glorious and dolly Empire end up being ruled by a gaggle of dizzy, gelt-crazed Seftons?",
+            "We're not makin' enough saucepans to cover the burton and jarry, yet the Senate wants to raise taxes."
+          ]
+        },
+        {
+          "pointer": "/converse/mantizi/thelusian/11",
+          "source": "Move it, Sefton, I've nowt to say to youse.",
+          "translation": "どけよ、セフトン。おまえに話すことなんざ何もねえ。",
+          "surrounding_English_lines": [
+            "Hail Barbatus! he be the one that keeps yer kind in its place!",
+            "Move it, Sefton, I've nowt to say to youse."
+          ]
+        },
+        {
+          "pointer": "/converse/mantizi/thelusian/2",
+          "source": "Move it, Sefton, I've nowt to say to youse.",
+          "translation": "どけよ、セフトン。おまえに話すことなんざ何もねえ。",
+          "surrounding_English_lines": [
+            "Hail Barbatus! he be the one that keeps yer kind in its place!",
+            "Move it, Sefton, I've nowt to say to youse.",
+            "Here be nisht fer' yer ogles to see, Sefton."
+          ]
+        },
+        {
+          "pointer": "/converse/mantizi/thelusian/3",
+          "source": "Here be nisht fer' yer ogles to see, Sefton.",
+          "translation": "ここに、おまえの目で見るようなもんは何もねえぜ、セフトン。",
+          "surrounding_English_lines": [
+            "Move it, Sefton, I've nowt to say to youse.",
+            "Here be nisht fer' yer ogles to see, Sefton.",
+            "So how many corns have youse stolen of late from the Plebs?"
+          ]
+        },
+        {
+          "pointer": "/converse/thelusian/default/12",
+          "source": "Move it, Sefton, I've nowt to say to youse.",
+          "translation": "どけよ、セフトン。おまえに話すことなんざ何もねえ。",
+          "surrounding_English_lines": [
+            "Not talkin' to youse. Not now, not ever.",
+            "Move it, Sefton, I've nowt to say to youse."
+          ]
+        }
+      ],
+      "english_document": null,
+      "current_document": null
+    },
+    {
+      "asset": "stats/effects/thorns/nova.statuseffect",
+      "inputs": [
+        {
+          "layer": "base",
+          "asset_sha256": "25531c4a4ccb174ddf190c89bbcca0d1ca30cf32ee7f8bd44ec2c265d5b0bb56",
+          "patch_sha256": null
+        },
+        {
+          "layer": "log01_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "japanese",
+          "asset_sha256": null,
+          "patch_sha256": "a4aad349885865f14e8ea3d889c3938ff860854fe4320ec8a8b6285685ea3e48"
+        },
+        {
+          "layer": "jpfix",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log04_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log05_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log06_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "fu",
+          "asset_sha256": null,
+          "patch_sha256": "fd9a37bfdf2ff4c3da08a8bfa92d249e4dd4bbe3e0d86da5e7c56c1b1c9897f9"
+        },
+        {
+          "layer": "PerennialCrops",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "PlantPot",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "beam_up",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "One-Handed-Torch",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "ContainerUITweak",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "Improved-Containers",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "food_stack",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "readable_ui",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log16_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log17_FU_Japanese",
+          "asset_sha256": null,
+          "patch_sha256": "6da3a093f59c529763657b6489f5f8dd5f0afa1188252125453426b0d7d59dc5"
+        },
+        {
+          "layer": "log18_jpfont",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log19_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log20_contents",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log21_RPGGrowthJP",
+          "asset_sha256": null,
+          "patch_sha256": null
+        },
+        {
+          "layer": "log22_user",
+          "asset_sha256": null,
+          "patch_sha256": null
+        }
+      ],
+      "skipped": [
+        {
+          "profile": "current",
+          "layer": "fu",
+          "pointer": "/label"
+        }
+      ],
+      "fields": [
+        {
+          "pointer": "/label",
+          "source": "Thorns",
+          "translation": "トゲ"
+        }
+      ],
+      "english_document": {
+        "name": "nova",
+        "effectConfig": {
+          "minRange": 0.5,
+          "visualProjectileCount": 8,
+          "visualProjectileType": "armornova",
+          "visualProjectileSpeed": 6.66,
+          "visualProjectileTime": 0.75,
+          "visualDuration": 0,
+          "border": "1;FF550099;00000000",
+          "damageMultiplier": 0.0,
+          "damageProjectileType": "novadamage",
+          "cooldown": 1,
+          "minTriggerDamage": -1,
+          "removeInWater": true
+        },
+        "defaultDuration": 60,
+        "scripts": [
+          "thorns.lua"
+        ],
+        "label": "Thorns",
+        "icon": "/interface/statuses/nova.png"
+      },
+      "current_document": {
+        "name": "nova",
+        "effectConfig": {
+          "minRange": 0.5,
+          "visualProjectileCount": 8,
+          "visualProjectileType": "armornova",
+          "visualProjectileSpeed": 6.66,
+          "visualProjectileTime": 0.75,
+          "visualDuration": 0,
+          "border": "1;FF550099;00000000",
+          "damageMultiplier": 0.0,
+          "damageProjectileType": "novadamage",
+          "cooldown": 1,
+          "minTriggerDamage": -1,
+          "removeInWater": true
+        },
+        "defaultDuration": 60,
+        "scripts": [
+          "thorns.lua"
+        ],
+        "label": "トゲ",
+        "icon": "/interface/statuses/nova.png"
+      }
+    }
+  ],
+  "current_context_sha256": "8515f3666b2a0ccb1e15f8fb20ab5a7a3a8e3086b1b5ee53808e114b2830a40a",
+  "Sefton_whole_groups_read": 3,
+  "Sefton_whole_occurrences_read": 13,
+  "Sefton_authored_appellation_retained_without_definition": true,
+  "official_pronunciation_claimed": false,
+  "current_Thorns_alias": {
+    "asset": "stats/effects/thorns/nova.statuseffect",
+    "pointer": "/label",
+    "source": "Thorns",
+    "translation": "トゲ",
+    "catalog_translation": "棘の反撃",
+    "rationale": "表示原文Thornsの短い訳として「トゲ」は妥当。内部ID novaから別の状態名を推測しない。FUパッチの先行原文ガードは既存日本語で失敗するが、表示は日本語であり、誤訳や未翻訳ではない。",
+    "all_other_composed_values_preserved": true,
+    "new_ledger_approval": false
+  },
+  "translations_and_code_unchanged": true,
+  "stable_input_sha256": {
+    "source/source/manual_semantic_review.json": "722bc4b96d5f546b9a5e52bfc74fd8180a5247dfa30bfc42fd0048c28f6c2479",
+    "source/source/translated_catalog.jsonl": "5b414e9986aa465d2c08c2190c94d8c28982e5374933aab3dc8360eb70e10c7c",
+    "source/source/append_translated_catalog.jsonl": "3b9ed708b0829a44c4ec90a9db3b0738085a5a4d3fd85854a2eecf1603401a38",
+    "mods/FU_Japanese/dialog/converse.config.patch": "9cc3110e50094fd4c3352ebd1f86fa0a82e83d5ac5f2c26423360e7fdaa44602",
+    "mods/FU_Japanese/stats/effects/thorns/nova.statuseffect.patch": "6da3a093f59c529763657b6489f5f8dd5f0afa1188252125453426b0d7d59dc5"
+  },
+  "code_matches_prior_144_test_snapshot": true,
+  "new_ledger_groups": 3,
+  "new_ledger_occurrences": 13,
+  "corpus_sha256": "3a1eee95dc1cab11599d69f6822b70b57e8b25913620c69602e5e08ab1ef9758",
+  "prior_ledger_sha256": "e6144fb35c32b2fdca71c147c137405b18fdd02409284710d58e43d2008c9318",
+  "ledger_sha256": "7dbfed9c8f247f032feca85a05644a7109bfba0db64f7d8243a37849c72e16db",
+  "projects": {
+    "Japanese": {
+      "total_pairs": 40291,
+      "reviewed_pairs": 40279,
+      "reviewed_occurrences": 51854,
+      "remaining_pairs": 12
+    },
+    "FU": {
+      "total_pairs": 42250,
+      "reviewed_pairs": 42240,
+      "reviewed_occurrences": 66200,
+      "remaining_pairs": 10
+    },
+    "RPG": {
+      "total_pairs": 3398,
+      "reviewed_pairs": 3398,
+      "reviewed_occurrences": 4836,
+      "remaining_pairs": 0
+    }
+  },
+  "remaining_current_positions": 12,
+  "remaining_translation_positions": 9,
+  "remaining_casefold_positions": 3,
+  "remaining_queue_sha256": "b663cc8523f6815746672c1e6de68cf4cbc55ed022caa7d245cb2bb97d49ea8b",
+  "game_launched": false,
+  "distribution_created": false,
+  "goal_complete": false
+}

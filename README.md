@@ -66,6 +66,8 @@ python source/tools/check_public_repo.py --release-profile particle-repair
 
 [旧Quickstartと場所名の全文確認](docs/translation-quickstart-2026-12-04.md)で7組・11使用先を再読し、旧案内6欄を修正しました。現在の構成では旧クエストの完全定義がないため、非現行として区別しています。
 
+[呼称と状態名の再確認](docs/translation-sefton-thorns-2026-12-04.md)で、Seftonの3組・13使用先と現在表示の「トゲ」を確認し、現訳を保持しました。FUの全文審査の保留は10組、現行位置の再確認キューは12です。
+
 ## 出典・ライセンス
 
 - 原作：Sayterおよび [Frackin' Universeの貢献者](https://github.com/sayterdarkwynd/FrackinUniverse)。公式Steamページは [こちら](https://steamcommunity.com/sharedfiles/filedetails/?id=729480149) です。
