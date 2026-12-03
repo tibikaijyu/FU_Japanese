@@ -60,6 +60,57 @@ class SemanticOverrideTests(unittest.TestCase):
         self.assertEqual((self.mod / 'fujp/species_display.config').read_bytes(), dictionary)
         self.assertEqual((self.project / 'source/translated_catalog.jsonl').read_bytes(), catalog)
 
+    def test_a_shared_source_in_another_asset_cannot_hide_a_missing_field(self):
+        other = dict(self.catalog, id='two', asset='other.config')
+        path = self.project / 'source/translated_catalog.jsonl'
+        path.write_text(''.join(json.dumps(r)+'\n' for r in [self.catalog, other]), encoding='utf-8')
+        self.write(self.mod / 'other.config.patch', [])
+        before = (self.mod / 'example.config.patch').read_bytes()
+        with self.assertRaisesRegex(ValueError, 'every catalog field'):
+            apply(self.project, self.mod)
+        self.assertEqual((self.mod / 'example.config.patch').read_bytes(), before)
+
+    def test_a_shared_source_at_another_pointer_cannot_hide_a_missing_field(self):
+        other = dict(self.catalog, id='two', path='/other')
+        path = self.project / 'source/translated_catalog.jsonl'
+        path.write_text(''.join(json.dumps(r)+'\n' for r in [self.catalog, other]), encoding='utf-8')
+        with self.assertRaisesRegex(ValueError, 'every catalog field'):
+            plan(self.project, self.mod)
+
+    def test_each_generated_pointer_needs_its_own_reviewed_guard(self):
+        row = dict(self.catalog, generated_paths=['/text', '/copy'])
+        path = self.project / 'source/translated_catalog.jsonl'
+        path.write_text(json.dumps(row)+'\n', encoding='utf-8')
+        with self.assertRaisesRegex(ValueError, 'every catalog field'):
+            plan(self.project, self.mod)
+        self.write(self.mod / 'example.config.patch', self.patch + [[
+            {'op':'test', 'path':'/copy', 'value':self.english},
+            {'op':'replace', 'path':'/copy', 'value':self.old}]])
+        outputs, report = plan(self.project, self.mod)
+        self.assertEqual(report['reviewed_catalog_fields'], 2)
+        self.assertEqual(json.loads(outputs[self.mod/'example.config.patch'])[-1][1]['value'], self.new)
+
+    def test_an_inverse_guard_cannot_stand_in_for_the_reviewed_source(self):
+        other = dict(self.catalog, id='two', asset='other.config')
+        path = self.project / 'source/translated_catalog.jsonl'
+        path.write_text(''.join(json.dumps(r)+'\n' for r in [self.catalog, other]), encoding='utf-8')
+        self.write(self.mod / 'other.config.patch', [[
+            {'op':'test', 'path':'/text', 'value':self.english, 'inverse':True},
+            {'op':'replace', 'path':'/text', 'value':self.old}]])
+        with self.assertRaisesRegex(ValueError, 'every catalog field'):
+            plan(self.project, self.mod)
+
+    def test_shared_sources_and_line_ending_variants_still_cover_distinct_fields(self):
+        other = dict(self.catalog, id='two', asset='other.config')
+        path = self.project / 'source/translated_catalog.jsonl'
+        path.write_text(''.join(json.dumps(r)+'\n' for r in [self.catalog, other]), encoding='utf-8')
+        self.write(self.mod / 'other.config.patch', self.patch)
+        outputs, report = plan(self.project, self.mod)
+        self.assertEqual(report['reviewed_catalog_fields'], 2)
+        for asset in ['example.config', 'other.config']:
+            self.assertEqual([g[1]['value'] for g in json.loads(outputs[self.mod/(asset+'.patch')])],
+                             [self.new, self.new])
+
     def test_explicit_current_review_outranks_historical_alias(self):
         alternate = self.english + ' '
         self.write(self.project / 'source/manual_semantic_review.json', {self.english:self.new,alternate:self.new+'。'})

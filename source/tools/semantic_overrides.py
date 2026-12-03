@@ -84,9 +84,16 @@ def plan(project, mod, overlays=None, update_build_reports=False, only_assets=No
         aliases[normal(r['source'])] for rows in catalogs.values() for r in rows
         if r['asset'] in assets and normal(r['source']) in aliases}
     required_contexts = {key for key in contextual if key[0] in assets}
+    required_fields = {
+        (row['asset'], pointer, aliases[normal(row['source'])])
+        for rows in catalogs.values() for row in rows
+        if row['asset'] in assets and normal(row['source']) in aliases
+        for pointer in (row.get('generated_paths') or [row['path']])
+    }
     outputs = {}
     changed_operations = 0
     seen = set()
+    seen_fields = set()
     seen_contexts = Counter()
     contextual_changes = 0
     added_native_variants = 0
@@ -113,6 +120,8 @@ def plan(project, mod, overlays=None, update_build_reports=False, only_assets=No
                     raise ValueError('Invalid reviewed variant: ' + repr((path, problems)))
                 if canonical is not None:
                     seen.add(canonical)
+                    if not guard.get('inverse'):
+                        seen_fields.add((asset, guard['path'], canonical))
                 if context:
                     seen_contexts[context_key] += 1
                 if matches[0].get('value') != target:
@@ -132,6 +141,9 @@ def plan(project, mod, overlays=None, update_build_reports=False, only_assets=No
             outputs[path] = json.dumps(document, ensure_ascii=False, indent=2) + '\n'
     if not required <= seen:
         raise ValueError('A reviewed source was not found in generated guards: ' + repr(required-seen))
+    if not required_fields <= seen_fields:
+        missing = sorted({asset + ':' + pointer for asset, pointer, _ in required_fields-seen_fields})
+        raise ValueError('Expected a reviewed guard for every catalog field: ' + repr(missing[:5]))
     if any(seen_contexts[key] != 1 for key in required_contexts):
         raise ValueError('Expected exactly one guard for every context-reviewed pointer')
     dictionary_fields = 0
@@ -187,7 +199,8 @@ def plan(project, mod, overlays=None, update_build_reports=False, only_assets=No
                 entry['semantic_review_baseline_sha256'] = entry['sha256']
                 entry['sha256'] = hashlib.sha256(outputs[path].encode('utf-8')).hexdigest()
         outputs[report_path] = json.dumps(report, ensure_ascii=False, indent=2) + '\n'
-    return outputs, dict(reviewed_sources=len(required), changed_operations=changed_operations, changed_files=len(outputs),
+    return outputs, dict(reviewed_sources=len(required), reviewed_catalog_fields=len(required_fields),
+                changed_operations=changed_operations, changed_files=len(outputs),
                 context_reviewed_fields=sum(entry['asset'] in assets for entry in contextual_rows.values()),
                 context_changed_operations=contextual_changes, only_assets=sorted(only_assets) if only_assets is not None else None,
                 runtime_dictionary_fields=dictionary_fields,

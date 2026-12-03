@@ -52,6 +52,8 @@ python source/tools/check_public_repo.py --release-profile particle-repair
 
 [プロテオンの通貨・研究表示](docs/translation-protheon-2026-12-04.md)は、同じIDの2欄をガイド・物語などの既存表記へそろえました。これは開発中の修正で、公開済みの配布物を更新したものではありません。
 
+[意味補正の再適用](docs/translation-semantic-guard-fields-2026-12-04.md)では、同じ英文を複数の欄が使っていても、各アセット・出力位置の原文ガードを個別に確認します。実MODの34,154位置を検証し、翻訳や生成物を変えずに検査を強化しました。
+
 動的表示用の `fujp/lua_display.config` は、`source/source/lua_dynamic_translations.json` と、現在の翻訳カタログ内のペット状態文から生成します。辞書だけを作り直すには `source/tools/lua_localization.py dictionary --project source --output <新規出力先> --report <新規レポート>` を使います。生成元を修正した後も、実際の辞書へ反映されたかを照合してください。
 
 配布リリースはPAK版だけです。Windows版Starboundの公式 `asset_packer.exe` と `asset_unpacker.exe` が必要です。生成には [PAK配布手順](docs/PAK_DISTRIBUTION.md) を使い、`release-artifacts-0.2.4-public.5.json` の `upload_allowlist` にあるZIPだけを公開します。ソースはGitリポジトリで提供し、フォルダ版ZIP・source ZIPは添付しません。[限定修復用のCI・証跡](docs/limited-repair/REPOSITORY_CHECKS.md) は、過去版の全体検証記録と分けて管理します。

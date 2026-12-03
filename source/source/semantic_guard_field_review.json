@@ -1,0 +1,31 @@
+{
+  "schema": "FUJapanese.semantic-guard-field-review.v1",
+  "date": "2026-12-04",
+  "basis_source_commit": "7616f89d60ab1116f3d36dcb573ebdac0adcc47c",
+  "problem": "A shared English source in one field masked a missing guard in another field.",
+  "behavior": "Verify each reviewed asset/pointer/canonical-source combination,including generated_paths. Only positive guards satisfy field coverage.",
+  "reviewed_sources": 23434,
+  "reviewed_catalog_fields": 34154,
+  "real_mod_output_changes": 0,
+  "new_regression_tests": 5,
+  "FU_tests": 59,
+  "audit_tests": 85,
+  "total_tests": 144,
+  "real_shared_source_refusal_cases": 4,
+  "known_LF_CRLF_source_variants_and_native_branches_preserved": true,
+  "translations_changed": false,
+  "generated_MOD_payloads_changed": false,
+  "corpus_sha256": "5738d22a86c7434243a9fd25054bc7aee9c31ad4f37a45b287b4162fd373bad6",
+  "ledger_sha256": "c6e891ea7dd15b8d96faf7d941eaa03c6903bed30e67d01d4bd4fbd95b94787a",
+  "new_ledger_approvals": 0,
+  "verification_sha256": "1c1e6d69b3a0021d5276b4cc267fbf306c1e7b4cb17828d6d078011f78f51c95",
+  "code_sha256": {
+    "source\\tools\\semantic_overrides.py": "5d6d3a4cc85dcf8fd5dbd6d7baad616644b261e401e7e79817cff121710fef4f",
+    "source\\tools\\test_semantic_overrides.py": "f7936eb5d2c5077251e5033d2fd05c714f28be19632acd0f560777e669eeca43"
+  },
+  "game_launched": false,
+  "full_FU_build_run": false,
+  "distribution_created": false,
+  "CI_run": false,
+  "goal_complete": false
+}
