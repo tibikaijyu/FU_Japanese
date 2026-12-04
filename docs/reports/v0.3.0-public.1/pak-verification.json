@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "version": "0.3.0-public.1",
+  "passed": true,
+  "distribution_format": "pak",
+  "release_plan_sha256": "4fc49a0eb728bfddc2387ab624ba17c88b53483dd295a980ad782ca83c609a5e",
+  "packages": [
+    {
+      "alias": "fu",
+      "destination": "mods/FU_Japanese.pak",
+      "input_manifest_sha256": "7497f6037fd2f7d6ad994cb7d459a16fa3416ce9223617899193e32acf27c390",
+      "metadata_overrides": {
+        "version": "0.3.0-fu6.5.8"
+      },
+      "sha256": "8516fb35940b9e8e097d158a6216b95838b96cad36e2b2581bcb5b9e5b257e6a",
+      "bytes": 23874512,
+      "roundtrip": {
+        "file_count": 14527,
+        "relative_paths_match": true,
+        "ordinary_file_bytes_match": true,
+        "metadata_json_type_sensitive_equal": true
+      },
+      "packed_inventory_canonical_sha256": "ad292401b614f27ebd99d0452a1b823e40444638df7a710439847447b86de8be"
+    },
+    {
+      "alias": "font",
+      "destination": "optional/FU_Japanese_Font.pak",
+      "input_manifest_sha256": "eb49d995344c6ee39b6e8dd3c9d5e7067e4790202d6bc5ce359ba32987c0e70f",
+      "metadata_overrides": {},
+      "sha256": "1803dbf6c3bd89819a3547af9a48863474ccbafdcad07becb2776729268382f8",
+      "bytes": 1134866,
+      "roundtrip": {
+        "file_count": 5,
+        "relative_paths_match": true,
+        "ordinary_file_bytes_match": true,
+        "metadata_json_type_sensitive_equal": true
+      },
+      "packed_inventory_canonical_sha256": "bbb9325bb4842dac3167abe596f5d3020f51592ff75bc724ef2801fde3f61e02"
+    }
+  ],
+  "official_tool_sha256": {
+    "asset_packer.exe": "d33a43fc8914fd66590f99e82e423aa0a2b686c0310b76f79cafa35704319d3f",
+    "asset_unpacker.exe": "837e57591a24fd1679b59e22c6f6aa9d6b556689b26cc8aa7b0ba9c5a90e317e"
+  },
+  "artifacts": [
+    {
+      "file": "FU_Japanese_0.3.0-public.1-pak.1-install.zip",
+      "bytes": 3787771,
+      "sha256": "6bf500f2a716be7eff6348c7df812944ed86584f3b3821faff4fa1291f1e154f"
+    }
+  ],
+  "checksum_file": "SHA256SUMS-0.3.0-public.1.txt",
+  "upload_allowlist": [
+    "FU_Japanese_0.3.0-public.1-pak.1-install.zip"
+  ],
+  "zip_entries_sha256": {
+    "AUDIT-SUMMARY.json": "ec33e8946f710ab447ca2c11c5afedaf14cfaf946076b0bb52ece11bfa01b831",
+    "CHANGELOG.md": "7f8a9e98af85574dfe5671280fea68b06f83237925a34401b897be242b017975",
+    "LICENSE.md": "9499aa5d3f0ac002cdafc2d180c765386ec5db7ebf910615916593328aec273d",
+    "LICENSES/FU_Japanese/ATTRIBUTION.txt": "5c9a630cf0ab8a7772779be7f4674a12c20a6d527afc640b1dc7687cb66f8128",
+    "LICENSES/FU_Japanese/LICENSE-FU-CC-BY-4.0.txt": "90fdd08140dfc10d056ec6bebb041f85ce83de873c07602f4a17fceb2d25060b",
+    "LICENSES/FU_Japanese_Font/ATTRIBUTION.txt": "e1da9c49a133ad50651c8b7eba73eecd699aca2829fb430bd3573f014fd25825",
+    "LICENSES/FU_Japanese_Font/LICENSE-MPLUS-EN.txt": "907e9f5ac24cba6ce2523cd2a66d6ba143e082c685344dfa8d30ef12f67410a0",
+    "LICENSES/FU_Japanese_Font/LICENSE-MPLUS-JA.txt": "b831d51b4b20640091a3e6e6947a209f7a4287c7d384638a907ea838399b3405",
+    "LICENSES/MIT-tools.txt": "10a64a4b84bba51b2d510e5c75f04ceef21726e57f32ef79eb6827617ae092c6",
+    "README.md": "29bef7901dc30d2bfd57cc7f7a6a11f04aba4a860795f3cb7b48e25bed3930cd",
+    "SHA256SUMS.txt": "1438cd5d9a1b8d7c5b6d329e5d73d08ebbc19b00109ce1151245a0490fdf9789",
+    "THIRD_PARTY_NOTICES.md": "d0929062fcf6a8eb96a71aba27b11e774bc417ebdf36a28de9bfca76f1b35ac5",
+    "mods/FU_Japanese.pak": "8516fb35940b9e8e097d158a6216b95838b96cad36e2b2581bcb5b9e5b257e6a",
+    "optional/FU_Japanese_Font.pak": "1803dbf6c3bd89819a3547af9a48863474ccbafdcad07becb2776729268382f8",
+    "source/machine_translation/README.md": "c3971d8af693a86ebcf80fd1c968ccf63bb58cdd3b4340c806880ae9443ee106",
+    "source/machine_translation/model_provenance.json": "54438f3dd0645e07ba350ca23362b3fed31e9679e3902b26305b6570cf4c4d0d"
+  },
+  "native_game_executed": false,
+  "runtime_verification": {
+    "status": "not_performed"
+  },
+  "evidence": {
+    "audit_completed_on": "2026-12-04",
+    "inventory_rows": 122924,
+    "unique_pairs": 85198,
+    "audit_test_count": 372,
+    "actual_Lua_versions": [
+      "5.3",
+      "5.4"
+    ],
+    "original_unavailable_legacy_images": 16,
+    "legacy_images_user_accepted_unaddressed": true,
+    "audit_completion_sha256": "0989a8ac9eb26083f57a7caa6ff2224d7d7422521ec299a9f24336a8c56f6703",
+    "prior_game_runtime_confirmation_reused": false,
+    "full_FU_rebuild_performed": false,
+    "source_basis_commits": {
+      "JapanesePatchRepair": "b2a0a31ccc7ca0424df01b202a74a637990682b2",
+      "FU_Japanese": "4c424950b2a9f245f9061e36938d93fd38f349fa",
+      "RPGGrowthJP": "3772e675a4cd45d62e96528503bc20ea38b14894"
+    }
+  },
+  "publication": {
+    "status": "not_published"
+  }
+}

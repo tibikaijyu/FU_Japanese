@@ -3,21 +3,21 @@
 > [!IMPORTANT]
 > このMODは、生成AI（ChatGPTなど）を用いて実装しています。翻訳の確認・補完にも生成AIを使用しており、コードや訳文に誤り・不具合が含まれる可能性があります。
 
-Starboundの大型MOD **Frackin' Universe（FU）6.5.8** 向けの非公式日本語化です。MODの版は **0.2.4-fu6.5.8**、最新の配布は **0.2.4-public.5** の修復版です。日本語の狂気文字演出のUTF-8分断を修正しました。実機未確認のPre-releaseであり、性能最適化は行っていません。
+Starboundの大型MOD **Frackin' Universe（FU）6.5.8** 向けの非公式日本語化です。最新の配布は **0.3.0-public.1**、PAK内の版は **0.3.0-fu6.5.8** です。翻訳の全体監査後の修正と、従来のUTF-8粒子表示修正を含みます。実機未確認のPre-releaseです。
 
-アイテム、研究、クエスト、会話、ガイド、種族情報などを日本語化します。FuguMTによる機械翻訳を基礎に、用語や表示文を個別に補完しています。変更範囲と残る本体差分・他MODとの競合は [今回のReleaseノート](docs/releases/v0.2.4-public.5.md) を参照してください。
+アイテム、研究、クエスト、会話、ガイド、種族情報などを日本語化します。FuguMTによる機械翻訳を基礎に、用語や表示文を個別に補完しています。変更範囲と残る本体差分・他MODとの競合は [今回のReleaseノート](docs/releases/v0.3.0-public.1.md) を参照してください。
 
 ## 導入
 
 Starbound本体、FU 6.5.8、日本語を表示できるフォントが必要です。このリポジトリにはゲーム本体とFU本体を含めていません。
 
-1. [v0.2.4-public.5のPre-release](https://github.com/tibikaijyu/FU_Japanese/releases/tag/v0.2.4-public.5) から `FU_Japanese_0.2.4-public.5-pak.2-install.zip` を取得して展開してください。Release本文のSHA-256と照合してください。導入用ZIPはPAK版1種類です。
+1. [v0.3.0-public.1のPre-release](https://github.com/tibikaijyu/FU_Japanese/releases/tag/v0.3.0-public.1) から `FU_Japanese_0.3.0-public.1-pak.1-install.zip` を取得して展開してください。Release本文のSHA-256と照合してください。導入用ZIPはPAK版1種類です。
 2. Starboundを完全に終了します。
 3. 更新時は旧版の `Starbound/mods/FU_Japanese` フォルダと `Starbound/mods/FU_Japanese.pak` をmodsの外へ移動します。
 4. ZIP内の `mods/FU_Japanese.pak` を `Starbound/mods` へコピーします。
 5. すでに使っている日本語フォントMODはそのまま使用してください。日本語が四角になる環境では、ZIP内の `optional/FU_Japanese_Font.pak` を追加できます。
 
-正しい配置は `Starbound/mods/FU_Japanese.pak` です。展開した外側のフォルダや `source` をゲームへコピーする必要はありません。導入にPythonやpak化は不要です。詳細は [限定修復版の導入手順](docs/limited-repair/INSTALL_JA_public5.md) にあります。
+正しい配置は `Starbound/mods/FU_Japanese.pak` です。導入にPythonやpak化は不要です。詳細は [今回の導入・検証範囲](docs/releases/v0.3.0-public.1.md) を参照してください。後続の旧版の検証説明は、各版を作成した当時の記録です。
 
 ## 収録内容
 
