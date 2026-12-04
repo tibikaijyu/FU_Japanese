@@ -1,0 +1,82 @@
+{
+  "schema": "FUJapanese.quotation-retention-review.v1",
+  "date": "2026-12-04",
+  "status": "source_fix_adopted_main_commit_pending",
+  "basis_source_commit": "3db6c367b263a90c5452b49d9d5bb6484cc996ad",
+  "verification": {
+    "passed": true,
+    "applied": true,
+    "asset": "interface/scripted/spaceStation/texts.config",
+    "fields": [
+      {
+        "asset": "interface/scripted/spaceStation/texts.config",
+        "pointer": "/generic/chat4",
+        "native_source_sha256": "93c2dda61ecc4e168b2d6f93637f1686cd2c6f28fab121fd9687e15e54077b87",
+        "native_source_length": 718,
+        "retired_unrelated_Japanese_sha256": "af636bc916f56d0dabe4cc6ef819e873737bd93d0a7b184d415119ba7cdc89a4",
+        "retired_unrelated_Japanese_length": 293,
+        "decision": "remove_unrelated_original_Japanese_replacement_preserve_original_English_quotation",
+        "source_text_not_redistributed_in_new_review": true
+      },
+      {
+        "asset": "interface/scripted/spaceStation/texts.config",
+        "pointer": "/generic/chat5",
+        "native_source_sha256": "8931eddecfff96445463b850ee2657127bc4d46955b71dd4c3a8c5d1f3c1ae37",
+        "native_source_length": 703,
+        "retired_unrelated_Japanese_sha256": "05f33ae254931e8a6703280c2ed99d8b49fcf194e8d8ebe6c5c17e05eeb3c21e",
+        "retired_unrelated_Japanese_length": 312,
+        "decision": "remove_unrelated_original_Japanese_replacement_preserve_original_English_quotation",
+        "source_text_not_redistributed_in_new_review": true
+      }
+    ],
+    "removed_unrelated_replacements": 2,
+    "all_other_patch_groups_byte_representation_preserved_as_JSON": true,
+    "all_other_current_JSON_values_types_and_arrays_preserved": true,
+    "two_patch_engines_all_JSON_values_types_equal": true,
+    "normal_semantic_replay_changes": 0,
+    "empty_authored_input_prevents_full_builder_reintroduction": true,
+    "English_source_bytes_unchanged": true,
+    "corpus_and_ledger_unchanged": true,
+    "new_ledger_approvals": 0,
+    "inputs": [
+      {
+        "layer": "fu",
+        "path": "interface/scripted/spaceStation/texts.config",
+        "sha256": "c235eec56d8304c308049e7de347b6e1044b2ac16d5c49e204bf0ef1b6b20eb5"
+      },
+      {
+        "layer": "log17_FU_Japanese",
+        "path": "interface/scripted/spaceStation/texts.config.patch",
+        "sha256": "6ac160c3a2f97b7311642fdbf85511d76f71679e21395a6207d44ad2afe9771a"
+      }
+    ],
+    "files": [
+      {
+        "path": "FU_Japanese\\source\\source\\authored_adaptations.json",
+        "before_sha256": "785c5dc40f87f793096cec427636513c18d0a33166fcda01633917be20cb5489",
+        "after_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      },
+      {
+        "path": "FU_Japanese\\mods\\FU_Japanese\\interface\\scripted\\spaceStation\\texts.config.patch",
+        "before_sha256": "6ac160c3a2f97b7311642fdbf85511d76f71679e21395a6207d44ad2afe9771a",
+        "after_sha256": "b63355fdb2e414ea02da432758ec9bbf190ccb807c16107dba0093ae6a29efd8"
+      }
+    ],
+    "game_launched": false,
+    "full_FU_build_run": false,
+    "distribution_created": false,
+    "goal_complete": false
+  },
+  "verification_sha256": "17f18e6c33ac489c29a388440590f46426bdded322515ef69552ee78fba85b79",
+  "tests": 144,
+  "test_report_sha256": "85ed52d7a9c15cf4cbbc6e61d4cd54172dbce6bd0c639c1d25bfb4032ebf9a98",
+  "decision": "Remove two unrelated authored Japanese stories;retain native English quotation text. No new Japanese translation or original quotation is distributed by this change.",
+  "catalog_inventory_rows_unchanged": 122921,
+  "new_ledger_approvals": 0,
+  "Native_quest_display_profile_inputs_unaffected": true,
+  "source_commit_pending": true,
+  "game_launched": false,
+  "full_FU_build_run": false,
+  "distribution_created": false,
+  "goal_complete": false
+}

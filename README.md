@@ -76,6 +76,8 @@ python source/tools/check_public_repo.py --release-profile particle-repair
 
 [パスの大小文字3位置の照合](docs/translation-casefold-2026-12-04.md)では、参照実装の規則に合わせた静的モデルで既存訳を保持しました。FU通常JSONの62,894位置は、モデル上の確認済み62,756位置と非現行138位置に整理しています。導入エンジンの実行確認とは区別しています。
 
+[原文とは別内容だった雑談2件](docs/translation-quote-retention-2026-12-04.md)は、創作文への差し替えを外して元の英語を保持しました。ほかの翻訳・台詞はそのままで、144テストと現在のソースの合成を確認しています。
+
 ## 出典・ライセンス
 
 - 原作：Sayterおよび [Frackin' Universeの貢献者](https://github.com/sayterdarkwynd/FrackinUniverse)。公式Steamページは [こちら](https://steamcommunity.com/sharedfiles/filedetails/?id=729480149) です。
